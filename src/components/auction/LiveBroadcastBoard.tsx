@@ -139,6 +139,12 @@ export function LiveBroadcastBoard({
             {muted ? "Unmute Audio" : "Audio Live"}
           </button>
           <Link
+            href={`/auction/${auction.slug}/summary`}
+            className="flex items-center gap-1.5 px-3 py-2 bg-amber-500/15 border border-amber-500/40 text-[#F59E0B] hover:bg-amber-500/25 rounded-lg text-xs font-bold"
+          >
+            <Trophy className="w-4 h-4" /> AI Scout & Posters
+          </Link>
+          <Link
             href={`/auction/${auction.slug}/desk`}
             className="flex items-center gap-1.5 px-4 py-2 bg-[#E53935] hover:bg-[#C62828] rounded-lg text-xs font-bold text-white"
           >

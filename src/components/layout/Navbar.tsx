@@ -57,7 +57,7 @@ export function Navbar() {
             {IPL_TEAMS.map((team) => (
               <Link
                 key={team.id}
-                href={`/ipl?team=${team.code.toLowerCase()}`}
+                href={`/teams/${team.code.toLowerCase()}`}
                 className="flex items-center gap-1 hover:text-white transition-colors group"
                 title={team.name}
               >
@@ -67,6 +67,10 @@ export function Navbar() {
             ))}
           </div>
           <div className="flex items-center gap-3 shrink-0 text-[11px]">
+            <Link href="/ipl/playing-xi" className="text-[#F59E0B] hover:text-white font-bold">Playing XI</Link>
+            <span>•</span>
+            <Link href="/analytics" className="hover:text-white font-semibold">Analytics</Link>
+            <span>•</span>
             <Link href="/about" className="hover:text-white">About</Link>
             <span>•</span>
             <Link href="/contact" className="hover:text-white">Contact</Link>

@@ -217,6 +217,13 @@ export function AuctioneerLiveConsole({
             {muted ? "Muted" : "Sound On"}
           </button>
           <Link
+            href={`/auction/${auction.slug}/summary`}
+            target="_blank"
+            className="flex items-center gap-1.5 px-3 py-2 bg-amber-500/15 border border-amber-500/40 text-[#F59E0B] hover:bg-amber-500/25 text-xs font-bold rounded"
+          >
+            AI Scout
+          </Link>
+          <Link
             href={`/auction/${auction.slug}/live`}
             target="_blank"
             className="flex items-center gap-1.5 px-3.5 py-2 bg-[#191D25] border border-[#303640] text-white hover:border-[#E53935] text-xs font-bold rounded"
