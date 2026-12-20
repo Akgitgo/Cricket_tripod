@@ -69,14 +69,14 @@ export function AuctioneerLiveConsole({
     [players, auction.current_player_id]
   );
 
-  const setPlayers = useMemo(
+  const playersInSet = useMemo(
     () => players.filter((p) => p.set_name === selectedSet),
     [players, selectedSet]
   );
 
   const upcomingInSet = useMemo(
-    () => setPlayers.filter((p) => p.status === "upcoming"),
-    [setPlayers]
+    () => playersInSet.filter((p) => p.status === "upcoming"),
+    [playersInSet]
   );
 
   const nextBidSuggestion = useMemo(() => {
@@ -296,7 +296,7 @@ export function AuctioneerLiveConsole({
           </div>
 
           <div className="overflow-y-auto divide-y divide-[#303640] flex-1">
-            {setPlayers.map((p) => (
+            {playersInSet.map((p) => (
               <div
                 key={p.id}
                 className={`p-3 flex items-center justify-between gap-2 text-xs ${

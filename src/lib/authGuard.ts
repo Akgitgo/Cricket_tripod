@@ -3,6 +3,21 @@
 import { redirect } from "next/navigation";
 import { getServerSupabase, getServerSupabaseAdmin } from "@/lib/supabaseServer";
 
+const ALLOWED_ADMIN_ROLES = [
+  "superadmin",
+  "admin",
+  "editor",
+  "author",
+  "writer",
+  "contributor",
+];
+
+/**
+ * STRICT fail-closed admin guard.
+ * - Requires an active Supabase Auth session.
+ * - Requires an explicit profile row in public.profiles with an allowed editorial role.
+ * - NEVER auto-promotes users or fails open on errors.
+ */
 export async function requireAdmin() {
   const supabase = await getServerSupabase();
 
@@ -15,35 +30,28 @@ export async function requireAdmin() {
     redirect("/admin/login");
   }
 
-  // Verify role in profiles table using admin client to ensure RLS doesn't block verification
+  let profile: { role: string; name: string; email: string } | null = null;
+
   try {
     const admin = getServerSupabaseAdmin();
-    const { data: profile } = await admin
+    const { data, error: profileError } = await admin
       .from("profiles")
       .select("role, name, email")
       .eq("id", user.id)
-      .single();
+      .maybeSingle();
 
-    const allowedRoles = ["superadmin", "admin", "editor", "author", "writer", "contributor"];
-    
-    // If no profile found yet, create a default superadmin profile for the first admin
-    if (!profile) {
-      await admin.from("profiles").upsert({
-        id: user.id,
-        name: user.user_metadata?.name || user.email?.split("@")[0] || "Admin",
-        email: user.email || "",
-        role: "superadmin",
-      });
-      return { user, role: "superadmin", profile: { name: user.email, role: "superadmin" } };
+    if (profileError) {
+      redirect("/admin/login?error=auth_verification_failed");
     }
 
-    if (!allowedRoles.includes(profile.role)) {
-      redirect("/admin/login?error=unauthorized_role");
-    }
-
-    return { user, role: profile.role as string, profile };
-  } catch (err) {
-    // If DB check fails or table is fresh, still allow authenticated user if they are signed in
-    return { user, role: "superadmin", profile: { name: user.email, role: "superadmin" } };
+    profile = data;
+  } catch {
+    redirect("/admin/login?error=auth_verification_failed");
   }
+
+  if (!profile || !ALLOWED_ADMIN_ROLES.includes(profile.role)) {
+    redirect("/admin/login?error=unauthorized_role");
+  }
+
+  return { user, role: profile.role, profile };
 }

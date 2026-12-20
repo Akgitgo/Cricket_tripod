@@ -133,14 +133,8 @@ function AdminLoginForm() {
             Send Magic Link
           </button>
 
-          <p className="mt-4 text-center text-xs text-[#A3A8B3]">
-            Need an admin account?{" "}
-            <a
-              href={`/admin/register?next=${encodeURIComponent(next)}`}
-              className="text-[#E53935] hover:underline font-semibold"
-            >
-              Sign up
-            </a>
+          <p className="mt-4 text-center text-[11px] text-[#A3A8B3]">
+            Invite-only access. New accounts can only be added by an existing admin.
           </p>
         </div>
 

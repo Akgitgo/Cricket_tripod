@@ -52,15 +52,15 @@ export async function middleware(request: NextRequest) {
       data: { user },
     } = await supabase.auth.getUser();
 
-    // 1. If trying to visit /admin/login or /admin/register while ALREADY logged in -> send to /admin
-    if (pathname === "/admin/login" || pathname === "/admin/register") {
+    // 1. If trying to visit /admin/login while ALREADY logged in -> send to /admin
+    if (pathname === "/admin/login") {
       if (user) {
         return NextResponse.redirect(new URL("/admin", request.url));
       }
       return response;
     }
 
-    // 2. If trying to visit ANY admin page (/admin, /admin/auctions, /admin/articles, etc.) without an active session -> BLOCK and REDIRECT
+    // 2. If trying to visit ANY admin page (/admin, /admin/register, /admin/auctions, etc.) without an active session -> BLOCK and REDIRECT
     if (!user) {
       const loginUrl = new URL("/admin/login", request.url);
       loginUrl.searchParams.set("next", pathname);

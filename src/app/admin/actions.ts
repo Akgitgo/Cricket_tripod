@@ -1,6 +1,7 @@
 "use server";
 
 import { getServerSupabase, getServerSupabaseAdmin } from "@/lib/supabaseServer";
+import { requireAdmin } from "@/lib/authGuard";
 import { redirect } from "next/navigation";
 
 export interface RegisterAdminInput {
@@ -10,75 +11,86 @@ export interface RegisterAdminInput {
   role?: string;
 }
 
+const ASSIGNABLE_ROLES = ["admin", "editor", "author", "writer", "contributor"];
+
 /**
- * Server action to register a new administrator or editor account.
- * Uses service role to automatically confirm email and seed public.profiles.
+ * SECURED server action to create a new admin/editorial account.
+ * ONLY an already-authenticated superadmin or admin can invoke this.
+ * Public sign-up is strictly disabled.
  */
 export async function registerAdminAccountAction(input: RegisterAdminInput) {
-  const { name, email, password, role = "superadmin" } = input;
+  const caller = await requireAdmin();
+
+  if (!["superadmin", "admin"].includes(caller.role)) {
+    return { error: "Forbidden: only admins can create new team accounts." };
+  }
+
+  const { name, email, password, role = "editor" } = input;
 
   if (!email || !password || !name) {
-    return { error: "Please provide your name, email, and password." };
+    return { error: "Please provide name, email, and password." };
   }
 
-  if (password.length < 6) {
-    return { error: "Password must be at least 6 characters long." };
+  if (password.length < 8) {
+    return { error: "Password must be at least 8 characters long." };
   }
+
+  const requestedRole = role.toLowerCase();
+  if (requestedRole === "superadmin" && caller.role !== "superadmin") {
+    return { error: "Forbidden: only a superadmin can assign the superadmin role." };
+  }
+
+  const finalRole =
+    requestedRole === "superadmin" && caller.role === "superadmin"
+      ? "superadmin"
+      : ASSIGNABLE_ROLES.includes(requestedRole)
+        ? requestedRole
+        : "editor";
 
   try {
     const admin = getServerSupabaseAdmin();
 
-    // 1. Check if user already exists
+    // Prevent blindly overwriting existing user passwords
     const { data: existingUserList } = await admin.auth.admin.listUsers();
     const existing = existingUserList?.users?.find(
-      (u) => u.email?.toLowerCase() === email.toLowerCase()
+      (u) => u.email?.toLowerCase() === email.trim().toLowerCase()
     );
 
-    let userId: string;
-
     if (existing) {
-      userId = existing.id;
-      // Update password and metadata if existing
-      await admin.auth.admin.updateUserById(userId, {
-        password,
-        email_confirm: true,
-        user_metadata: { name, role },
-      });
-    } else {
-      // Create new user with email pre-confirmed
-      const { data: newUser, error: createError } = await admin.auth.admin.createUser({
-        email,
-        password,
-        email_confirm: true,
-        user_metadata: { name, role },
-      });
-
-      if (createError || !newUser?.user) {
-        return { error: createError?.message || "Failed to create authentication user." };
-      }
-      userId = newUser.user.id;
+      return {
+        error: "An account with this email already exists. Reset its password from Supabase Dashboard if needed.",
+      };
     }
 
-    // 2. Ensure profile exists in public.profiles table
+    const { data: newUser, error: createError } = await admin.auth.admin.createUser({
+      email: email.trim(),
+      password,
+      email_confirm: true,
+      user_metadata: { name: name.trim(), role: finalRole },
+    });
+
+    if (createError || !newUser?.user) {
+      return { error: createError?.message || "Failed to create authentication user." };
+    }
+
     const { error: profileError } = await admin.from("profiles").upsert(
       {
-        id: userId,
-        name,
-        email,
-        role,
+        id: newUser.user.id,
+        name: name.trim(),
+        email: email.trim(),
+        role: finalRole,
         updated_at: new Date().toISOString(),
       },
       { onConflict: "id" }
     );
 
     if (profileError) {
-      console.error("Warning: Profile upsert error:", profileError.message);
-      // Profile table might have unique constraints or trigger, proceed if user is created
+      return { error: `User created but profile role assignment failed: ${profileError.message}` };
     }
 
-    return { success: true, email, userId };
+    return { success: true, email: email.trim(), userId: newUser.user.id, role: finalRole };
   } catch (err: unknown) {
-    const message = err instanceof Error ? err.message : "Failed to register account";
+    const message = err instanceof Error ? err.message : "Failed to create account";
     return { error: message };
   }
 }

@@ -13,8 +13,8 @@ export default function AdminLayout({
 }) {
   const pathname = usePathname();
 
-  // Do not show admin sidebar or CMS header on login / register pages
-  if (pathname === "/admin/login" || pathname === "/admin/register") {
+  // Do not show admin sidebar or CMS header on login page
+  if (pathname === "/admin/login") {
     return <>{children}</>;
   }
 
