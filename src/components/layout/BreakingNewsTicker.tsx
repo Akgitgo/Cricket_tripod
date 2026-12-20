@@ -1,13 +1,38 @@
 "use client";
 
-import React from "react";
+import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { BREAKING_TICKER_ITEMS } from "@/data/mockArticles";
 import { useLanguage } from "@/context/LanguageContext";
-import { Zap } from "lucide-react";
+import type { LiveNewsItem } from "@/app/api/live-news/route";
 
 export function BreakingNewsTicker() {
   const { language, t } = useLanguage();
+  const [liveItems, setLiveItems] = useState<LiveNewsItem[]>([]);
+
+  useEffect(() => {
+    let active = true;
+    fetch("/api/live-news")
+      .then((r) => r.json())
+      .then((data) => {
+        if (active && Array.isArray(data.items) && data.items.length > 0) {
+          setLiveItems(data.items.slice(0, 8));
+        }
+      })
+      .catch(() => {});
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  const tickerEntries =
+    liveItems.length > 0
+      ? liveItems.map((i) => ({ text: i.title, href: i.link, external: true }))
+      : BREAKING_TICKER_ITEMS.map((item) => ({
+          text: language === "hi" ? item.hi : item.en,
+          href: null as string | null,
+          external: false,
+        }));
 
   return (
     <div className="bg-[#191D25] border-b border-[#303640] text-xs py-2 px-3 sm:px-6 relative overflow-hidden z-40 select-none">
@@ -21,25 +46,28 @@ export function BreakingNewsTicker() {
         {/* Continuous Smooth Marquee Ticker */}
         <div className="overflow-hidden whitespace-nowrap flex-1 flex relative">
           <div className="animate-ticker flex items-center gap-8 text-[#A3A8B3]">
-            {BREAKING_TICKER_ITEMS.map((item, idx) => (
-              <span
-                key={`ticker-1-${idx}`}
-                className="inline-flex items-center gap-2 hover:text-white transition-colors cursor-pointer"
-              >
-                <span>{language === "hi" ? item.hi : item.en}</span>
-                <span className="text-[#303640]">•</span>
-              </span>
-            ))}
-            {/* Seamless repetition */}
-            {BREAKING_TICKER_ITEMS.map((item, idx) => (
-              <span
-                key={`ticker-2-${idx}`}
-                className="inline-flex items-center gap-2 hover:text-white transition-colors cursor-pointer"
-              >
-                <span>{language === "hi" ? item.hi : item.en}</span>
-                <span className="text-[#303640]">•</span>
-              </span>
-            ))}
+            {[...tickerEntries, ...tickerEntries].map((item, idx) =>
+              item.href ? (
+                <a
+                  key={`ticker-${idx}`}
+                  href={item.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 hover:text-white transition-colors"
+                >
+                  <span>{item.text}</span>
+                  <span className="text-[#303640]">•</span>
+                </a>
+              ) : (
+                <span
+                  key={`ticker-${idx}`}
+                  className="inline-flex items-center gap-2 hover:text-white transition-colors cursor-pointer"
+                >
+                  <span>{item.text}</span>
+                  <span className="text-[#303640]">•</span>
+                </span>
+              )
+            )}
           </div>
         </div>
 

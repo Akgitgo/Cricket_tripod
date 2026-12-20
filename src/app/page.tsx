@@ -10,6 +10,7 @@ import { MOCK_VIDEOS } from "@/data/mockVideos";
 import { IPL_TEAMS } from "@/data/teams";
 import { SITE_CONFIG } from "@/config/site";
 import { MatchCentersWidget } from "@/components/home/MatchCentersWidget";
+import { LiveWireSection } from "@/components/home/LiveWireSection";
 import { HeroFeatured } from "@/components/home/HeroFeatured";
 import { PollWidget } from "@/components/home/PollWidget";
 import { NewsCard } from "@/components/cards/NewsCard";
@@ -72,6 +73,9 @@ export default function HomePage() {
       <MatchCentersWidget />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 space-y-14">
+        {/* LIVE RSS NEWS WIRE (TODAY) */}
+        <LiveWireSection />
+
         {/* ============================================================== */}
         {/* SECTION 3: HERO STORY SECTION */}
         {/* ============================================================== */}
