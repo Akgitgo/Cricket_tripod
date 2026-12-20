@@ -1,15 +1,34 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { MOCK_VIDEOS } from "@/data/mockVideos";
 import { VideoCard } from "@/components/cards/VideoCard";
-import { Tv, Youtube, Play, Sparkles, ExternalLink } from "lucide-react";
+import { Tv, Youtube, ExternalLink } from "lucide-react";
 import { SITE_CONFIG } from "@/config/site";
+import type { Video } from "@/types";
 
 export default function VideosPage() {
   const [selectedTab, setSelectedTab] = useState<string>("all");
+  const [liveVideos, setLiveVideos] = useState<Video[]>([]);
 
-  const filteredVideos = MOCK_VIDEOS.filter((vid) => {
+  useEffect(() => {
+    let active = true;
+    fetch("/api/live-videos")
+      .then((r) => r.json())
+      .then((data) => {
+        if (active && Array.isArray(data.items) && data.items.length > 0) {
+          setLiveVideos(data.items as Video[]);
+        }
+      })
+      .catch(() => {});
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  const allVideos = liveVideos.length > 0 ? liveVideos : MOCK_VIDEOS;
+
+  const filteredVideos = allVideos.filter((vid) => {
     if (selectedTab === "all") return true;
     if (selectedTab === "shorts") return vid.type === "short";
     if (selectedTab === "podcasts") return vid.type === "podcast";

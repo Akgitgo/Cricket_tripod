@@ -47,7 +47,7 @@ export default function AdminArticlesPage() {
       content: newContent || "Full article text prepared for Supabase storage.",
       category: newCategory as any,
       tags: ["Cricket", "Exclusive"],
-      cover_image: "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?q=80&w=1200&auto=format&fit=crop",
+      cover_image: "/images/hero-ipl-stadium.jpg",
       author: {
         id: "auth-1",
         name: "Arjun Venkat",

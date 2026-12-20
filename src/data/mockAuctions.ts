@@ -73,7 +73,7 @@ export const MOCK_AUCTION_PLAYERS: AuctionPlayer[] = [
     ipl_matches: 111,
     ipl_runs: 3284,
     ipl_wickets: 0,
-    image: "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?q=80&w=600&auto=format&fit=crop",
+    image: "/images/hero-ipl-stadium.jpg",
   },
   {
     id: "p-2",
@@ -89,7 +89,7 @@ export const MOCK_AUCTION_PLAYERS: AuctionPlayer[] = [
     ipl_matches: 115,
     ipl_runs: 3127,
     ipl_wickets: 0,
-    image: "https://images.unsplash.com/photo-1562077772-3ab1214041d0?q=80&w=600&auto=format&fit=crop",
+    image: "/images/cricket-auction-stage.jpg",
   },
   {
     id: "p-3",
@@ -105,7 +105,7 @@ export const MOCK_AUCTION_PLAYERS: AuctionPlayer[] = [
     ipl_matches: 65,
     ipl_runs: 28,
     ipl_wickets: 76,
-    image: "https://images.unsplash.com/photo-1531415074868-036b107e775a?q=80&w=600&auto=format&fit=crop",
+    image: "/images/cricket-tactics-ball.jpg",
   },
   {
     id: "p-4",
@@ -121,7 +121,7 @@ export const MOCK_AUCTION_PLAYERS: AuctionPlayer[] = [
     ipl_matches: 107,
     ipl_runs: 3582,
     ipl_wickets: 0,
-    image: "https://images.unsplash.com/photo-1517649763962-0c623266ddc0?q=80&w=600&auto=format&fit=crop",
+    image: "/images/team-india-action.jpg",
   },
   {
     id: "p-5",
@@ -137,7 +137,7 @@ export const MOCK_AUCTION_PLAYERS: AuctionPlayer[] = [
     ipl_matches: 41,
     ipl_runs: 113,
     ipl_wickets: 51,
-    image: "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?q=80&w=600&auto=format&fit=crop",
+    image: "/images/hero-ipl-stadium.jpg",
   },
   {
     id: "p-6",
@@ -153,7 +153,7 @@ export const MOCK_AUCTION_PLAYERS: AuctionPlayer[] = [
     ipl_matches: 60,
     ipl_runs: 378,
     ipl_wickets: 37,
-    image: "https://images.unsplash.com/photo-1589487391730-58f20eb2c308?q=80&w=600&auto=format&fit=crop",
+    image: "/images/team-india-action.jpg",
   },
   {
     id: "p-7",
@@ -167,7 +167,7 @@ export const MOCK_AUCTION_PLAYERS: AuctionPlayer[] = [
     ipl_matches: 62,
     ipl_runs: 1560,
     ipl_wickets: 0,
-    image: "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?q=80&w=600&auto=format&fit=crop",
+    image: "/images/hero-ipl-stadium.jpg",
   },
   {
     id: "p-8",
@@ -181,7 +181,7 @@ export const MOCK_AUCTION_PLAYERS: AuctionPlayer[] = [
     ipl_matches: 184,
     ipl_runs: 6565,
     ipl_wickets: 0,
-    image: "https://images.unsplash.com/photo-1517649763962-0c623266ddc0?q=80&w=600&auto=format&fit=crop",
+    image: "/images/team-india-action.jpg",
   },
   {
     id: "p-9",
@@ -197,7 +197,7 @@ export const MOCK_AUCTION_PLAYERS: AuctionPlayer[] = [
     ipl_matches: 39,
     ipl_runs: 939,
     ipl_wickets: 11,
-    image: "https://images.unsplash.com/photo-1531415074868-036b107e775a?q=80&w=600&auto=format&fit=crop",
+    image: "/images/cricket-tactics-ball.jpg",
   },
   {
     id: "p-10",
@@ -213,6 +213,6 @@ export const MOCK_AUCTION_PLAYERS: AuctionPlayer[] = [
     ipl_matches: 176,
     ipl_runs: 311,
     ipl_wickets: 181,
-    image: "https://images.unsplash.com/photo-1562077772-3ab1214041d0?q=80&w=600&auto=format&fit=crop",
+    image: "/images/cricket-auction-stage.jpg",
   },
 ];

@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
+import type { Video } from "@/types";
 import Link from "next/link";
 import Image from "next/image";
 import { MOCK_ARTICLES } from "@/data/mockArticles";
@@ -36,6 +37,22 @@ import {
 export default function HomePage() {
   const { language, t } = useLanguage();
   const [newsCategoryFilter, setNewsCategoryFilter] = useState<string>("all");
+  const [liveVideos, setLiveVideos] = useState<Video[]>([]);
+
+  useEffect(() => {
+    let active = true;
+    fetch("/api/live-videos")
+      .then((r) => r.json())
+      .then((data) => {
+        if (active && Array.isArray(data.items) && data.items.length > 0) {
+          setLiveVideos(data.items as Video[]);
+        }
+      })
+      .catch(() => {});
+    return () => {
+      active = false;
+    };
+  }, []);
 
   const leadStory = MOCK_ARTICLES[0];
   const secondaryStories = MOCK_ARTICLES.slice(1, 4);
@@ -58,8 +75,8 @@ export default function HomePage() {
   // Section 8: Trending Stories
   const trendingStories = MOCK_ARTICLES.filter((a) => a.is_trending).slice(0, 4);
 
-  // Section 9: Latest Videos
-  const featuredVideos = MOCK_VIDEOS.slice(0, 3);
+  // Section 9: Latest Videos (live YouTube feed first)
+  const featuredVideos = liveVideos.length > 0 ? liveVideos.slice(0, 3) : MOCK_VIDEOS.slice(0, 3);
 
   // Section 11: Fan Poll
   const activePoll = MOCK_POLLS[0];

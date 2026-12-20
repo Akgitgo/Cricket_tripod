@@ -24,7 +24,7 @@ export default function AdminVideosPage() {
       youtube_id: youtubeId || "dQw4w9WgXcQ",
       type,
       category,
-      thumbnail: "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?q=80&w=800&auto=format&fit=crop",
+      thumbnail: "/images/hero-ipl-stadium.jpg",
       duration,
       views: "1.2K",
       published_at: new Date().toISOString(),

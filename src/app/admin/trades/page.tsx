@@ -31,7 +31,7 @@ export default function AdminTradesPage() {
       id: `trade-${Date.now()}`,
       slug,
       player_name: playerName,
-      player_image: "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?q=80&w=800&auto=format&fit=crop",
+      player_image: "/images/hero-ipl-stadium.jpg",
       role,
       country: "India",
       from_team: fromTeam,

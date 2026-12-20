@@ -6,12 +6,12 @@ import { Upload, Image as ImageIcon } from "lucide-react";
 
 export default function AdminMediaPage() {
   const mediaItems = [
-    { name: "mega-auction-jeddah.jpg", size: "2.4 MB", url: "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?q=80&w=600&auto=format&fit=crop" },
-    { name: "bumrah-yorker-seam.jpg", size: "1.8 MB", url: "https://images.unsplash.com/photo-1531415074868-036b107e775a?q=80&w=600&auto=format&fit=crop" },
-    { name: "gautam-gambhir-tactics.jpg", size: "3.1 MB", url: "https://images.unsplash.com/photo-1589487391730-58f20eb2c308?q=80&w=600&auto=format&fit=crop" },
-    { name: "chinnaswamy-night-crowd.jpg", size: "4.0 MB", url: "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?q=80&w=600&auto=format&fit=crop" },
-    { name: "jaiswal-cover-drive.jpg", size: "2.2 MB", url: "https://images.unsplash.com/photo-1562077772-3ab1214041d0?q=80&w=600&auto=format&fit=crop" },
-    { name: "starc-fast-spell.jpg", size: "1.5 MB", url: "https://images.unsplash.com/photo-1517649763962-0c623266ddc0?q=80&w=600&auto=format&fit=crop" },
+    { name: "mega-auction-jeddah.jpg", size: "2.4 MB", url: "/images/hero-ipl-stadium.jpg" },
+    { name: "bumrah-yorker-seam.jpg", size: "1.8 MB", url: "/images/cricket-tactics-ball.jpg" },
+    { name: "gautam-gambhir-tactics.jpg", size: "3.1 MB", url: "/images/team-india-action.jpg" },
+    { name: "chinnaswamy-night-crowd.jpg", size: "4.0 MB", url: "/images/hero-ipl-stadium.jpg" },
+    { name: "jaiswal-cover-drive.jpg", size: "2.2 MB", url: "/images/cricket-auction-stage.jpg" },
+    { name: "starc-fast-spell.jpg", size: "1.5 MB", url: "/images/team-india-action.jpg" },
   ];
 
   return (

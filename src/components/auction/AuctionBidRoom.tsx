@@ -22,7 +22,7 @@ const AVAILABLE_BLOCK: BlockPlayer[] = [
     name: "Devdutt Padikkal",
     role: "Top-Order Left-Handed Batsman",
     base_price_cr: 2.0,
-    image: "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?q=80&w=600&auto=format&fit=crop",
+    image: "/images/hero-ipl-stadium.jpg",
     caps: 62,
   },
   {
@@ -30,7 +30,7 @@ const AVAILABLE_BLOCK: BlockPlayer[] = [
     name: "Washington Sundar",
     role: "Spin-Bowling All-Rounder",
     base_price_cr: 2.0,
-    image: "https://images.unsplash.com/photo-1589487391730-58f20eb2c308?q=80&w=600&auto=format&fit=crop",
+    image: "/images/team-india-action.jpg",
     caps: 60,
   },
   {
@@ -38,7 +38,7 @@ const AVAILABLE_BLOCK: BlockPlayer[] = [
     name: "T Natarajan",
     role: "Left-Arm Yorker Specialist",
     base_price_cr: 1.5,
-    image: "https://images.unsplash.com/photo-1531415074868-036b107e775a?q=80&w=600&auto=format&fit=crop",
+    image: "/images/cricket-tactics-ball.jpg",
     caps: 48,
   },
 ];
