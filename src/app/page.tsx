@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
-import type { Video } from "@/types";
+import type { CricketVideo } from "@/types";
 import Link from "next/link";
 import Image from "next/image";
 import { MOCK_ARTICLES } from "@/data/mockArticles";
@@ -37,7 +37,7 @@ import {
 export default function HomePage() {
   const { language, t } = useLanguage();
   const [newsCategoryFilter, setNewsCategoryFilter] = useState<string>("all");
-  const [liveVideos, setLiveVideos] = useState<Video[]>([]);
+  const [liveVideos, setLiveVideos] = useState<CricketVideo[]>([]);
 
   useEffect(() => {
     let active = true;
@@ -45,7 +45,7 @@ export default function HomePage() {
       .then((r) => r.json())
       .then((data) => {
         if (active && Array.isArray(data.items) && data.items.length > 0) {
-          setLiveVideos(data.items as Video[]);
+          setLiveVideos(data.items as CricketVideo[]);
         }
       })
       .catch(() => {});

@@ -5,11 +5,11 @@ import { MOCK_VIDEOS } from "@/data/mockVideos";
 import { VideoCard } from "@/components/cards/VideoCard";
 import { Tv, Youtube, ExternalLink } from "lucide-react";
 import { SITE_CONFIG } from "@/config/site";
-import type { Video } from "@/types";
+import type { CricketVideo } from "@/types";
 
 export default function VideosPage() {
   const [selectedTab, setSelectedTab] = useState<string>("all");
-  const [liveVideos, setLiveVideos] = useState<Video[]>([]);
+  const [liveVideos, setLiveVideos] = useState<CricketVideo[]>([]);
 
   useEffect(() => {
     let active = true;
@@ -17,7 +17,7 @@ export default function VideosPage() {
       .then((r) => r.json())
       .then((data) => {
         if (active && Array.isArray(data.items) && data.items.length > 0) {
-          setLiveVideos(data.items as Video[]);
+          setLiveVideos(data.items as CricketVideo[]);
         }
       })
       .catch(() => {});
