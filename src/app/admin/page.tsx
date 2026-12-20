@@ -8,7 +8,7 @@ import { Database, Gavel, FileText, Repeat, Video } from "lucide-react";
 export default async function AdminDashboardPage() {
   await requireAdmin();
 
-  const supabase = getServerSupabase();
+  const supabase = await getServerSupabase();
 
   const [{ data: articles }, { data: trades }, { data: videos }] = await Promise.all([
     supabase.from("articles").select("id,title,category,published_at").order("published_at", { ascending: false }).limit(5),
