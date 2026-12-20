@@ -1,13 +1,8 @@
 "use client";
 
-import { useState } from "react";
-import { useRouter } from "next/navigation";
-import { createClient } from "@supabase/supabase-js";
-
-const supabase = createClient(
-  process.env.NEXT_PUBLIC_SUPABASE_URL!,
-  process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
-);
+import { Suspense, useState } from "react";
+import { useRouter, useSearchParams } from "next/navigation";
+import { supabase } from "@/lib/supabase";
 
 // The URL Supabase will redirect to after magic link click.
 // Must be whitelisted in Supabase → Authentication → URL Configuration → Redirect URLs.
@@ -15,13 +10,16 @@ const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL ||
   (typeof window !== "undefined" ? window.location.origin : "http://localhost:3000");
 
-export default function AdminLoginPage() {
+function AdminLoginForm() {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [error, setError] = useState<string | null>(null);
   const [info, setInfo] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
   const router = useRouter();
+  const searchParams = useSearchParams();
+  const next = searchParams.get("next") || "/admin";
+  const urlError = searchParams.get("error");
 
   const handleLogin = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -33,7 +31,7 @@ export default function AdminLoginPage() {
     if (error) {
       setError(error.message);
     } else {
-      router.push("/admin");
+      router.push(next);
       router.refresh();
     }
   };
@@ -48,19 +46,13 @@ export default function AdminLoginPage() {
       options: {
         // After clicking the magic link, Supabase sends the user here.
         // This route exchanges the code for a session and redirects to /admin.
-        emailRedirectTo: `${SITE_URL}/auth/callback?next=/admin`,
+        emailRedirectTo: `${SITE_URL}/auth/callback?next=${encodeURIComponent(next)}`,
       },
     });
     setLoading(false);
     if (error) setError(error.message);
     else setInfo("Magic link sent! Check your email and click the link to sign in.");
   };
-
-  // Show error from callback redirect if present
-  const urlError =
-    typeof window !== "undefined"
-      ? new URLSearchParams(window.location.search).get("error")
-      : null;
 
   return (
     <div className="min-h-screen bg-[#111318] flex items-center justify-center p-4">
@@ -143,7 +135,10 @@ export default function AdminLoginPage() {
 
           <p className="mt-4 text-center text-xs text-[#A3A8B3]">
             Need an admin account?{" "}
-            <a href="/admin/register" className="text-[#E53935] hover:underline font-semibold">
+            <a
+              href={`/admin/register?next=${encodeURIComponent(next)}`}
+              className="text-[#E53935] hover:underline font-semibold"
+            >
               Sign up
             </a>
           </p>
@@ -154,5 +149,13 @@ export default function AdminLoginPage() {
         </p>
       </div>
     </div>
+  );
+}
+
+export default function AdminLoginPage() {
+  return (
+    <Suspense fallback={<div className="min-h-screen bg-[#111318]" />}>
+      <AdminLoginForm />
+    </Suspense>
   );
 }

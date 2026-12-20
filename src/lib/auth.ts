@@ -1,9 +1,6 @@
-import { createClient } from "@supabase/supabase-js";
+import { supabase } from "@/lib/supabase";
 
-export const supabasePublic = createClient(
-  process.env.NEXT_PUBLIC_SUPABASE_URL!,
-  process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
-);
+export const supabasePublic = supabase;
 
 export type Session = {
   access_token: string;
@@ -17,6 +14,6 @@ export type Session = {
 };
 
 export const getClientSession = async (): Promise<Session | null> => {
-  // In client, supabase auth handles session via localStorage; here we just return null placeholder.
+  // In client, supabase auth handles session via cookies; here we just return null placeholder.
   return null;
 };
