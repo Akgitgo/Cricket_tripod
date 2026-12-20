@@ -112,7 +112,7 @@ export default function AboutPage() {
           Terms of Service & Editorial Ethics
         </h3>
         <p className="text-xs text-[#A3A8B3] leading-relaxed">
-          Cricket Hustle is an independent digital media publication. Indian Premier League, BCCI, and franchise names and logos are trademarks of their respective owners and used strictly under fair-dealing editorial commentary standards. All Phase 1 simulation data is intended for educational and demonstration purposes.
+          Cricket Hustle is an independent digital media publication. Indian Premier League, BCCI, and franchise names and logos are trademarks of their respective owners and used strictly under fair-dealing editorial commentary standards.
         </p>
       </div>
     </div>

@@ -134,14 +134,6 @@ export default async function TradeDetailPage({
           </div>
         </div>
 
-        {/* Sample Disclaimer Banner */}
-        <div className="p-3 rounded-lg bg-[#191D25] border border-[#303640] flex items-center gap-2 text-xs text-[#F59E0B]">
-          <ShieldAlert className="w-4 h-4 shrink-0" />
-          <span>
-            Sample Scenario: This record is local demonstration data created for Cricket Hustle Phase 1. It does not reflect verified BCCI/IPL transactions.
-          </span>
-        </div>
-
         {/* Key Takeaways */}
         <div className="p-4 rounded-xl bg-[#191D25] border border-[#303640] space-y-2">
           <span className="text-[11px] font-bold uppercase tracking-wider text-[#F59E0B] block">

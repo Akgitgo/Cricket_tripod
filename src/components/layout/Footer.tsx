@@ -2,200 +2,118 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
-import { Youtube, Twitter, Instagram, ArrowUpRight, Flame } from "lucide-react";
+import { Mail, ArrowRight, CheckCircle2 } from "lucide-react";
 import { IPL_TEAMS } from "@/data/teams";
-import { SITE_CONFIG } from "@/config/site";
-import { useLanguage } from "@/context/LanguageContext";
+import { CricketLogo } from "@/components/common/CricketLogo";
+import { TeamBadge } from "@/components/common/TeamBadge";
 
 export function Footer() {
-  const { t } = useLanguage();
-  const [subscribed, setSubscribed] = useState(false);
   const [email, setEmail] = useState("");
+  const [subscribed, setSubscribed] = useState(false);
 
   const handleSubscribe = (e: React.FormEvent) => {
     e.preventDefault();
-    if (email) {
-      setSubscribed(true);
-      setEmail("");
-    }
+    if (!email.trim()) return;
+    setSubscribed(true);
+    setEmail("");
   };
 
   return (
-    <footer className="bg-[#111318] border-t border-[#303640] text-[#A3A8B3] text-sm mt-16">
-      {/* Newsletter Section */}
-      <div className="border-b border-[#303640] bg-[#191D25] py-10 px-4 sm:px-6">
-        <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
-          <div className="max-w-md">
-            <span className="text-[#E53935] font-extrabold text-xs uppercase tracking-wider block">
-              THE GAME NEVER STOPS.
+    <footer className="bg-[#111827] text-white mt-16 border-t border-slate-800">
+      {/* Newsletter Band */}
+      <div className="border-b border-slate-800">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+          <div className="max-w-xl space-y-1.5">
+            <span className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-widest text-[#FF8A24]">
+              <Mail className="w-3.5 h-3.5" /> Morning Cricket Briefing
             </span>
-            <h3 className="text-xl sm:text-2xl font-extrabold font-heading text-white mt-1">
-              Cricket Hustle Insider Briefing
-            </h3>
-            <p className="text-xs text-[#A3A8B3] mt-1">
-              Join cricket enthusiasts receiving our morning tactical reports, verified trade alerts, and auction briefs.
-            </p>
+            <h2 className="text-2xl sm:text-3xl font-extrabold font-heading text-white">
+              Get IPL trades, match analysis & auction intel before anyone else.
+            </h2>
           </div>
 
-          <div className="w-full md:w-auto max-w-md">
-            {subscribed ? (
-              <div className="bg-[#20242C] border border-emerald-500/40 text-emerald-400 text-xs font-bold px-4 py-3 rounded">
-                ✓ You are subscribed to Cricket Hustle Insider!
-              </div>
-            ) : (
-              <form onSubmit={handleSubscribe} className="flex gap-2">
-                <input
-                  type="email"
-                  required
-                  placeholder="Enter your email address"
-                  value={email}
-                  onChange={(e) => setEmail(e.target.value)}
-                  className="bg-[#111318] border border-[#303640] px-4 py-2.5 rounded text-sm text-white placeholder-[#A3A8B3] flex-1 focus:outline-none focus:border-[#E53935]"
-                />
-                <button
-                  type="submit"
-                  className="bg-[#E53935] hover:bg-[#C62828] text-white font-bold px-5 py-2.5 rounded text-sm transition-colors shrink-0"
-                >
-                  {t("subscribe")}
-                </button>
-              </form>
-            )}
-          </div>
+          {subscribed ? (
+            <div className="inline-flex items-center gap-2 px-4 py-3 rounded-lg bg-[#159B68]/15 border border-[#159B68]/40 text-emerald-300 text-sm font-semibold">
+              <CheckCircle2 className="w-4 h-4" /> You&apos;re subscribed to Cricket Hustle.
+            </div>
+          ) : (
+            <form onSubmit={handleSubscribe} className="w-full lg:w-auto flex flex-col sm:flex-row gap-2.5">
+              <input
+                type="email"
+                required
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
+                placeholder="Enter your email address"
+                className="sm:w-72 bg-slate-900 border border-slate-700 px-4 py-3 rounded-lg text-sm text-white placeholder-slate-400 focus:outline-none focus:border-[#F04438]"
+              />
+              <button
+                type="submit"
+                className="inline-flex items-center justify-center gap-1.5 px-5 py-3 bg-[#F04438] hover:bg-[#D92D20] text-white text-sm font-bold rounded-lg transition-colors"
+              >
+                Subscribe <ArrowRight className="w-4 h-4" />
+              </button>
+            </form>
+          )}
         </div>
       </div>
 
-      {/* Main Footer Links */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 py-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8">
-        {/* Brand Column */}
-        <div className="lg:col-span-2 space-y-4">
-          <Link href="/" className="flex items-center gap-2.5 group">
-            <div className="w-8 h-8 rounded bg-[#E53935] flex items-center justify-center font-heading font-black text-white text-sm">
-              ⚡
-            </div>
-            <div className="flex items-center">
-              <span className="font-heading font-extrabold text-lg tracking-tighter text-white">
-                CRICKET
-              </span>
-              <span className="font-heading font-extrabold text-lg tracking-tighter text-[#E53935] ml-1">
-                HUSTLE
-              </span>
-            </div>
-          </Link>
-          <p className="text-xs text-[#A3A8B3] leading-relaxed pr-6">
-            {t("footer_about")}
+      {/* Main Footer Columns */}
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 py-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
+        <div className="lg:col-span-4 space-y-4">
+          <CricketLogo variant="dark" size="lg" showTagline />
+          <p className="text-sm text-slate-400 leading-relaxed max-w-sm">
+            An independent Indian cricket digital media publication covering live scores, IPL trade intelligence, Team India tactics, and interactive fan auctions.
           </p>
-          <div className="flex items-center gap-3 pt-2">
-            <a
-              href={SITE_CONFIG.youtubeChannel.url}
-              target="_blank"
-              rel="noreferrer"
-              className="w-8 h-8 rounded bg-[#20242C] hover:bg-[#E53935] text-white flex items-center justify-center transition-colors"
-              aria-label="YouTube Channel"
-            >
-              <Youtube className="w-4 h-4" />
-            </a>
-            <a
-              href="https://twitter.com/crickethustle"
-              target="_blank"
-              rel="noreferrer"
-              className="w-8 h-8 rounded bg-[#20242C] hover:bg-[#E53935] text-white flex items-center justify-center transition-colors"
-              aria-label="Twitter Profile"
-            >
-              <Twitter className="w-4 h-4" />
-            </a>
-            <a
-              href="https://instagram.com/crickethustle"
-              target="_blank"
-              rel="noreferrer"
-              className="w-8 h-8 rounded bg-[#20242C] hover:bg-[#E53935] text-white flex items-center justify-center transition-colors"
-              aria-label="Instagram Profile"
-            >
-              <Instagram className="w-4 h-4" />
-            </a>
-          </div>
         </div>
 
-        {/* Coverage Desks */}
-        <div className="space-y-3">
-          <h4 className="text-xs font-bold text-white uppercase tracking-wider">
-            Editorial Desks
-          </h4>
-          <ul className="space-y-2 text-xs">
-            <li>
-              <Link href="/ipl" className="hover:text-white transition-colors">IPL Hub</Link>
-            </li>
-            <li>
-              <Link href="/trades" className="hover:text-white transition-colors">Trade Centre</Link>
-            </li>
-            <li>
-              <Link href="/auction" className="hover:text-white transition-colors">Auction Room</Link>
-            </li>
-            <li>
-              <Link href="/team-india" className="hover:text-white transition-colors">Team India</Link>
-            </li>
-            <li>
-              <Link href="/opinions" className="hover:text-white transition-colors">Opinions & Analysis</Link>
-            </li>
-            <li>
-              <Link href="/videos" className="hover:text-white transition-colors">Video Hub</Link>
-            </li>
+        <div className="lg:col-span-2 space-y-3">
+          <h3 className="text-xs font-bold uppercase tracking-wider text-slate-300">Sections</h3>
+          <ul className="space-y-2 text-sm text-slate-400">
+            <li><Link href="/live-scores" className="hover:text-white transition-colors">Live Scores</Link></li>
+            <li><Link href="/ipl" className="hover:text-white transition-colors">IPL Hub</Link></li>
+            <li><Link href="/trades" className="hover:text-white transition-colors">Trade Centre</Link></li>
+            <li><Link href="/team-india" className="hover:text-white transition-colors">Team India</Link></li>
+            <li><Link href="/auction" className="hover:text-white transition-colors">Auction Room</Link></li>
+            <li><Link href="/videos" className="hover:text-white transition-colors">Videos</Link></li>
+            <li><Link href="/opinions" className="hover:text-white transition-colors">Opinions</Link></li>
           </ul>
         </div>
 
-        {/* Franchise Direct Links */}
-        <div className="space-y-3">
-          <h4 className="text-xs font-bold text-white uppercase tracking-wider">
-            Franchises
-          </h4>
-          <div className="grid grid-cols-2 gap-1.5 text-xs">
+        <div className="lg:col-span-3 space-y-3">
+          <h3 className="text-xs font-bold uppercase tracking-wider text-slate-300">IPL Franchises</h3>
+          <div className="grid grid-cols-2 gap-2">
             {IPL_TEAMS.map((team) => (
               <Link
-                key={team.id}
-                href={`/ipl?team=${team.code.toLowerCase()}`}
-                className="hover:text-white transition-colors flex items-center gap-1.5"
+                key={team.code}
+                href={`/teams/${team.code.toLowerCase()}`}
+                className="inline-flex items-center gap-2 text-xs font-semibold text-slate-400 hover:text-white transition-colors"
               >
-                <span>{team.logo}</span>
+                <TeamBadge code={team.code} size="xs" />
                 <span>{team.code}</span>
               </Link>
             ))}
           </div>
         </div>
 
-        {/* Legal & About */}
-        <div className="space-y-3">
-          <h4 className="text-xs font-bold text-white uppercase tracking-wider">
-            Cricket Hustle
-          </h4>
-          <ul className="space-y-2 text-xs">
-            <li>
-              <Link href="/about" className="hover:text-white transition-colors">About Us</Link>
-            </li>
-            <li>
-              <Link href="/contact" className="hover:text-white transition-colors">Contact Desk</Link>
-            </li>
-            <li>
-              <Link href="/admin" className="hover:text-white transition-colors flex items-center gap-1">
-                <span>CMS Admin Preview</span>
-                <ArrowUpRight className="w-3 h-3 text-[#E53935]" />
-              </Link>
-            </li>
-            <li>
-              <Link href="/about#privacy" className="hover:text-white transition-colors">Privacy Policy</Link>
-            </li>
-            <li>
-              <Link href="/about#terms" className="hover:text-white transition-colors">Terms of Service</Link>
-            </li>
+        <div className="lg:col-span-3 space-y-3">
+          <h3 className="text-xs font-bold uppercase tracking-wider text-slate-300">Publication</h3>
+          <ul className="space-y-2 text-sm text-slate-400">
+            <li><Link href="/ipl/playing-xi" className="hover:text-white transition-colors">Playing XI Builder</Link></li>
+            <li><Link href="/analytics" className="hover:text-white transition-colors">Stats & Compare Lab</Link></li>
+            <li><Link href="/about" className="hover:text-white transition-colors">About Us</Link></li>
+            <li><Link href="/contact" className="hover:text-white transition-colors">Contact Editorial</Link></li>
           </ul>
+          <p className="text-xs text-slate-500 pt-2 leading-relaxed">
+            Editorial disclaimer: Unconfirmed transfer reports are explicitly labelled. Trademarks belong to their respective owners.
+          </p>
         </div>
       </div>
 
       {/* Bottom Bar */}
-      <div className="border-t border-[#303640] py-6 px-4 sm:px-6 text-xs text-[#A3A8B3]">
-        <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p>© {new Date().getFullYear()} CRICKET HUSTLE. {t("all_rights_reserved")}</p>
-          <p className="text-[11px] text-[#A3A8B3]/80">
-            {t("disclaimer")}
-          </p>
+      <div className="border-t border-slate-800">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-5 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
+          <span>© {new Date().getFullYear()} Cricket Hustle. All rights reserved.</span>
+          <span className="font-semibold text-slate-400">THE GAME NEVER STOPS.</span>
         </div>
       </div>
     </footer>

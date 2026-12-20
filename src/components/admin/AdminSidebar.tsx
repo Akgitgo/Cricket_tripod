@@ -45,7 +45,7 @@ export function AdminSidebar() {
               CRICKET HUSTLE
             </span>
             <span className="block text-[9px] uppercase font-bold text-[#E53935] tracking-widest -mt-0.5">
-              CMS Prototype
+              Editorial CMS
             </span>
           </div>
         </Link>

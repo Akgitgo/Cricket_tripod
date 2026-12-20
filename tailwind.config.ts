@@ -12,34 +12,44 @@ const config: Config = {
       colors: {
         background: "var(--background)",
         foreground: "var(--foreground)",
-        charcoal: {
-          950: "#0B0D11",
-          900: "#111318", // Main background
-          850: "#15181F",
-          800: "#191D25", // Secondary background
-          750: "#1C212B",
-          700: "#20242C", // Card background
-          600: "#2B313C",
-          500: "#303640", // Borders
+        canvas: "#F5F6F8",
+        surface: "#FFFFFF",
+        ink: {
+          DEFAULT: "#111827",
+          secondary: "#64748B",
+          muted: "#94A3B8",
         },
+        line: "#E2E8F0",
         hustle: {
-          red: "#E53935", // Accent red
-          "red-dark": "#C62828",
-          "red-light": "#EF5350",
+          red: "#F04438",
+          "red-dark": "#D92D20",
+          "red-light": "#FEE4E2",
+          orange: "#FF8A24",
           gold: "#F59E0B",
           blue: "#0284C7",
-          green: "#10B981",
+          green: "#159B68",
+          dark: "#111827",
+        },
+        charcoal: {
+          950: "#0B0D11",
+          900: "#111827",
+          850: "#151A24",
+          800: "#1E2430",
+          750: "#1F2937",
+          700: "#20242C",
+          600: "#374151",
+          500: "#475569",
         },
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",
       },
       fontFamily: {
-        heading: ["var(--font-space-grotesk)", "sans-serif"],
+        heading: ["var(--font-manrope)", "sans-serif"],
         sans: ["var(--font-inter)", "sans-serif"],
       },
       animation: {
-        ticker: "ticker 35s linear infinite",
+        ticker: "ticker 42s linear infinite",
       },
       keyframes: {
         ticker: {

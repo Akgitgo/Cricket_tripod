@@ -20,7 +20,7 @@ export default async function AdminDashboardPage() {
     { label: "Total Articles",       value: (articles?.length ?? 0).toString(), trend: "Live from Supabase",  icon: FileText, color: "text-sky-400" },
     { label: "Active Trade Reports", value: (trades?.length   ?? 0).toString(), trend: "Live from Supabase",  icon: Repeat,   color: "text-[#E53935]" },
     { label: "Video Count",          value: (videos?.length   ?? 0).toString(), trend: "Live from Supabase",  icon: Video,    color: "text-[#F59E0B]" },
-    { label: "Upcoming Auctions",    value: "—",                                trend: "Phase 4 feature",     icon: Gavel,    color: "text-emerald-400" },
+    { label: "Upcoming Auctions",    value: "—",                                trend: "Manage in Auctions",  icon: Gavel,    color: "text-emerald-400" },
   ];
 
   return (
@@ -29,12 +29,12 @@ export default async function AdminDashboardPage() {
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
           <h1 className="text-2xl sm:text-3xl font-extrabold font-heading text-white">Editorial CMS Dashboard</h1>
-          <p className="text-xs sm:text-sm text-[#A3A8B3] mt-1">Authenticated admin view — Phase 2 live.</p>
+          <p className="text-xs sm:text-sm text-[#A3A8B3] mt-1">Manage stories, trades, auctions, and live broadcasts.</p>
         </div>
         <div className="p-3 bg-[#20242C] border border-[#303640] rounded flex items-center gap-3 shrink-0">
           <Database className="w-5 h-5 text-[#E53935]" />
           <div className="text-xs">
-            <span className="font-bold text-white block">Phase 2 Active</span>
+            <span className="font-bold text-white block">Live</span>
             <span className="text-[11px] text-[#A3A8B3]">Connected to Supabase</span>
           </div>
         </div>

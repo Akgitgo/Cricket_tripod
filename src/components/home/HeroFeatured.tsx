@@ -2,12 +2,11 @@
 
 import React from "react";
 import Link from "next/link";
-import Image from "next/image";
+import { ArrowRight, Clock } from "lucide-react";
 import { Article } from "@/types";
 import { formatTimeAgo } from "@/lib/utils";
-import { Badge } from "@/components/common/Badge";
-import { Clock, ArrowRight, Flame } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
+import { EditorialImage } from "@/components/common/EditorialImage";
 
 interface HeroFeaturedProps {
   leadStory: Article;
@@ -15,135 +14,99 @@ interface HeroFeaturedProps {
 }
 
 export function HeroFeatured({ leadStory, secondaryStories }: HeroFeaturedProps) {
-  const { language, t } = useLanguage();
+  const { language } = useLanguage();
 
-  const leadTitle = (language === "hi" && leadStory.title_hi) ? leadStory.title_hi : leadStory.title;
-  const leadSummary = (language === "hi" && leadStory.summary_hi) ? leadStory.summary_hi : leadStory.summary;
+  const leadTitle = language === "hi" && leadStory.title_hi ? leadStory.title_hi : leadStory.title;
+  const leadSummary =
+    language === "hi" && leadStory.summary_hi ? leadStory.summary_hi : leadStory.summary;
 
   return (
-    <section className="py-6">
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
-        {/* Main Lead Story (Takes 7 columns on desktop) */}
-        <div className="lg:col-span-7 xl:col-span-8">
-          <Link
-            href={`/news/${leadStory.slug}`}
-            className="group relative block rounded-2xl overflow-hidden bg-[#20242C] border border-[#303640] hover:border-[#E53935] transition-all h-[400px] sm:h-[460px] md:h-[500px]"
-          >
-            {/* Background Image */}
-            <Image
-              src={leadStory.cover_image}
-              alt={leadTitle}
-              fill
-              priority
-              className="object-cover group-hover:scale-105 transition-transform duration-500 brightness-[0.75] group-hover:brightness-[0.85]"
-              sizes="(max-width: 1024px) 100vw, 65vw"
-            />
-
-            {/* Gradient Overlay */}
-            <div className="absolute inset-0 bg-gradient-to-t from-[#111318] via-[#111318]/60 to-transparent" />
-
-            {/* Top Badges */}
-            <div className="absolute top-4 left-4 sm:top-6 sm:left-6 flex items-center gap-2 z-10">
-              <span className="bg-[#E53935] text-white text-[11px] font-black uppercase tracking-wider px-3 py-1 rounded shadow flex items-center gap-1.5">
-                <Flame className="w-3.5 h-3.5 fill-current" />
-                {t("section_hero")}
-              </span>
-              <span className="bg-[#111318]/80 text-[#A3A8B3] text-[11px] font-bold uppercase px-2.5 py-1 rounded border border-[#303640]">
-                {leadStory.category}
-              </span>
-            </div>
-
-            {/* Bottom Content Area */}
-            <div className="absolute bottom-0 inset-x-0 p-5 sm:p-8 z-10 flex flex-col justify-end">
-              <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-extrabold font-heading text-white group-hover:text-[#E53935] transition-colors leading-tight mb-3">
-                {leadTitle}
-              </h1>
-
-              <p className="text-xs sm:text-sm text-[#A3A8B3] line-clamp-2 sm:line-clamp-3 mb-4 leading-relaxed max-w-3xl">
-                {leadSummary}
-              </p>
-
-              <div className="flex items-center justify-between text-xs text-[#A3A8B3] pt-3 border-t border-[#303640]">
-                <div className="flex items-center gap-3">
-                  <div className="relative w-6 h-6 rounded-full overflow-hidden border border-[#303640]">
-                    <Image
-                      src={leadStory.author.avatar}
-                      alt={leadStory.author.name}
-                      fill
-                      className="object-cover"
-                      sizes="24px"
-                    />
-                  </div>
-                  <span className="text-white font-medium">{leadStory.author.name}</span>
-                  <span>•</span>
-                  <span>{formatTimeAgo(leadStory.published_at)}</span>
-                </div>
-                <div className="flex items-center gap-1 text-[#E53935] font-bold text-xs">
-                  <span>{t("read_more")}</span>
-                  <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-                </div>
-              </div>
-            </div>
-          </Link>
+    <section className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+      {/* Main Lead Story (8 cols) */}
+      <Link
+        href={`/news/${leadStory.slug}`}
+        className="lg:col-span-8 group editorial-card rounded-2xl overflow-hidden flex flex-col"
+      >
+        <div className="relative">
+          <EditorialImage
+            src={leadStory.cover_image}
+            alt={leadTitle}
+            aspectClass="aspect-[16/9]"
+            className="group-hover:scale-[1.03]"
+            priority
+          />
+          <span className="absolute top-4 left-4 bg-[#F04438] text-white text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-md shadow-sm">
+            {leadStory.category.replace("-", " ")}
+          </span>
         </div>
 
-        {/* Secondary Story Column (Takes 5 columns on desktop) */}
-        <div className="lg:col-span-5 xl:col-span-4 flex flex-col justify-between gap-4">
-          <div className="flex items-center justify-between pb-2 border-b border-[#303640]">
-            <h2 className="text-xs font-bold uppercase tracking-wider text-white flex items-center gap-2">
-              <span className="w-2 h-2 rounded-full bg-[#E53935]" />
-              Editor&apos;s Radar
-            </h2>
-            <Link
-              href="/ipl"
-              className="text-xs text-[#A3A8B3] hover:text-white transition-colors"
-            >
-              {t("view_all")} →
-            </Link>
-          </div>
+        <div className="p-6 sm:p-8 space-y-3">
+          <h1 className="font-heading font-extrabold text-2xl sm:text-4xl text-[#111827] leading-[1.15] group-hover:text-[#F04438] transition-colors">
+            {leadTitle}
+          </h1>
+          <p className="text-sm sm:text-base text-[#64748B] leading-relaxed line-clamp-2">
+            {leadSummary}
+          </p>
 
-          <div className="flex-1 flex flex-col gap-3 justify-between">
-            {secondaryStories.slice(0, 3).map((article, idx) => {
-              const secTitle = (language === "hi" && article.title_hi) ? article.title_hi : article.title;
-              return (
-                <Link
-                  key={article.id}
-                  href={`/news/${article.slug}`}
-                  className="group relative flex gap-3.5 p-3 rounded-xl bg-[#20242C] hover:bg-[#191D25] border border-[#303640] hover:border-[#E53935] transition-all card-hover"
-                >
-                  <div className="relative w-28 h-24 shrink-0 rounded-lg overflow-hidden bg-[#191D25]">
-                    <Image
-                      src={article.cover_image}
-                      alt={secTitle}
-                      fill
-                      className="object-cover group-hover:scale-105 transition-transform duration-300"
-                      sizes="112px"
-                    />
-                    <div className="absolute top-1.5 left-1.5">
-                      <span className="bg-[#111318]/80 text-[9px] font-bold uppercase text-white px-1.5 py-0.5 rounded">
-                        #{idx + 1}
-                      </span>
-                    </div>
-                  </div>
+          <div className="flex flex-wrap items-center justify-between gap-4 pt-4 border-t border-[#F1F5F9]">
+            <div className="flex items-center gap-2.5 text-xs text-[#64748B]">
+              <span className="font-bold text-[#111827]">{leadStory.author.name}</span>
+              <span>•</span>
+              <span>{formatTimeAgo(leadStory.published_at)}</span>
+              <span>•</span>
+              <span className="inline-flex items-center gap-1">
+                <Clock className="w-3.5 h-3.5" />
+                {leadStory.reading_time_mins} min read
+              </span>
+            </div>
 
-                  <div className="flex-1 flex flex-col justify-between py-0.5">
-                    <div>
-                      <span className="text-[10px] font-bold text-[#E53935] uppercase tracking-wider block mb-1">
-                        {article.category}
-                      </span>
-                      <h3 className="text-xs sm:text-sm font-bold font-heading text-white group-hover:text-[#E53935] transition-colors line-clamp-2 leading-snug">
-                        {secTitle}
-                      </h3>
-                    </div>
-                    <div className="flex items-center justify-between text-[11px] text-[#A3A8B3] pt-1">
-                      <span>{article.author.name}</span>
-                      <span>{formatTimeAgo(article.published_at)}</span>
-                    </div>
-                  </div>
-                </Link>
-              );
-            })}
+            <span className="inline-flex items-center gap-1 text-xs font-bold text-[#F04438]">
+              Read story <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
+            </span>
           </div>
+        </div>
+      </Link>
+
+      {/* Secondary Trending Column (4 cols) */}
+      <div className="lg:col-span-4 space-y-3">
+        <div className="flex items-center justify-between pb-2 border-b-2 border-[#111827]">
+          <h2 className="text-xs font-extrabold uppercase tracking-widest text-[#111827]">
+            Top Stories
+          </h2>
+          <span className="text-[11px] font-semibold text-[#F04438]">Trending</span>
+        </div>
+
+        <div className="divide-y divide-[#E2E8F0] bg-white border border-[#E2E8F0] rounded-2xl overflow-hidden">
+          {secondaryStories.map((story) => {
+            const title = language === "hi" && story.title_hi ? story.title_hi : story.title;
+            return (
+              <Link
+                key={story.id}
+                href={`/news/${story.slug}`}
+                className="group p-4 flex items-start gap-3.5 hover:bg-[#F8FAFC] transition-colors"
+              >
+                <div className="w-24 shrink-0 rounded-lg overflow-hidden">
+                  <EditorialImage
+                    src={story.cover_image}
+                    alt={title}
+                    aspectClass="aspect-[4/3]"
+                    className="group-hover:scale-105"
+                  />
+                </div>
+                <div className="flex-1 min-w-0 space-y-1.5">
+                  <span className="text-[10px] font-bold uppercase tracking-wider text-[#F04438]">
+                    {story.category.replace("-", " ")}
+                  </span>
+                  <h3 className="font-heading font-bold text-sm text-[#111827] leading-snug line-clamp-2 group-hover:text-[#F04438] transition-colors">
+                    {title}
+                  </h3>
+                  <div className="text-[11px] text-[#64748B]">
+                    {formatTimeAgo(story.published_at)} • {story.reading_time_mins}m
+                  </div>
+                </div>
+              </Link>
+            );
+          })}
         </div>
       </div>
     </section>

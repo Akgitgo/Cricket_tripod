@@ -182,10 +182,6 @@ export default function ContactPage() {
                   )}
                 </div>
 
-                <div className="p-2.5 bg-[#191D25] rounded border border-[#303640] text-[11px] text-[#A3A8B3]">
-                  Demo notice: Form validated with Zod & React Hook Form. Submissions are processed locally in Phase 1.
-                </div>
-
                 <button
                   type="submit"
                   disabled={isSubmitting}

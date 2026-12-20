@@ -1,15 +1,14 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
-import type { CricketVideo } from "@/types";
 import Link from "next/link";
-import Image from "next/image";
+import { ArrowRight, Gavel, Repeat, Tv, MessageSquareQuote, Users, Trophy } from "lucide-react";
+import type { CricketVideo } from "@/types";
 import { MOCK_ARTICLES } from "@/data/mockArticles";
 import { MOCK_TRADES } from "@/data/mockTrades";
 import { MOCK_POLLS } from "@/data/mockPolls";
 import { MOCK_VIDEOS } from "@/data/mockVideos";
 import { IPL_TEAMS } from "@/data/teams";
-import { SITE_CONFIG } from "@/config/site";
 import { MatchCentersWidget } from "@/components/home/MatchCentersWidget";
 import { LiveWireSection } from "@/components/home/LiveWireSection";
 import { HeroFeatured } from "@/components/home/HeroFeatured";
@@ -17,25 +16,11 @@ import { PollWidget } from "@/components/home/PollWidget";
 import { NewsCard } from "@/components/cards/NewsCard";
 import { TradeCard } from "@/components/cards/TradeCard";
 import { VideoCard } from "@/components/cards/VideoCard";
+import { TeamBadge } from "@/components/common/TeamBadge";
 import { useLanguage } from "@/context/LanguageContext";
-import {
-  Flame,
-  ArrowRight,
-  TrendingUp,
-  Tv,
-  Gavel,
-  MessageSquareQuote,
-  Youtube,
-  Twitter,
-  Instagram,
-  ShieldCheck,
-  CheckCircle2,
-  Users,
-  Trophy,
-} from "lucide-react";
 
 export default function HomePage() {
-  const { language, t } = useLanguage();
+  const { t } = useLanguage();
   const [newsCategoryFilter, setNewsCategoryFilter] = useState<string>("all");
   const [liveVideos, setLiveVideos] = useState<CricketVideo[]>([]);
 
@@ -55,87 +40,67 @@ export default function HomePage() {
   }, []);
 
   const leadStory = MOCK_ARTICLES[0];
-  const secondaryStories = MOCK_ARTICLES.slice(1, 4);
+  const secondaryStories = MOCK_ARTICLES.slice(1, 5);
 
-  // Section 4: Latest News filtered
-  const latestNews = MOCK_ARTICLES.filter((a) => {
-    if (newsCategoryFilter === "all") return true;
-    return a.category === newsCategoryFilter;
-  });
+  const latestNews = MOCK_ARTICLES.filter((a) =>
+    newsCategoryFilter === "all" ? true : a.category === newsCategoryFilter
+  );
 
-  // Section 5: IPL Spotlight
-  const iplSpotlight = MOCK_ARTICLES.filter((a) => a.category === "ipl").slice(0, 3);
-
-  // Section 6: Exclusive Trade Tracker
   const featuredTrades = MOCK_TRADES.slice(0, 3);
-
-  // Section 7: Team India Updates
-  const teamIndiaArticles = MOCK_ARTICLES.filter((a) => a.category === "team-india" || a.tags.includes("Team India")).slice(0, 3);
-
-  // Section 8: Trending Stories
-  const trendingStories = MOCK_ARTICLES.filter((a) => a.is_trending).slice(0, 4);
-
-  // Section 9: Latest Videos (live YouTube feed first)
-  const featuredVideos = liveVideos.length > 0 ? liveVideos.slice(0, 3) : MOCK_VIDEOS.slice(0, 3);
-
-  // Section 11: Fan Poll
+  const teamIndiaArticles = MOCK_ARTICLES.filter(
+    (a) => a.category === "team-india" || a.tags.includes("Team India")
+  ).slice(0, 3);
+  const featuredVideos =
+    liveVideos.length > 0 ? liveVideos.slice(0, 3) : MOCK_VIDEOS.slice(0, 3);
   const activePoll = MOCK_POLLS[0];
-
-  // Section 12: Opinions & Analysis
-  const opinionsArticles = MOCK_ARTICLES.filter((a) => a.category === "opinions" || a.category === "match-analysis").slice(0, 3);
+  const opinionsArticles = MOCK_ARTICLES.filter(
+    (a) => a.category === "opinions" || a.category === "match-analysis"
+  ).slice(0, 3);
 
   return (
-    <div className="space-y-6">
-      {/* Live Match Centers Strip */}
+    <div className="bg-[#F5F6F8] min-h-screen">
+      {/* 1. Live Match Centre */}
       <MatchCentersWidget />
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 space-y-14">
-        {/* LIVE RSS NEWS WIRE (TODAY) */}
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 py-8 sm:py-10 space-y-14">
+        {/* 2. Live Headlines Wire */}
         <LiveWireSection />
 
-        {/* ============================================================== */}
-        {/* SECTION 3: HERO STORY SECTION */}
-        {/* ============================================================== */}
+        {/* 3. Asymmetric Editorial Hero */}
         <HeroFeatured leadStory={leadStory} secondaryStories={secondaryStories} />
 
-        {/* ============================================================== */}
-        {/* SECTION 4: LATEST CRICKET NEWS */}
-        {/* ============================================================== */}
-        <section className="pt-6 border-t border-[#303640]">
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
-            <div className="flex items-center gap-2">
-              <span className="w-2.5 h-2.5 rounded-full bg-[#E53935]" />
-              <h2 className="text-xl sm:text-2xl font-extrabold font-heading text-white">
+        {/* 4. Latest Cricket News */}
+        <section className="space-y-6">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-[#E2E8F0] pb-4">
+            <div>
+              <span className="text-[11px] font-bold uppercase tracking-widest text-[#F04438]">
+                Editorial Feed
+              </span>
+              <h2 className="text-2xl sm:text-3xl font-extrabold font-heading text-[#111827] mt-0.5">
                 {t("section_latest_news")}
               </h2>
             </div>
 
-            <div className="flex items-center gap-2 overflow-x-auto">
+            <div className="flex items-center gap-1.5 overflow-x-auto scrollbar-none">
               {[
                 { id: "all", label: "All News" },
-                { id: "ipl", label: "IPL 2026" },
+                { id: "ipl", label: "IPL" },
                 { id: "team-india", label: "Team India" },
-                { id: "match-analysis", label: "Tactics" },
+                { id: "match-analysis", label: "Analysis" },
+                { id: "opinions", label: "Opinions" },
               ].map((tab) => (
                 <button
                   key={tab.id}
                   onClick={() => setNewsCategoryFilter(tab.id)}
-                  className={`px-3 py-1 text-xs font-bold rounded transition-colors whitespace-nowrap ${
+                  className={`px-3.5 py-1.5 rounded-full text-xs font-bold whitespace-nowrap transition-colors ${
                     newsCategoryFilter === tab.id
-                      ? "bg-[#E53935] text-white"
-                      : "bg-[#20242C] text-[#A3A8B3] hover:text-white"
+                      ? "bg-[#111827] text-white"
+                      : "bg-white border border-[#E2E8F0] text-[#64748B] hover:text-[#111827]"
                   }`}
                 >
                   {tab.label}
                 </button>
               ))}
-              <Link
-                href="/ipl"
-                className="text-xs font-bold text-[#E53935] hover:text-white ml-2 flex items-center gap-1 shrink-0"
-              >
-                <span>{t("view_all")}</span>
-                <ArrowRight className="w-3.5 h-3.5" />
-              </Link>
             </div>
           </div>
 
@@ -146,114 +111,110 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* ============================================================== */}
-        {/* SECTION 5: IPL SPOTLIGHT */}
-        {/* ============================================================== */}
-        <section className="pt-6 border-t border-[#303640]">
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+        {/* 5. IPL Franchise Purse & Squad Intelligence Board */}
+        <section className="space-y-6">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-[#E2E8F0] pb-4">
             <div>
-              <div className="flex items-center gap-2 text-[#E53935] font-bold text-xs uppercase tracking-wider mb-1">
-                <Trophy className="w-4 h-4" />
-                <span>Franchise League</span>
-              </div>
-              <h2 className="text-xl sm:text-2xl font-extrabold font-heading text-white">
-                {t("section_ipl_spotlight")}
+              <span className="text-[11px] font-bold uppercase tracking-widest text-[#FF8A24]">
+                IPL Intelligence
+              </span>
+              <h2 className="text-2xl sm:text-3xl font-extrabold font-heading text-[#111827] mt-0.5">
+                Franchise Purse & Squad Board
               </h2>
             </div>
             <Link
-              href="/ipl"
-              className="text-xs font-bold text-[#E53935] hover:text-white flex items-center gap-1 transition-colors"
+              href="/ipl/playing-xi"
+              className="inline-flex items-center gap-1.5 text-xs font-bold text-[#F04438] hover:text-[#D92D20]"
             >
-              <span>Explore All 10 Teams →</span>
+              <Users className="w-4 h-4" /> Playing XI Builder <ArrowRight className="w-3.5 h-3.5" />
             </Link>
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
-            <div className="lg:col-span-8 grid grid-cols-1 md:grid-cols-2 gap-6">
-              {iplSpotlight.map((article) => (
-                <NewsCard key={article.id} article={article} />
-              ))}
-            </div>
-
-            {/* Franchise Quick Table */}
-            <div className="lg:col-span-4 bg-[#20242C] p-5 rounded-2xl border border-[#303640] flex flex-col justify-between">
-              <div>
-                <h3 className="font-heading font-bold text-sm text-white mb-3">
-                  Franchise Squad & Purse Board
-                </h3>
-                <div className="space-y-2 text-xs">
-                  {IPL_TEAMS.slice(0, 5).map((team) => (
-                    <div
-                      key={team.id}
-                      className="p-2.5 rounded bg-[#191D25] border border-[#303640] flex items-center justify-between"
-                    >
-                      <div className="flex items-center gap-2">
-                        <span>{team.logo}</span>
-                        <span className="font-bold text-white">{team.name}</span>
-                      </div>
-                      <span className="font-mono text-[#F59E0B] font-bold">
-                        ₹{team.remaining_purse_cr} Cr
-                      </span>
-                    </div>
-                  ))}
-                </div>
-              </div>
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3.5">
+            {IPL_TEAMS.map((team) => (
               <Link
-                href="/ipl"
-                className="mt-4 block text-center py-2 bg-[#191D25] hover:bg-[#111318] text-xs font-bold text-white rounded border border-[#303640] transition-colors"
+                key={team.id}
+                href={`/teams/${team.code.toLowerCase()}`}
+                className="editorial-card rounded-xl p-4 space-y-3 group"
+                style={{ borderTop: `3px solid ${team.primary_color}` }}
               >
-                View Full Standings & Purses
+                <div className="flex items-center justify-between gap-2">
+                  <div className="flex items-center gap-2 min-w-0">
+                    <TeamBadge code={team.code} size="sm" />
+                    <span className="font-heading font-extrabold text-sm text-[#111827] group-hover:text-[#F04438] transition-colors">
+                      {team.code}
+                    </span>
+                  </div>
+                  {team.titles.length > 0 && (
+                    <span className="inline-flex items-center gap-0.5 text-[10px] font-bold text-[#C2410C] bg-[#FFF7ED] px-1.5 py-0.5 rounded">
+                      <Trophy className="w-2.5 h-2.5" /> {team.titles.length}
+                    </span>
+                  )}
+                </div>
+
+                <div>
+                  <div className="text-[10px] font-semibold uppercase tracking-wide text-[#64748B]">
+                    Available Purse
+                  </div>
+                  <div className="text-lg font-extrabold font-heading text-[#111827] tabular-nums">
+                    ₹{team.remaining_purse_cr} Cr
+                  </div>
+                </div>
+
+                <div className="flex items-center justify-between text-[11px] text-[#64748B] pt-2 border-t border-[#F1F5F9]">
+                  <span>Squad: {team.squad_count}/25</span>
+                  <span className="font-bold text-[#F04438]">Hub →</span>
+                </div>
               </Link>
-            </div>
+            ))}
           </div>
         </section>
 
-        {/* ============================================================== */}
-        {/* SECTION 6: EXCLUSIVE TRADE TRACKER */}
-        {/* ============================================================== */}
-        <section className="pt-6 border-t border-[#303640]">
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+        {/* 6. Exclusive Trade Centre */}
+        <section className="space-y-6">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-[#E2E8F0] pb-4">
             <div>
-              <div className="flex items-center gap-2 text-[#E53935] font-extrabold text-xs uppercase tracking-wider mb-1">
-                <Flame className="w-4 h-4 fill-current" />
-                <span>Transfer Verification Desk</span>
-              </div>
-              <h2 className="text-xl sm:text-2xl font-extrabold font-heading text-white">
-                {t("section_trade_tracker")}
+              <span className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-widest text-[#F04438]">
+                <Repeat className="w-3.5 h-3.5" /> Verified & Reported
+              </span>
+              <h2 className="text-2xl sm:text-3xl font-extrabold font-heading text-[#111827] mt-0.5">
+                Exclusive Trade Centre
               </h2>
             </div>
             <Link
               href="/trades"
-              className="inline-flex items-center gap-1.5 text-xs font-bold text-white bg-[#20242C] hover:bg-[#191D25] px-4 py-2 rounded border border-[#303640] transition-colors"
+              className="inline-flex items-center gap-1 text-xs font-bold text-[#F04438] hover:text-[#D92D20]"
             >
-              <span>{t("explore_trades")}</span>
-              <ArrowRight className="w-4 h-4 text-[#E53935]" />
+              View all trades <ArrowRight className="w-3.5 h-3.5" />
             </Link>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {featuredTrades.map((trade) => (
               <TradeCard key={trade.id} trade={trade} />
             ))}
           </div>
         </section>
 
-        {/* ============================================================== */}
-        {/* SECTION 7: TEAM INDIA UPDATES */}
-        {/* ============================================================== */}
-        <section className="pt-6 border-t border-[#303640]">
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
-            <div className="flex items-center gap-2">
-              <span className="text-xl">🇮🇳</span>
-              <h2 className="text-xl sm:text-2xl font-extrabold font-heading text-white">
-                {t("section_team_india")}
-              </h2>
+        {/* 7. Team India Section */}
+        <section className="space-y-6">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-[#E2E8F0] pb-4">
+            <div className="flex items-center gap-3">
+              <TeamBadge code="IND" size="md" />
+              <div>
+                <span className="text-[11px] font-bold uppercase tracking-widest text-[#0284C7]">
+                  International Coverage
+                </span>
+                <h2 className="text-2xl sm:text-3xl font-extrabold font-heading text-[#111827]">
+                  Team India Desk
+                </h2>
+              </div>
             </div>
             <Link
               href="/team-india"
-              className="text-xs font-bold text-[#E53935] hover:text-white flex items-center gap-1 transition-colors"
+              className="inline-flex items-center gap-1 text-xs font-bold text-[#F04438] hover:text-[#D92D20]"
             >
-              <span>View All Team India News →</span>
+              More Team India <ArrowRight className="w-3.5 h-3.5" />
             </Link>
           </div>
 
@@ -263,63 +224,25 @@ export default function HomePage() {
             ))}
           </div>
         </section>
+      </div>
 
-        {/* ============================================================== */}
-        {/* SECTION 8: TRENDING STORIES */}
-        {/* ============================================================== */}
-        <section className="pt-6 border-t border-[#303640]">
-          <div className="flex items-center gap-2 mb-6">
-            <TrendingUp className="w-5 h-5 text-[#E53935]" />
-            <h2 className="text-xl sm:text-2xl font-extrabold font-heading text-white">
-              {t("section_trending")}
-            </h2>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-            {trendingStories.map((article, idx) => (
-              <Link
-                key={article.id}
-                href={`/news/${article.slug}`}
-                className="p-4 rounded-xl bg-[#20242C] border border-[#303640] hover:border-[#E53935] transition-all card-hover flex flex-col justify-between"
-              >
-                <div>
-                  <span className="font-heading font-black text-2xl text-[#E53935] block mb-2">
-                    0{idx + 1}
-                  </span>
-                  <span className="text-[10px] uppercase font-bold text-[#A3A8B3] block mb-1">
-                    {article.category}
-                  </span>
-                  <h3 className="text-sm font-bold text-white hover:text-[#E53935] transition-colors line-clamp-2 leading-snug">
-                    {language === "hi" && article.title_hi ? article.title_hi : article.title}
-                  </h3>
-                </div>
-                <div className="mt-3 pt-2 border-t border-[#303640] text-[11px] text-[#A3A8B3]">
-                  {article.reading_time_mins} min read
-                </div>
-              </Link>
-            ))}
-          </div>
-        </section>
-
-        {/* ============================================================== */}
-        {/* SECTION 9: LATEST VIDEOS */}
-        {/* ============================================================== */}
-        <section className="pt-6 border-t border-[#303640]">
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+      {/* 8. Dark Broadcast Section — Latest Videos */}
+      <section className="bg-[#111827] py-14 my-8">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 space-y-6">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-slate-800 pb-4">
             <div>
-              <div className="flex items-center gap-2 text-[#E53935] font-bold text-xs uppercase tracking-wider mb-1">
-                <Tv className="w-4 h-4" />
-                <span>Original Video Shows</span>
-              </div>
-              <h2 className="text-xl sm:text-2xl font-extrabold font-heading text-white">
-                {t("section_latest_videos")}
+              <span className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-widest text-[#FF8A24]">
+                <Tv className="w-3.5 h-3.5" /> Watch & Analyse
+              </span>
+              <h2 className="text-2xl sm:text-3xl font-extrabold font-heading text-white mt-0.5">
+                Latest Cricket Videos
               </h2>
             </div>
             <Link
               href="/videos"
-              className="text-xs font-bold text-[#A3A8B3] hover:text-white flex items-center gap-1 transition-colors"
+              className="inline-flex items-center gap-1 text-xs font-bold text-[#FF8A24] hover:text-white transition-colors"
             >
-              <span>Explore All Videos & Shorts →</span>
+              All videos <ArrowRight className="w-3.5 h-3.5" />
             </Link>
           </div>
 
@@ -328,141 +251,63 @@ export default function HomePage() {
               <VideoCard key={video.id} video={video} />
             ))}
           </div>
-        </section>
+        </div>
+      </section>
 
-        {/* ============================================================== */}
-        {/* SECTION 10: AUCTION ROOM PROMOTIONAL SECTION */}
-        {/* ============================================================== */}
-        <section className="pt-6 border-t border-[#303640]">
-          <div className="p-8 rounded-2xl bg-[#20242C] border border-[#303640] relative overflow-hidden">
-            <div className="max-w-2xl space-y-4">
-              <span className="text-[10px] font-black uppercase tracking-widest text-[#F59E0B] bg-amber-500/10 px-3 py-1 rounded border border-amber-500/20 inline-block">
-                Double Entry Point
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 py-8 space-y-14">
+        {/* 9. Auction Room Entry Banner */}
+        <section className="rounded-2xl bg-[#111827] text-white p-8 sm:p-10 relative overflow-hidden">
+          <div className="relative z-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+            <div className="space-y-2 max-w-2xl">
+              <span className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-widest text-[#FF8A24]">
+                <Gavel className="w-4 h-4" /> Broadcast War Room
               </span>
-              <h2 className="text-2xl sm:text-3xl font-extrabold font-heading text-white">
-                Cricket Hustle Auction Room
+              <h2 className="text-3xl sm:text-4xl font-extrabold font-heading">
+                Live IPL Auction Hub & Fan Simulator
               </h2>
-              <p className="text-xs sm:text-sm text-[#A3A8B3] leading-relaxed">
-                Track official IPL Mega Auction telemetry, purse deductions, and record buys, or jump into our interactive virtual fan auction simulator to test your franchise bidding tactics.
+              <p className="text-sm text-slate-300 leading-relaxed">
+                Follow live verbal auctions with real-time player stats, track franchise purses, register for a team slot, or grade drafted squads with AI Scout Reports.
               </p>
+            </div>
 
-              <div className="flex flex-wrap gap-4 pt-2">
-                <Link
-                  href="/auction"
-                  className="bg-[#E53935] hover:bg-[#C62828] text-white font-bold text-xs px-5 py-2.5 rounded transition-colors flex items-center gap-2"
-                >
-                  <Gavel className="w-4 h-4" />
-                  <span>{t("real_auction")} (Jeddah)</span>
-                </Link>
-                <Link
-                  href="/auction/fan"
-                  className="bg-[#191D25] hover:bg-[#111318] text-white font-bold text-xs px-5 py-2.5 rounded border border-[#303640] hover:border-[#E53935] transition-colors flex items-center gap-2"
-                >
-                  <span>{t("virtual_auction")}</span>
-                  <ArrowRight className="w-4 h-4 text-[#F59E0B]" />
-                </Link>
-              </div>
+            <div className="flex flex-wrap gap-3 shrink-0">
+              <Link
+                href="/auction"
+                className="px-5 py-3 bg-[#F04438] hover:bg-[#D92D20] text-white text-sm font-bold rounded-lg transition-colors inline-flex items-center gap-2"
+              >
+                <Gavel className="w-4 h-4" /> Enter Auction Room
+              </Link>
+              <Link
+                href="/analytics"
+                className="px-5 py-3 bg-white/10 hover:bg-white/20 text-white text-sm font-bold rounded-lg border border-white/15 transition-colors"
+              >
+                Stats Lab
+              </Link>
             </div>
           </div>
         </section>
 
-        {/* ============================================================== */}
-        {/* SECTION 11: FAN POLLS */}
-        {/* ============================================================== */}
-        <section className="pt-6 border-t border-[#303640]">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-            <div className="lg:col-span-7">
-              <PollWidget poll={activePoll} />
-            </div>
-
-            <div className="lg:col-span-5 p-6 rounded-2xl bg-[#20242C] border border-[#303640] space-y-3">
-              <span className="text-xs font-bold text-[#E53935] uppercase tracking-wider block">
-                Community Voice
-              </span>
-              <h3 className="font-heading font-bold text-lg text-white">
-                Fan Pulse & Sentiment Intelligence
-              </h3>
-              <p className="text-xs text-[#A3A8B3] leading-relaxed">
-                Cricket Hustle tracks reader sentiment across major selection controversies, franchise swaps, and auction valuations. Votes are cast and tallied instantly.
-              </p>
-              <div className="pt-3 border-t border-[#303640] text-xs text-[#A3A8B3] flex items-center gap-2">
-                <CheckCircle2 className="w-4 h-4 text-emerald-400" />
-                <span>100% Democratic Community Verification</span>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* ============================================================== */}
-        {/* SECTION 12: OPINIONS AND ANALYSIS */}
-        {/* ============================================================== */}
-        <section className="pt-6 border-t border-[#303640]">
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
-            <div className="flex items-center gap-2">
-              <MessageSquareQuote className="w-5 h-5 text-[#E53935]" />
-              <h2 className="text-xl sm:text-2xl font-extrabold font-heading text-white">
-                {t("section_opinions")}
+        {/* 10. Fan Poll & Opinions */}
+        <section className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <div className="lg:col-span-7 space-y-5">
+            <div className="flex items-center justify-between border-b border-[#E2E8F0] pb-3">
+              <h2 className="text-2xl font-extrabold font-heading text-[#111827] inline-flex items-center gap-2">
+                <MessageSquareQuote className="w-5 h-5 text-[#F04438]" />
+                Opinions & Tactical Columns
               </h2>
+              <Link href="/opinions" className="text-xs font-bold text-[#F04438] hover:text-[#D92D20]">
+                All columns →
+              </Link>
             </div>
-            <Link
-              href="/opinions"
-              className="text-xs font-bold text-[#E53935] hover:text-white flex items-center gap-1 transition-colors"
-            >
-              <span>Explore Columnists & Debates →</span>
-            </Link>
+            <div className="space-y-4">
+              {opinionsArticles.map((article) => (
+                <NewsCard key={article.id} article={article} variant="horizontal" />
+              ))}
+            </div>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {opinionsArticles.map((article) => (
-              <NewsCard key={article.id} article={article} />
-            ))}
-          </div>
-        </section>
-
-        {/* ============================================================== */}
-        {/* SECTION 13: SOCIAL MEDIA FOLLOW SECTION */}
-        {/* ============================================================== */}
-        <section className="pt-6 pb-4 border-t border-[#303640]">
-          <div className="p-8 rounded-2xl bg-[#20242C] border border-[#303640] text-center max-w-3xl mx-auto space-y-4">
-            <span className="text-xs font-bold uppercase tracking-wider text-[#E53935]">
-              {t("section_follow")}
-            </span>
-            <h3 className="text-2xl sm:text-3xl font-extrabold font-heading text-white">
-              Stay Connected Across Every Inning
-            </h3>
-            <p className="text-xs sm:text-sm text-[#A3A8B3] max-w-lg mx-auto">
-              Follow Cricket Hustle on YouTube, X (Twitter), and Instagram for instant breaking trade notifications, live press-conference reactions, and tactical analysis.
-            </p>
-
-            <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
-              <a
-                href={SITE_CONFIG.youtubeChannel.url}
-                target="_blank"
-                rel="noreferrer"
-                className="flex items-center gap-2 bg-[#E53935] hover:bg-[#C62828] text-white text-xs font-bold px-4 py-2.5 rounded transition-colors"
-              >
-                <Youtube className="w-4 h-4" />
-                <span>YouTube (@CricketTripod7)</span>
-              </a>
-              <a
-                href="https://twitter.com/crickethustle"
-                target="_blank"
-                rel="noreferrer"
-                className="flex items-center gap-2 bg-[#191D25] hover:bg-[#111318] text-white text-xs font-bold px-4 py-2.5 rounded border border-[#303640] hover:border-[#E53935] transition-colors"
-              >
-                <Twitter className="w-4 h-4" />
-                <span>Twitter / X</span>
-              </a>
-              <a
-                href="https://instagram.com/crickethustle"
-                target="_blank"
-                rel="noreferrer"
-                className="flex items-center gap-2 bg-[#191D25] hover:bg-[#111318] text-white text-xs font-bold px-4 py-2.5 rounded border border-[#303640] hover:border-[#E53935] transition-colors"
-              >
-                <Instagram className="w-4 h-4" />
-                <span>Instagram</span>
-              </a>
-            </div>
+          <div className="lg:col-span-5">
+            <PollWidget poll={activePoll} />
           </div>
         </section>
       </div>

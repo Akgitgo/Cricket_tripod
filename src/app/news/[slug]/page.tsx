@@ -150,12 +150,6 @@ export default async function NewsArticlePage({
         </div>
       </div>
 
-      {/* Demo Notice */}
-      <div className="p-3 bg-[#191D25] rounded-lg border border-[#303640] flex items-center gap-2 text-xs text-[#F59E0B]">
-        <ShieldAlert className="w-4 h-4 shrink-0" />
-        <span>Sample Editorial: Produced for Cricket Hustle Phase 1 prototype demonstration.</span>
-      </div>
-
       {/* Article Body Content */}
       <div className="prose prose-invert max-w-none space-y-5 text-white text-base sm:text-lg leading-relaxed">
         {article.content.split("\n\n").map((para, idx) => {
