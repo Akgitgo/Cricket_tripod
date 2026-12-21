@@ -159,7 +159,7 @@ export function TeamBadge({ code, name, imgUrl, size = "sm", className = "" }: T
   if (imgUrl && !apiImgErr && !imgUrl.includes("default-team") && !imgUrl.includes("no-image")) {
     return (
       <span
-        className={`inline-flex items-center justify-center shrink-0 select-none overflow-hidden rounded-full bg-[#111318] p-0.5 border border-white/10 ${dimClass} ${className}`}
+        className={`inline-flex items-center justify-center shrink-0 select-none overflow-hidden rounded-full bg-[#0B0D11] ring-1 ring-white/15 ${dimClass} ${className}`}
         title={name || raw}
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -168,7 +168,7 @@ export function TeamBadge({ code, name, imgUrl, size = "sm", className = "" }: T
           alt={`${name || raw} logo`}
           loading="lazy"
           onError={() => setApiImgErr(true)}
-          className="w-full h-full object-contain"
+          className="w-full h-full object-cover"
         />
       </span>
     );
@@ -178,7 +178,7 @@ export function TeamBadge({ code, name, imgUrl, size = "sm", className = "" }: T
   if (!localImgErr && IPL_LOGO_CODES.has(raw)) {
     return (
       <span
-        className={`inline-flex items-center justify-center shrink-0 select-none overflow-hidden rounded-full bg-[#111318] p-0.5 border border-white/10 ${dimClass} ${className}`}
+        className={`inline-flex items-center justify-center shrink-0 select-none overflow-hidden rounded-full bg-[#0B0D11] ring-1 ring-white/20 shadow-sm ${dimClass} ${className}`}
         title={name || raw}
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -187,7 +187,7 @@ export function TeamBadge({ code, name, imgUrl, size = "sm", className = "" }: T
           alt={`${raw} logo`}
           loading="lazy"
           onError={() => setLocalImgErr(true)}
-          className="w-full h-full object-contain"
+          className="w-full h-full object-cover scale-[1.04]"
         />
       </span>
     );
