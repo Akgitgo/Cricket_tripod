@@ -45,8 +45,8 @@ const config: Config = {
         ring: "hsl(var(--ring))",
       },
       fontFamily: {
-        heading: ["var(--font-manrope)", "sans-serif"],
-        sans: ["var(--font-inter)", "sans-serif"],
+        heading: ["var(--font-roboto-condensed)", "var(--font-roboto)", "sans-serif"],
+        sans: ["var(--font-roboto)", "sans-serif"],
       },
       animation: {
         ticker: "ticker 42s linear infinite",
