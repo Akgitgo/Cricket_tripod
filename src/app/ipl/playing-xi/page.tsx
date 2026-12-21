@@ -81,7 +81,7 @@ function downloadXiPoster(
 
     ctx.fillStyle = "#FFFFFF";
     ctx.font = "700 30px sans-serif";
-    ctx.fillText(p.name, 155, y);
+    ctx.fillText(`${p.name}${p.is_overseas ? " ✈️" : ""}`, 155, y);
 
     ctx.fillStyle = "#94A3B8";
     ctx.font = "600 22px sans-serif";
@@ -120,7 +120,6 @@ function PlayingXiInner() {
   const [xi, setXi] = useState<(SeedAuctionPlayer | null)[]>(EMPTY_XI);
   const [impact, setImpact] = useState<SeedAuctionPlayer | null>(null);
   const [search, setSearch] = useState("");
-  const [roleFilter, setRoleFilter] = useState("ALL");
   const [showAllPool, setShowAllPool] = useState(false);
   const [copied, setCopied] = useState(false);
   const [igNotice, setIgNotice] = useState(false);
@@ -166,12 +165,44 @@ function PlayingXiInner() {
     const q = search.trim().toLowerCase();
     return basePool
       .filter((p) => {
-        if (roleFilter !== "ALL" && p.role !== roleFilter) return false;
         if (!q) return true;
-        return p.name.toLowerCase().includes(q) || p.country.toLowerCase().includes(q);
+        return (
+          p.name.toLowerCase().includes(q) ||
+          p.country.toLowerCase().includes(q) ||
+          p.role.toLowerCase().includes(q)
+        );
       })
-      .slice(0, showAllPool ? 40 : 30);
-  }, [showAllPool, allPlayers, teamSquad, search, roleFilter]);
+      .slice(0, showAllPool ? 80 : 40);
+  }, [showAllPool, allPlayers, teamSquad, search]);
+
+  const groupedPool = useMemo(() => {
+    const groups = {
+      Batsman: [] as SeedAuctionPlayer[],
+      "Wicket-Keeper": [] as SeedAuctionPlayer[],
+      "All-Rounder": [] as SeedAuctionPlayer[],
+      Bowler: [] as SeedAuctionPlayer[],
+    };
+
+    for (const p of filteredPool) {
+      const r = (p.role || "").toLowerCase();
+      if (r.includes("wicket") || r.includes("keeper") || r.includes("wk")) {
+        groups["Wicket-Keeper"].push(p);
+      } else if (r.includes("all")) {
+        groups["All-Rounder"].push(p);
+      } else if (r.includes("bowl")) {
+        groups.Bowler.push(p);
+      } else {
+        groups.Batsman.push(p);
+      }
+    }
+
+    return [
+      { key: "Batsman", label: "Batters", accent: "text-[#FF8A24]", players: groups.Batsman },
+      { key: "Wicket-Keeper", label: "Wicket-Keepers", accent: "text-sky-400", players: groups["Wicket-Keeper"] },
+      { key: "All-Rounder", label: "All-Rounders", accent: "text-[#159B68]", players: groups["All-Rounder"] },
+      { key: "Bowler", label: "Bowlers", accent: "text-[#F04438]", players: groups.Bowler },
+    ].filter((g) => g.players.length > 0);
+  }, [filteredPool]);
 
   const handleSelectTeam = (code: string) => {
     if (code === teamCode) return;
@@ -312,12 +343,12 @@ function PlayingXiInner() {
   const shareUrl = `${SITE_URL}/ipl/playing-xi?team=${teamCode}`;
   const shareText = useMemo(() => {
     const lineList = xi
-      .map((p, i) => (p ? `${i + 1}. ${p.name}` : null))
+      .map((p, i) => (p ? `${i + 1}. ${p.name}${p.is_overseas ? " ✈️" : ""}` : null))
       .filter(Boolean)
       .join("\n");
-    const impactLine = impact ? `\nImpact: ${impact.name}` : "";
-    const squadBlock = lineList ? `\n\n${teamCode} XI:\n${lineList}${impactLine}\n` : "\n";
-    return `I created my probable 11 using crichub 11 builder create yours 👇${squadBlock}\n${shareUrl}`;
+    const impactLine = impact ? `\nImpact: ${impact.name}${impact.is_overseas ? " ✈️" : ""}` : "";
+    const squadBlock = lineList ? `\n\n${teamCode} Probable XI:\n${lineList}${impactLine}\n` : "\n";
+    return `I created my probable 11 using CriHub 11 Builder!${squadBlock}\nCreate your 11 from below URL:\n${shareUrl}`;
   }, [xi, impact, teamCode, shareUrl]);
 
   const handleCopyShare = async () => {
@@ -333,7 +364,7 @@ function PlayingXiInner() {
       try {
         await navigator.share({
           title: `My ${teamCode} Probable XI`,
-          text: `I created my probable 11 using crichub 11 builder create yours 👇`,
+          text: "I created my probable 11 using CriHub 11 Builder! Create your 11 from below URL:",
           url: shareUrl,
         });
         return;
@@ -466,9 +497,12 @@ function PlayingXiInner() {
                           {idx + 1}.
                         </span>
                         <div className="min-w-0 truncate">
-                          <span className="font-bold text-[#111827]">{p.name}</span>{" "}
+                          <span className="font-bold text-[#111827]">
+                            {p.name}
+                            {p.is_overseas ? " ✈️" : ""}
+                          </span>{" "}
                           <span className="text-[#64748B]">
-                            ({p.role} • {p.is_overseas ? "OS" : "IND"})
+                            ({p.role})
                           </span>
                         </div>
                       </div>
@@ -550,7 +584,7 @@ function PlayingXiInner() {
                   Impact Player (12th)
                 </span>
                 <span className="font-bold text-[#111827] truncate block">
-                  {impact ? `${impact.name} (${impact.role})` : "Drop 12th player here"}
+                  {impact ? `${impact.name}${impact.is_overseas ? " ✈️" : ""} (${impact.role})` : "Drop 12th player here"}
                 </span>
               </div>
             </div>
@@ -632,63 +666,65 @@ function PlayingXiInner() {
             </button>
           </div>
 
-          <div className="flex flex-wrap gap-3">
-            <div className="relative flex-1 min-w-[200px]">
-              <Search className="w-4 h-4 text-[#64748B] absolute left-3 top-1/2 -translate-y-1/2" />
-              <input
-                value={search}
-                onChange={(e) => setSearch(e.target.value)}
-                placeholder={`Search ${showAllPool ? "all IPL" : activeTeam.code} players...`}
-                className="w-full bg-[#F5F6F8] border border-[#E2E8F0] rounded-lg pl-9 pr-3 py-2 text-xs text-[#111827] placeholder-[#64748B] focus:outline-none focus:border-[#F04438]"
-              />
-            </div>
-            <select
-              value={roleFilter}
-              onChange={(e) => setRoleFilter(e.target.value)}
-              className="bg-[#F5F6F8] border border-[#E2E8F0] rounded-lg px-3 py-2 text-xs font-semibold text-[#111827]"
-            >
-              <option value="ALL">All Roles</option>
-              <option value="Batsman">Batsman</option>
-              <option value="Bowler">Bowler</option>
-              <option value="All-Rounder">All-Rounder</option>
-              <option value="Wicket-Keeper">Wicket-Keeper</option>
-            </select>
+          <div className="relative">
+            <Search className="w-4 h-4 text-[#64748B] absolute left-3 top-1/2 -translate-y-1/2" />
+            <input
+              value={search}
+              onChange={(e) => setSearch(e.target.value)}
+              placeholder={`Search ${showAllPool ? "all IPL" : activeTeam.code} players...`}
+              className="w-full bg-[#F5F6F8] border border-[#E2E8F0] rounded-lg pl-9 pr-3 py-2 text-xs text-[#111827] placeholder-[#64748B] focus:outline-none focus:border-[#F04438]"
+            />
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 max-h-[600px] overflow-y-auto pr-1">
-            {filteredPool.map((p) => {
-              const selected = isInLineup(p.name);
-              const countryLabel = p.country === "Overseas" ? "OS" : p.country;
-              return (
-                <button
-                  key={`${p.name}-${p.team ?? "pool"}`}
-                  type="button"
-                  draggable
-                  onDragStart={() => setDragSource({ kind: "pool", player: p })}
-                  onDragEnd={() => {
-                    setDragSource(null);
-                    setHoverTarget(null);
-                  }}
-                  onClick={() => addPlayer(p)}
-                  className={`p-3 rounded-xl border text-left transition-all flex items-center gap-2.5 cursor-grab active:cursor-grabbing ${
-                    selected
-                      ? "bg-[#ECFDF5] border-[#A7F3D0] opacity-70"
-                      : "bg-[#F8FAFC] border-[#E2E8F0] hover:border-[#F04438]"
-                  }`}
-                >
-                  <GripVertical className="w-4 h-4 text-[#64748B] shrink-0" />
-                  <div className="flex-1 min-w-0">
-                    <div className="flex items-center justify-between text-xs gap-2">
-                      <span className="font-bold text-[#111827] truncate">{p.name}</span>
-                      <span className="text-[10px] font-bold text-[#159B68] shrink-0">OVR {p.rating}</span>
-                    </div>
-                    <div className="text-[11px] text-[#64748B] mt-0.5 tabular-nums">
-                      {p.role} • {countryLabel} • {p.ipl_matches}M
-                    </div>
-                  </div>
-                </button>
-              );
-            })}
+          <div className="space-y-5 max-h-[620px] overflow-y-auto pr-1">
+            {groupedPool.map((group) => (
+              <div key={group.key} className="space-y-2">
+                <div className="flex items-center justify-between border-b border-[#E2E8F0] pb-1.5 sticky top-0 bg-white z-10">
+                  <span className={`text-[11px] font-extrabold uppercase tracking-wider ${group.accent}`}>
+                    {group.label}
+                  </span>
+                  <span className="text-[11px] font-bold text-[#64748B] tabular-nums">
+                    {group.players.length}
+                  </span>
+                </div>
+
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                  {group.players.map((p) => {
+                    const selected = isInLineup(p.name);
+                    const countryLabel = p.country === "Overseas" ? "OS" : p.country;
+                    return (
+                      <button
+                        key={`${p.name}-${p.team ?? "pool"}`}
+                        type="button"
+                        draggable
+                        onDragStart={() => setDragSource({ kind: "pool", player: p })}
+                        onDragEnd={() => {
+                          setDragSource(null);
+                          setHoverTarget(null);
+                        }}
+                        onClick={() => addPlayer(p)}
+                        className={`p-3 rounded-xl border text-left transition-all flex items-center gap-2.5 cursor-grab active:cursor-grabbing ${
+                          selected
+                            ? "bg-[#ECFDF5] border-[#A7F3D0] opacity-70"
+                            : "bg-[#F8FAFC] border-[#E2E8F0] hover:border-[#F04438]"
+                        }`}
+                      >
+                        <GripVertical className="w-4 h-4 text-[#64748B] shrink-0" />
+                        <div className="flex-1 min-w-0">
+                          <div className="flex items-center justify-between text-xs gap-2">
+                            <span className="font-bold text-[#111827] truncate">{p.name}</span>
+                            <span className="text-[10px] font-bold text-[#159B68] shrink-0">OVR {p.rating}</span>
+                          </div>
+                          <div className="text-[11px] text-[#64748B] mt-0.5 tabular-nums">
+                            {countryLabel} • {p.ipl_matches}M
+                          </div>
+                        </div>
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+            ))}
           </div>
         </div>
       </div>
