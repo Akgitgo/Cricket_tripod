@@ -206,8 +206,3 @@ html.dark textarea {
   color-scheme: dark;
 }
 
-/* Keep light logo pill crisp against dark header */
-html.dark header .bg-white\/95 {
-  background-color: rgba(255, 255, 255, 0.96);
-}
-

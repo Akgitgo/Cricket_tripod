@@ -159,7 +159,7 @@ export function TeamBadge({ code, name, imgUrl, size = "sm", className = "" }: T
   if (imgUrl && !apiImgErr && !imgUrl.includes("default-team") && !imgUrl.includes("no-image")) {
     return (
       <span
-        className={`inline-flex items-center justify-center shrink-0 select-none overflow-hidden rounded-md bg-white/95 p-0.5 border border-[#E2E8F0] ${dimClass} ${className}`}
+        className={`inline-flex items-center justify-center shrink-0 select-none overflow-hidden rounded-full bg-[#111318] p-0.5 border border-white/10 ${dimClass} ${className}`}
         title={name || raw}
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -178,7 +178,7 @@ export function TeamBadge({ code, name, imgUrl, size = "sm", className = "" }: T
   if (!localImgErr && IPL_LOGO_CODES.has(raw)) {
     return (
       <span
-        className={`inline-flex items-center justify-center shrink-0 select-none overflow-hidden rounded-md bg-white/95 p-0.5 border border-[#E2E8F0] ${dimClass} ${className}`}
+        className={`inline-flex items-center justify-center shrink-0 select-none overflow-hidden rounded-full bg-[#111318] p-0.5 border border-white/10 ${dimClass} ${className}`}
         title={name || raw}
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
