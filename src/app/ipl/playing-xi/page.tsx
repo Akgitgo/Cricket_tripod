@@ -3,9 +3,12 @@
 import React, { Suspense, useEffect, useMemo, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import {
+  ArrowDown,
+  ArrowUp,
   Check,
   Copy,
   Download,
+  GripVertical,
   Instagram,
   Search,
   Share2,
@@ -34,9 +37,12 @@ const POINTS_TABLE_2027 = IPL_TEAMS.map((t, idx) => ({
 function downloadXiPoster(
   teamName: string,
   teamCode: string,
-  xi: SeedAuctionPlayer[],
+  xi: (SeedAuctionPlayer | null)[],
   impact: SeedAuctionPlayer | null
 ) {
+  const filled = xi.filter((p): p is SeedAuctionPlayer => Boolean(p));
+  if (filled.length === 0) return;
+
   const canvas = document.createElement("canvas");
   canvas.width = 1080;
   canvas.height = 1350;
@@ -64,6 +70,7 @@ function downloadXiPoster(
   ctx.fillRect(70, 206, 940, 2);
 
   xi.forEach((p, idx) => {
+    if (!p) return;
     const y = 272 + idx * 72;
     ctx.fillStyle = "#1E293B";
     ctx.fillRect(70, y - 42, 940, 58);
@@ -101,14 +108,16 @@ function downloadXiPoster(
   link.click();
 }
 
+const EMPTY_XI = (): (SeedAuctionPlayer | null)[] => Array.from({ length: 11 }, () => null);
+
 function PlayingXiInner() {
   const searchParams = useSearchParams();
-  const initialTeam = searchParams.get("team")?.toUpperCase() || "RCB";
+  const initialTeam = searchParams.get("team")?.toUpperCase() || "CSK";
   const [teamCode, setTeamCode] = useState(
-    IPL_TEAMS.some((t) => t.code === initialTeam) ? initialTeam : "RCB"
+    IPL_TEAMS.some((t) => t.code === initialTeam) ? initialTeam : "CSK"
   );
   const [allPlayers, setAllPlayers] = useState<SeedAuctionPlayer[]>(IPL_PLAYERS_SEED);
-  const [xi, setXi] = useState<SeedAuctionPlayer[]>([]);
+  const [xi, setXi] = useState<(SeedAuctionPlayer | null)[]>(EMPTY_XI);
   const [impact, setImpact] = useState<SeedAuctionPlayer | null>(null);
   const [search, setSearch] = useState("");
   const [roleFilter, setRoleFilter] = useState("ALL");
@@ -116,7 +125,15 @@ function PlayingXiInner() {
   const [copied, setCopied] = useState(false);
   const [igNotice, setIgNotice] = useState(false);
 
-  // Auto-load latest synced squads from /api/ipl-squads
+  // Drag-and-drop state
+  const [dragSource, setDragSource] = useState<
+    | { kind: "pool"; player: SeedAuctionPlayer }
+    | { kind: "slot"; index: number }
+    | { kind: "impact" }
+    | null
+  >(null);
+  const [hoverTarget, setHoverTarget] = useState<number | "impact" | null>(null);
+
   useEffect(() => {
     let active = true;
     fetch("/api/ipl-squads")
@@ -133,7 +150,8 @@ function PlayingXiInner() {
   }, []);
 
   const activeTeam = IPL_TEAMS.find((t) => t.code === teamCode) || IPL_TEAMS[0];
-  const overseasCount = xi.filter((p) => p.is_overseas).length;
+  const filledCount = xi.filter(Boolean).length;
+  const overseasCount = xi.filter((p) => p?.is_overseas).length;
 
   const teamSquad = useMemo(
     () =>
@@ -158,30 +176,147 @@ function PlayingXiInner() {
   const handleSelectTeam = (code: string) => {
     if (code === teamCode) return;
     setTeamCode(code);
-    setXi([]);
+    setXi(EMPTY_XI());
     setImpact(null);
     setShowAllPool(false);
     setSearch("");
   };
 
+  const isInLineup = (name: string) =>
+    xi.some((p) => p?.name === name) || impact?.name === name;
+
   const addPlayer = (p: SeedAuctionPlayer) => {
-    if (xi.some((x) => x.name === p.name) || impact?.name === p.name) return;
-    if (xi.length < 11) {
+    if (isInLineup(p.name)) return;
+    const firstEmpty = xi.findIndex((s) => s === null);
+    if (firstEmpty !== -1) {
       if (p.is_overseas && overseasCount >= 4) {
         alert("Max 4 overseas players allowed in the Playing XI.");
         return;
       }
-      setXi((prev) => [...prev, p]);
+      setXi((prev) => {
+        const next = [...prev];
+        next[firstEmpty] = p;
+        return next;
+      });
     } else if (!impact) {
       setImpact(p);
     }
   };
 
+  const placeIntoSlot = (targetIdx: number) => {
+    if (!dragSource) return;
+
+    if (dragSource.kind === "pool") {
+      const p = dragSource.player;
+      const existingIdx = xi.findIndex((x) => x?.name === p.name);
+      if (existingIdx !== -1) {
+        // Move already-selected player to target slot (swap)
+        setXi((prev) => {
+          const next = [...prev];
+          const temp = next[targetIdx];
+          next[targetIdx] = next[existingIdx];
+          next[existingIdx] = temp;
+          return next;
+        });
+      } else {
+        const currentTarget = xi[targetIdx];
+        const nextOs =
+          overseasCount - (currentTarget?.is_overseas ? 1 : 0) + (p.is_overseas ? 1 : 0);
+        if (nextOs > 4) {
+          alert("Max 4 overseas players allowed in the Playing XI.");
+          return;
+        }
+        setXi((prev) => {
+          const next = [...prev];
+          next[targetIdx] = p;
+          return next;
+        });
+        if (impact?.name === p.name) setImpact(null);
+      }
+    } else if (dragSource.kind === "slot") {
+      const fromIdx = dragSource.index;
+      if (fromIdx === targetIdx) return;
+      setXi((prev) => {
+        const next = [...prev];
+        const temp = next[targetIdx];
+        next[targetIdx] = next[fromIdx];
+        next[fromIdx] = temp;
+        return next;
+      });
+    } else if (dragSource.kind === "impact" && impact) {
+      const currentTarget = xi[targetIdx];
+      const nextOs =
+        overseasCount - (currentTarget?.is_overseas ? 1 : 0) + (impact.is_overseas ? 1 : 0);
+      if (nextOs > 4) {
+        alert("Max 4 overseas players allowed in the Playing XI.");
+        return;
+      }
+      setXi((prev) => {
+        const next = [...prev];
+        next[targetIdx] = impact;
+        return next;
+      });
+      setImpact(currentTarget);
+    }
+
+    setDragSource(null);
+    setHoverTarget(null);
+  };
+
+  const placeIntoImpact = () => {
+    if (!dragSource) return;
+
+    if (dragSource.kind === "pool") {
+      const p = dragSource.player;
+      const existingIdx = xi.findIndex((x) => x?.name === p.name);
+      if (existingIdx !== -1) {
+        const prevImpact = impact;
+        setImpact(p);
+        setXi((prev) => {
+          const next = [...prev];
+          next[existingIdx] = prevImpact;
+          return next;
+        });
+      } else {
+        setImpact(p);
+      }
+    } else if (dragSource.kind === "slot") {
+      const fromIdx = dragSource.index;
+      const player = xi[fromIdx];
+      if (!player) return;
+      const prevImpact = impact;
+      setImpact(player);
+      setXi((prev) => {
+        const next = [...prev];
+        next[fromIdx] = prevImpact;
+        return next;
+      });
+    }
+
+    setDragSource(null);
+    setHoverTarget(null);
+  };
+
+  const moveSlot = (idx: number, delta: -1 | 1) => {
+    const target = idx + delta;
+    if (target < 0 || target >= 11) return;
+    setXi((prev) => {
+      const next = [...prev];
+      const temp = next[target];
+      next[target] = next[idx];
+      next[idx] = temp;
+      return next;
+    });
+  };
+
   const shareUrl = `${SITE_URL}/ipl/playing-xi?team=${teamCode}`;
   const shareText = useMemo(() => {
-    const lineList = xi.map((p, i) => `${i + 1}. ${p.name}`).join("\n");
+    const lineList = xi
+      .map((p, i) => (p ? `${i + 1}. ${p.name}` : null))
+      .filter(Boolean)
+      .join("\n");
     const impactLine = impact ? `\nImpact: ${impact.name}` : "";
-    const squadBlock = xi.length > 0 ? `\n\n${teamCode} XI:\n${lineList}${impactLine}\n` : "\n";
+    const squadBlock = lineList ? `\n\n${teamCode} XI:\n${lineList}${impactLine}\n` : "\n";
     return `I created my probable 11 using crichub 11 builder create yours 👇${squadBlock}\n${shareUrl}`;
   }, [xi, impact, teamCode, shareUrl]);
 
@@ -216,32 +351,43 @@ function PlayingXiInner() {
     setTimeout(() => setIgNotice(false), 4000);
   };
 
-  const twitterHref = `https://twitter.com/intent/tweet?text=${encodeURIComponent(shareText)}`;
-  const whatsappHref = `https://wa.me/?text=${encodeURIComponent(shareText)}`;
-
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 py-8 space-y-8">
       <div className="bg-white border border-[#E2E8F0] rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
           <span className="text-[11px] font-bold uppercase tracking-widest text-[#F04438]">
-            Interactive Squad Builder
+            Drag &amp; Drop Squad Builder
           </span>
           <h1 className="text-3xl font-extrabold font-heading text-[#111827] mt-1 flex items-center gap-2">
             <Users className="w-7 h-7 text-[#F04438]" />
-            IPL Playing XI Builder & Points Table
+            IPL Playing XI Builder &amp; Points Table
           </h1>
           <p className="text-sm text-[#64748B] mt-1">
-            Pick a franchise to load its latest squad ({teamSquad.length} players), select your Probable XI (max 4 OS) + Impact Player, and share on social media.
+            Drag players into any slot (1–11 or Impact), drag rows to reorder batting order, or use ↑/↓ arrows.
           </p>
         </div>
 
-        <button
-          onClick={() => downloadXiPoster(activeTeam.name, activeTeam.code, xi, impact)}
-          disabled={xi.length === 0}
-          className="inline-flex items-center gap-2 px-5 py-3 bg-[#111827] hover:bg-[#F04438] text-white font-bold text-xs uppercase rounded-lg disabled:opacity-40 transition-colors shrink-0"
-        >
-          <Download className="w-4 h-4" /> Download XI Poster
-        </button>
+        <div className="flex items-center gap-2 shrink-0">
+          {filledCount > 0 && (
+            <button
+              type="button"
+              onClick={() => {
+                setXi(EMPTY_XI());
+                setImpact(null);
+              }}
+              className="px-4 py-3 bg-white border border-[#E2E8F0] hover:border-[#F04438] text-[#64748B] hover:text-[#111827] font-bold text-xs uppercase rounded-lg transition-colors"
+            >
+              Clear XI
+            </button>
+          )}
+          <button
+            onClick={() => downloadXiPoster(activeTeam.name, activeTeam.code, xi, impact)}
+            disabled={filledCount === 0}
+            className="inline-flex items-center gap-2 px-5 py-3 bg-[#111827] hover:bg-[#F04438] text-white font-bold text-xs uppercase rounded-lg disabled:opacity-40 transition-colors"
+          >
+            <Download className="w-4 h-4" /> Download XI Poster
+          </button>
+        </div>
       </div>
 
       {/* Team Picker */}
@@ -263,12 +409,12 @@ function PlayingXiInner() {
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
-        {/* LEFT: Selected XI + Share Bar */}
+        {/* LEFT: Drag-and-Drop Reorderable XI */}
         <div className="lg:col-span-5 bg-white border border-[#E2E8F0] rounded-2xl p-5 space-y-4">
           <div className="flex items-center justify-between">
             <h2 className="text-base font-extrabold text-[#111827] inline-flex items-center gap-2">
               <TeamBadge code={activeTeam.code} size="xs" />
-              <span>{activeTeam.code} Playing XI ({xi.length}/11)</span>
+              <span>{activeTeam.code} Playing XI ({filledCount}/11)</span>
             </h2>
             <span
               className={`text-[11px] font-bold px-2.5 py-0.5 rounded-full ${
@@ -282,46 +428,131 @@ function PlayingXiInner() {
           </div>
 
           <div className="space-y-2">
-            {Array.from({ length: 11 }).map((_, idx) => {
-              const p = xi[idx];
+            {xi.map((p, idx) => {
+              const isOver = hoverTarget === idx;
               return (
                 <div
                   key={idx}
-                  className="px-3 py-2.5 rounded-lg bg-[#F8FAFC] border border-[#E2E8F0] flex items-center justify-between text-xs"
+                  draggable={Boolean(p)}
+                  onDragStart={() => p && setDragSource({ kind: "slot", index: idx })}
+                  onDragOver={(e) => {
+                    e.preventDefault();
+                    if (hoverTarget !== idx) setHoverTarget(idx);
+                  }}
+                  onDragLeave={() => {
+                    if (hoverTarget === idx) setHoverTarget(null);
+                  }}
+                  onDrop={(e) => {
+                    e.preventDefault();
+                    placeIntoSlot(idx);
+                  }}
+                  onDragEnd={() => {
+                    setDragSource(null);
+                    setHoverTarget(null);
+                  }}
+                  className={`px-3 py-2.5 rounded-lg border flex items-center justify-between gap-2 text-xs transition-all ${
+                    isOver
+                      ? "border-[#F04438] bg-[#FEE4E2]/25 ring-2 ring-[#F04438]/40 scale-[1.01]"
+                      : p
+                        ? "bg-[#F8FAFC] border-[#E2E8F0] cursor-grab active:cursor-grabbing"
+                        : "bg-[#F8FAFC]/60 border-dashed border-[#CBD5E1]"
+                  }`}
                 >
                   {p ? (
                     <>
-                      <div className="min-w-0">
-                        <span className="text-[#F04438] font-bold tabular-nums mr-2">{idx + 1}.</span>
-                        <span className="font-bold text-[#111827]">{p.name}</span>{" "}
-                        <span className="text-[#64748B]">
-                          ({p.role} • {p.is_overseas ? "OS" : "IND"})
+                      <div className="flex items-center gap-2 min-w-0">
+                        <GripVertical className="w-3.5 h-3.5 text-[#64748B] shrink-0" />
+                        <span className="text-[#F04438] font-extrabold tabular-nums w-5 shrink-0">
+                          {idx + 1}.
                         </span>
+                        <div className="min-w-0 truncate">
+                          <span className="font-bold text-[#111827]">{p.name}</span>{" "}
+                          <span className="text-[#64748B]">
+                            ({p.role} • {p.is_overseas ? "OS" : "IND"})
+                          </span>
+                        </div>
                       </div>
-                      <button
-                        onClick={() => setXi((prev) => prev.filter((x) => x.name !== p.name))}
-                        className="text-[#64748B] hover:text-[#F04438] shrink-0"
-                        aria-label={`Remove ${p.name}`}
-                      >
-                        <X className="w-3.5 h-3.5" />
-                      </button>
+                      <div className="flex items-center gap-0.5 shrink-0">
+                        <button
+                          type="button"
+                          onClick={() => moveSlot(idx, -1)}
+                          disabled={idx === 0}
+                          className="p-1 text-[#64748B] hover:text-[#111827] disabled:opacity-25"
+                          title="Move up"
+                        >
+                          <ArrowUp className="w-3.5 h-3.5" />
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => moveSlot(idx, 1)}
+                          disabled={idx === 10}
+                          className="p-1 text-[#64748B] hover:text-[#111827] disabled:opacity-25"
+                          title="Move down"
+                        >
+                          <ArrowDown className="w-3.5 h-3.5" />
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() =>
+                            setXi((prev) => {
+                              const next = [...prev];
+                              next[idx] = null;
+                              return next;
+                            })
+                          }
+                          className="p-1 text-[#64748B] hover:text-[#F04438]"
+                          title="Remove"
+                        >
+                          <X className="w-3.5 h-3.5" />
+                        </button>
+                      </div>
                     </>
                   ) : (
-                    <span className="text-[#94A3B8]">{idx + 1}. Click a player from the squad</span>
+                    <span className="text-[#94A3B8] py-0.5">
+                      <span className="font-bold mr-2 tabular-nums">{idx + 1}.</span>
+                      Drop player here or click from squad
+                    </span>
                   )}
                 </div>
               );
             })}
           </div>
 
-          <div className="p-3.5 rounded-lg bg-[#FFF7ED] border border-[#FED7AA] flex items-center justify-between text-xs">
-            <div>
-              <span className="text-[10px] font-extrabold uppercase text-[#C2410C] block">
-                Impact Player (12th)
-              </span>
-              <span className="font-bold text-[#111827]">
-                {impact ? `${impact.name} (${impact.role})` : "Pick 12th player"}
-              </span>
+          {/* Impact Player Drop Slot */}
+          <div
+            draggable={Boolean(impact)}
+            onDragStart={() => impact && setDragSource({ kind: "impact" })}
+            onDragOver={(e) => {
+              e.preventDefault();
+              setHoverTarget("impact");
+            }}
+            onDragLeave={() => {
+              if (hoverTarget === "impact") setHoverTarget(null);
+            }}
+            onDrop={(e) => {
+              e.preventDefault();
+              placeIntoImpact();
+            }}
+            onDragEnd={() => {
+              setDragSource(null);
+              setHoverTarget(null);
+            }}
+            className={`p-3.5 rounded-lg border flex items-center justify-between text-xs transition-all ${
+              hoverTarget === "impact"
+                ? "bg-[#FFF7ED] border-[#FF8A24] ring-2 ring-[#FF8A24]/40"
+                : "bg-[#FFF7ED] border-[#FED7AA]"
+            } ${impact ? "cursor-grab active:cursor-grabbing" : ""}`}
+          >
+            <div className="flex items-center gap-2 min-w-0">
+              {impact && <GripVertical className="w-3.5 h-3.5 text-[#C2410C] shrink-0" />}
+              <div className="min-w-0">
+                <span className="text-[10px] font-extrabold uppercase text-[#C2410C] block">
+                  Impact Player (12th)
+                </span>
+                <span className="font-bold text-[#111827] truncate block">
+                  {impact ? `${impact.name} (${impact.role})` : "Drop 12th player here"}
+                </span>
+              </div>
             </div>
             {impact && (
               <button onClick={() => setImpact(null)} className="text-[#64748B] hover:text-[#F04438]">
@@ -337,7 +568,7 @@ function PlayingXiInner() {
             </div>
             <div className="grid grid-cols-2 gap-2">
               <a
-                href={whatsappHref}
+                href={`https://wa.me/?text=${encodeURIComponent(shareText)}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-lg bg-[#159B68] hover:bg-[#117A52] text-white text-xs font-bold transition-colors"
@@ -345,7 +576,7 @@ function PlayingXiInner() {
                 WhatsApp
               </a>
               <a
-                href={twitterHref}
+                href={`https://twitter.com/intent/tweet?text=${encodeURIComponent(shareText)}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-lg bg-[#111827] hover:bg-black text-white text-xs font-bold transition-colors"
@@ -355,7 +586,7 @@ function PlayingXiInner() {
               <button
                 type="button"
                 onClick={handleInstagramShare}
-                disabled={xi.length === 0}
+                disabled={filledCount === 0}
                 className="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-lg bg-gradient-to-r from-[#F04438] to-[#FF8A24] text-white text-xs font-bold disabled:opacity-40 transition-opacity"
               >
                 <Instagram className="w-3.5 h-3.5" /> Instagram
@@ -384,7 +615,7 @@ function PlayingXiInner() {
           </div>
         </div>
 
-        {/* RIGHT: Team Squad Pool */}
+        {/* RIGHT: Draggable Team Squad Pool */}
         <div className="lg:col-span-7 bg-white border border-[#E2E8F0] rounded-2xl p-5 space-y-4">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <div className="text-sm font-extrabold text-[#111827]">
@@ -424,27 +655,36 @@ function PlayingXiInner() {
             </select>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 max-h-[580px] overflow-y-auto pr-1">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 max-h-[600px] overflow-y-auto pr-1">
             {filteredPool.map((p) => {
-              const selected = xi.some((x) => x.name === p.name) || impact?.name === p.name;
+              const selected = isInLineup(p.name);
               const countryLabel = p.country === "Overseas" ? "OS" : p.country;
               return (
                 <button
                   key={`${p.name}-${p.team ?? "pool"}`}
+                  type="button"
+                  draggable
+                  onDragStart={() => setDragSource({ kind: "pool", player: p })}
+                  onDragEnd={() => {
+                    setDragSource(null);
+                    setHoverTarget(null);
+                  }}
                   onClick={() => addPlayer(p)}
-                  disabled={selected || (xi.length >= 11 && Boolean(impact))}
-                  className={`p-3 rounded-xl border text-left transition-colors ${
+                  className={`p-3 rounded-xl border text-left transition-all flex items-center gap-2.5 cursor-grab active:cursor-grabbing ${
                     selected
                       ? "bg-[#ECFDF5] border-[#A7F3D0] opacity-70"
                       : "bg-[#F8FAFC] border-[#E2E8F0] hover:border-[#F04438]"
                   }`}
                 >
-                  <div className="flex items-center justify-between text-xs gap-2">
-                    <span className="font-bold text-[#111827] truncate">{p.name}</span>
-                    <span className="text-[10px] font-bold text-[#159B68] shrink-0">OVR {p.rating}</span>
-                  </div>
-                  <div className="text-[11px] text-[#64748B] mt-0.5 tabular-nums">
-                    {p.role} • {countryLabel} • {p.ipl_matches}M
+                  <GripVertical className="w-4 h-4 text-[#64748B] shrink-0" />
+                  <div className="flex-1 min-w-0">
+                    <div className="flex items-center justify-between text-xs gap-2">
+                      <span className="font-bold text-[#111827] truncate">{p.name}</span>
+                      <span className="text-[10px] font-bold text-[#159B68] shrink-0">OVR {p.rating}</span>
+                    </div>
+                    <div className="text-[11px] text-[#64748B] mt-0.5 tabular-nums">
+                      {p.role} • {countryLabel} • {p.ipl_matches}M
+                    </div>
                   </div>
                 </button>
               );
