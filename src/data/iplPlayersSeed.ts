@@ -7114,7 +7114,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Tom Curran",
-    "team": null,
+    "team": "RCB",
     "country": "ENG",
     "role": "All-Rounder",
     "base_price_cr": 1.5,
@@ -7702,5 +7702,98 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "ipl_bb": null,
     "image": null,
     "sort_order": 321
+  },
+  {
+    "name": "Shahrukh Khan",
+    "team": "RCB",
+    "country": "IND",
+    "role": "All-Rounder",
+    "base_price_cr": 1.6,
+    "set_name": "IPL 2027 Goa Mini-Auction",
+    "is_overseas": false,
+    "rating": 76,
+    "traits": [
+      "Finisher",
+      "Power Hitter"
+    ],
+    "ipl_matches": 40,
+    "ipl_runs": 553,
+    "ipl_wickets": 0,
+    "ipl_avg": 20.48,
+    "ipl_sr": 141.79,
+    "ipl_econ": null,
+    "ipl_hs": "58",
+    "ipl_bb": null,
+    "image": null,
+    "sort_order": 322
+  },
+  {
+    "name": "Manvanth Kumar",
+    "team": "RCB",
+    "country": "IND",
+    "role": "All-Rounder",
+    "base_price_cr": 0.3,
+    "set_name": "IPL 2027 Goa Mini-Auction",
+    "is_overseas": false,
+    "rating": 64,
+    "traits": [
+      "Uncapped All-Rounder"
+    ],
+    "ipl_matches": 0,
+    "ipl_runs": 0,
+    "ipl_wickets": 0,
+    "ipl_avg": null,
+    "ipl_sr": null,
+    "ipl_econ": null,
+    "ipl_hs": null,
+    "ipl_bb": null,
+    "image": null,
+    "sort_order": 323
+  },
+  {
+    "name": "Pratyush Kumar",
+    "team": "RCB",
+    "country": "IND",
+    "role": "Batsman",
+    "base_price_cr": 0.3,
+    "set_name": "IPL 2027 Goa Mini-Auction",
+    "is_overseas": false,
+    "rating": 62,
+    "traits": [
+      "Uncapped Prospect"
+    ],
+    "ipl_matches": 0,
+    "ipl_runs": 0,
+    "ipl_wickets": 0,
+    "ipl_avg": null,
+    "ipl_sr": null,
+    "ipl_econ": null,
+    "ipl_hs": null,
+    "ipl_bb": null,
+    "image": null,
+    "sort_order": 324
+  },
+  {
+    "name": "Badal Rawat",
+    "team": "RCB",
+    "country": "IND",
+    "role": "Bowler",
+    "base_price_cr": 0.3,
+    "set_name": "IPL 2027 Goa Mini-Auction",
+    "is_overseas": false,
+    "rating": 62,
+    "traits": [
+      "Uncapped Pacer"
+    ],
+    "ipl_matches": 0,
+    "ipl_runs": 0,
+    "ipl_wickets": 0,
+    "ipl_avg": null,
+    "ipl_sr": null,
+    "ipl_econ": null,
+    "ipl_hs": null,
+    "ipl_bb": null,
+    "image": null,
+    "sort_order": 325
   }
 ];

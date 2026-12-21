@@ -14,7 +14,7 @@ export const IPL_TEAMS: IPLTeam[] = [
     captain: "Rajat Patidar",
     coach: "Andy Flower",
     remaining_purse_cr: 12.6,
-    squad_count: 24,
+    squad_count: 25,
   },
   {
     id: "csk",

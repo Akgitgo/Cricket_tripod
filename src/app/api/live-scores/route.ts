@@ -5,8 +5,8 @@ import { MOCK_MATCHES } from "@/data/mockPolls";
 export const dynamic = "force-dynamic";
 
 const CACHE_KEY = "cricketdata_live_scores";
-const HARD_DAILY_CAP = 99; // NEVER exceed 99 calls per UTC day
-const CACHE_TTL_MS = 15 * 60 * 1000; // 15 min -> max 96 calls/day even under heavy traffic
+const HARD_DAILY_CAP = 99; // STRICT daily cap (resets 00:00 UTC every day, NOT monthly)
+const CACHE_TTL_MS = 14.5 * 60 * 1000; // ~14.5 min -> utilizes up to 99 calls across 24 hours
 
 // In-memory fallback guard (if api_cache table isn't created yet)
 let memDay = "";
@@ -165,7 +165,9 @@ export async function GET() {
   if (isFresh) {
     return NextResponse.json({
       source: "cache",
+      quotaWindow: "daily (resets 00:00 UTC)",
       dailyCalls,
+      remainingToday: Math.max(0, HARD_DAILY_CAP - dailyCalls),
       dailyCap: HARD_DAILY_CAP,
       matches: cachedPayload,
     });
