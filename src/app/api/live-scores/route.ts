@@ -6,7 +6,8 @@ export const dynamic = "force-dynamic";
 
 const CACHE_KEY = "cricketdata_live_scores";
 const HARD_DAILY_CAP = 99; // STRICT daily cap (resets 00:00 UTC every day, NOT monthly)
-const CACHE_TTL_MS = 14.5 * 60 * 1000; // ~14.5 min -> utilizes up to 99 calls across 24 hours
+const LIVE_CACHE_TTL_MS = 20 * 60 * 1000; // 20 min when matches are live (~72/day max, saves 27/day for scorecards!)
+const IDLE_CACHE_TTL_MS = 60 * 60 * 1000; // 60 min when no matches are live
 
 // In-memory fallback guard (if api_cache table isn't created yet)
 let memDay = "";
@@ -159,7 +160,9 @@ export async function GET() {
   }
 
   const now = Date.now();
-  const isFresh = cachedPayload && now - fetchedAtMs < CACHE_TTL_MS;
+  const hasLiveMatches = Array.isArray(cachedPayload) && cachedPayload.some((m) => m.is_live);
+  const activeTtl = hasLiveMatches ? LIVE_CACHE_TTL_MS : IDLE_CACHE_TTL_MS;
+  const isFresh = cachedPayload && now - fetchedAtMs < activeTtl;
 
   // 2. Serve fresh cache (0 API hits consumed)
   if (isFresh) {

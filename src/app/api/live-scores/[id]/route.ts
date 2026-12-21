@@ -63,10 +63,16 @@ export async function GET(
     // Continue gracefully
   }
 
-  // Return fresh cached scorecard (0 quota used)
-  if (cachedPayload && Date.now() - fetchedAtMs < SCORECARD_TTL_MS) {
+  // Return cached scorecard:
+  // - COMPLETED matches: cache permanently (0 extra quota EVER!)
+  // - LIVE matches: cache for 4 minutes
+  const isCompletedMatch = Boolean(cachedPayload && cachedPayload.matchEnded === true);
+  const isCacheFresh =
+    cachedPayload && (isCompletedMatch || Date.now() - fetchedAtMs < SCORECARD_TTL_MS);
+
+  if (isCacheFresh) {
     return NextResponse.json({
-      source: "cache",
+      source: isCompletedMatch ? "permanent-cache" : "cache",
       dailyCalls,
       dailyCap: HARD_DAILY_CAP,
       match: cachedPayload,
