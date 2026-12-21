@@ -5,6 +5,8 @@
 @tailwind utilities;
 
 :root {
+  --font-roboto: 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-roboto-condensed: 'Roboto Condensed', 'Roboto', sans-serif;
   --font-devanagari: 'Noto Sans Devanagari', var(--font-roboto), sans-serif;
 
   /* Cricket Hustle Editorial Brand Tokens */
