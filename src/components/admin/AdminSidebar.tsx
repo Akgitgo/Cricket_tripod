@@ -88,7 +88,7 @@ export function AdminSidebar() {
     <aside
       className={`${
         collapsed ? "w-16" : "w-64"
-      } h-screen sticky top-0 bg-[#111318] border-r border-[#303640] flex flex-col shrink-0 transition-all duration-200 z-40`}
+      } h-screen bg-[#111318] border-r border-[#303640] flex flex-col shrink-0 transition-all duration-200 overflow-hidden z-40`}
     >
       {/* Brand Header + Collapse Toggle */}
       <div className="h-16 px-3 border-b border-[#303640] flex items-center justify-between gap-2 shrink-0">

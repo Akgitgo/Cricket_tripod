@@ -15,7 +15,7 @@ export function SiteChrome({ children }: { children: React.ReactNode }) {
   const isAdmin = pathname?.startsWith("/admin");
 
   if (isAdmin) {
-    return <main className="min-h-screen flex-1">{children}</main>;
+    return <>{children}</>;
   }
 
   return (

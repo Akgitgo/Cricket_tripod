@@ -50,7 +50,7 @@ export default function AdminLayout({
         </header>
 
         {/* Content Area */}
-        <main className="p-6 md:p-8 flex-1 overflow-y-auto">{children}</main>
+        <main className="p-6 md:p-8 flex-1 min-w-0 overflow-y-auto overflow-x-hidden">{children}</main>
       </div>
     </div>
   );
