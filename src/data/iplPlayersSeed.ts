@@ -1,5 +1,6 @@
 export interface SeedAuctionPlayer {
   name: string;
+  team: string | null;
   country: string;
   role: string;
   base_price_cr: number;
@@ -22,6 +23,7 @@ export interface SeedAuctionPlayer {
 export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   {
     "name": "Jasprit Bumrah",
+    "team": "MI",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 2,
@@ -46,6 +48,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Suryakumar Yadav",
+    "team": "MI",
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 2,
@@ -69,6 +72,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Arshdeep Singh",
+    "team": "MI",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 2,
@@ -92,6 +96,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Axar Patel",
+    "team": "DC",
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 2,
@@ -115,6 +120,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Bhuvneshwar Kumar",
+    "team": "RCB",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 2,
@@ -138,6 +144,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Hardik Pandya",
+    "team": "PBKS",
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 2,
@@ -161,7 +168,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Heinrich Klaasen",
-    "country": "OS",
+    "team": "SRH",
+    "country": "Overseas",
     "role": "Wicket-Keeper",
     "base_price_cr": 2,
     "set_name": "Marquee Set 1",
@@ -184,6 +192,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Ishan Kishan",
+    "team": "SRH",
     "country": "IND",
     "role": "Wicket-Keeper",
     "base_price_cr": 2,
@@ -207,7 +216,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Jofra Archer",
-    "country": "OS",
+    "team": "RR",
+    "country": "Overseas",
     "role": "Bowler",
     "base_price_cr": 2,
     "set_name": "Set 1",
@@ -231,7 +241,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Jos Buttler",
-    "country": "OS",
+    "team": "GT",
+    "country": "Overseas",
     "role": "Wicket-Keeper",
     "base_price_cr": 2,
     "set_name": "Marquee Set 1",
@@ -254,7 +265,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Josh Hazlewood",
-    "country": "OS",
+    "team": "RCB",
+    "country": "Overseas",
     "role": "Bowler",
     "base_price_cr": 2,
     "set_name": "Set 1",
@@ -277,7 +289,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Kagiso Rabada",
-    "country": "OS",
+    "team": "GT",
+    "country": "Overseas",
     "role": "Bowler",
     "base_price_cr": 2,
     "set_name": "Marquee Set 1",
@@ -301,6 +314,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "KL Rahul",
+    "team": "DC",
     "country": "IND",
     "role": "Wicket-Keeper",
     "base_price_cr": 2,
@@ -324,6 +338,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Kuldeep Yadav",
+    "team": "LSG",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 2,
@@ -347,6 +362,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Duan Jansen",
+    "team": null,
     "country": "RSA",
     "role": "All-Rounder",
     "base_price_cr": 0.5,
@@ -370,7 +386,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Mitch Marsh",
-    "country": "OS",
+    "team": "LSG",
+    "country": "Overseas",
     "role": "All-Rounder",
     "base_price_cr": 2,
     "set_name": "Set 2",
@@ -393,7 +410,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Mitchell Starc",
-    "country": "OS",
+    "team": null,
+    "country": "Overseas",
     "role": "Bowler",
     "base_price_cr": 2,
     "set_name": "Set 1",
@@ -417,6 +435,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Mohammed Shami",
+    "team": "RR",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 2,
@@ -440,6 +459,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Mohammed Siraj",
+    "team": "GT",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 2,
@@ -463,7 +483,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Nicholas Pooran",
-    "country": "OS",
+    "team": "LSG",
+    "country": "Overseas",
     "role": "Wicket-Keeper",
     "base_price_cr": 2,
     "set_name": "Marquee Set 1",
@@ -486,7 +507,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Noor Ahmad",
-    "country": "OS",
+    "team": "CSK",
+    "country": "Overseas",
     "role": "Bowler",
     "base_price_cr": 2,
     "set_name": "Set 1",
@@ -509,7 +531,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Pat Cummins",
-    "country": "OS",
+    "team": "SRH",
+    "country": "Overseas",
     "role": "Bowler",
     "base_price_cr": 2,
     "set_name": "Set 1",
@@ -532,7 +555,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Phil Salt",
-    "country": "OS",
+    "team": "RCB",
+    "country": "Overseas",
     "role": "Wicket-Keeper",
     "base_price_cr": 2,
     "set_name": "Set 1",
@@ -555,7 +579,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Rashid Khan",
-    "country": "OS",
+    "team": "GT",
+    "country": "Overseas",
     "role": "Bowler",
     "base_price_cr": 2,
     "set_name": "Marquee Set 1",
@@ -578,6 +603,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Ravindra Jadeja",
+    "team": "RR",
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 2,
@@ -601,6 +627,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Rinku Singh",
+    "team": "KKR",
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 2,
@@ -624,6 +651,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Rishabh Pant",
+    "team": "DC",
     "country": "IND",
     "role": "Wicket-Keeper",
     "base_price_cr": 2,
@@ -647,6 +675,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Rohit Sharma",
+    "team": "MI",
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 2,
@@ -670,6 +699,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Ruturaj Gaikwad",
+    "team": "CSK",
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 2,
@@ -693,6 +723,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Sanju Samson",
+    "team": "CSK",
     "country": "IND",
     "role": "Wicket-Keeper",
     "base_price_cr": 2,
@@ -716,6 +747,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Shivam Dube",
+    "team": "CSK",
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 2,
@@ -740,6 +772,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Shreyas Iyer",
+    "team": "PBKS",
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 2,
@@ -763,6 +796,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Shubman Gill",
+    "team": "GT",
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 2,
@@ -786,7 +820,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Sunil Narine",
-    "country": "OS",
+    "team": "KKR",
+    "country": "Overseas",
     "role": "All-Rounder",
     "base_price_cr": 2,
     "set_name": "Marquee Set 1",
@@ -809,7 +844,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Tim David",
-    "country": "OS",
+    "team": "RCB",
+    "country": "Overseas",
     "role": "Batsman",
     "base_price_cr": 2,
     "set_name": "Set 1",
@@ -832,7 +868,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Travis Head",
-    "country": "OS",
+    "team": null,
+    "country": "Overseas",
     "role": "Batsman",
     "base_price_cr": 2,
     "set_name": "Set 1",
@@ -855,6 +892,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Trent Boult",
+    "team": null,
     "country": "NZ",
     "role": "Bowler",
     "base_price_cr": 2,
@@ -878,6 +916,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Varun Chakaravarthy",
+    "team": "KKR",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 2,
@@ -901,6 +940,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Virat Kohli",
+    "team": "RCB",
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 2,
@@ -924,6 +964,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Yashasvi Jaiswal",
+    "team": "RR",
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 2,
@@ -947,6 +988,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Yuzvendra Chahal",
+    "team": "PBKS",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 2,
@@ -970,7 +1012,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Aiden Markram",
-    "country": "OS",
+    "team": "LSG",
+    "country": "Overseas",
     "role": "Batsman",
     "base_price_cr": 2,
     "set_name": "Set 1",
@@ -994,7 +1037,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Lockie Ferguson",
-    "country": "OS",
+    "team": null,
+    "country": "Overseas",
     "role": "Bowler",
     "base_price_cr": 2,
     "set_name": "Set 1",
@@ -1017,7 +1061,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Marcus Stoinis",
-    "country": "OS",
+    "team": "PBKS",
+    "country": "Overseas",
     "role": "All-Rounder",
     "base_price_cr": 2,
     "set_name": "Set 1",
@@ -1040,7 +1085,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Sam Curran",
-    "country": "OS",
+    "team": "LSG",
+    "country": "Overseas",
     "role": "All-Rounder",
     "base_price_cr": 2,
     "set_name": "Set 1",
@@ -1063,6 +1109,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Shimron Hetmyer",
+    "team": null,
     "country": "WI",
     "role": "Batsman",
     "base_price_cr": 2,
@@ -1086,7 +1133,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Will Jacks",
-    "country": "OS",
+    "team": "MI",
+    "country": "Overseas",
     "role": "All-Rounder",
     "base_price_cr": 2,
     "set_name": "Set 1",
@@ -1109,7 +1157,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Cameron Green",
-    "country": "OS",
+    "team": "KKR",
+    "country": "Overseas",
     "role": "Batsman",
     "base_price_cr": 2,
     "set_name": "Set 2",
@@ -1133,7 +1182,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "David Miller",
-    "country": "OS",
+    "team": "DC",
+    "country": "Overseas",
     "role": "Batsman",
     "base_price_cr": 2,
     "set_name": "Set 1",
@@ -1156,7 +1206,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Liam Livingstone",
-    "country": "OS",
+    "team": "CSK",
+    "country": "Overseas",
     "role": "All-Rounder",
     "base_price_cr": 2,
     "set_name": "Set 2",
@@ -1179,6 +1230,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Wanindu Hasaranga",
+    "team": null,
     "country": "SL",
     "role": "All-Rounder",
     "base_price_cr": 2,
@@ -1202,7 +1254,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Quinton De Kock",
-    "country": "OS",
+    "team": "MI",
+    "country": "Overseas",
     "role": "Wicket-Keeper",
     "base_price_cr": 1,
     "set_name": "Set 1",
@@ -1225,6 +1278,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Abhishek Sharma",
+    "team": "SRH",
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 1,
@@ -1248,6 +1302,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Dhruv Jurel",
+    "team": "RR",
     "country": "IND",
     "role": "Wicket-Keeper",
     "base_price_cr": 1,
@@ -1271,6 +1326,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Rajat Patidar",
+    "team": "RCB",
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 1,
@@ -1294,6 +1350,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Riyan Parag",
+    "team": "RR",
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 1,
@@ -1317,6 +1374,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Sai Sudharsan",
+    "team": "GT",
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 1,
@@ -1340,6 +1398,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Tilak Varma",
+    "team": "MI",
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 1,
@@ -1363,7 +1422,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Tristan Stubbs",
-    "country": "OS",
+    "team": "DC",
+    "country": "Overseas",
     "role": "Batsman",
     "base_price_cr": 1,
     "set_name": "Set 1",
@@ -1386,6 +1446,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Matheesha Pathirana",
+    "team": null,
     "country": "SL",
     "role": "Bowler",
     "base_price_cr": 2,
@@ -1409,6 +1470,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Ravi Bishnoi",
+    "team": "RR",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 2,
@@ -1432,7 +1494,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Dewald Brevis",
-    "country": "OS",
+    "team": "CSK",
+    "country": "Overseas",
     "role": "Batsman",
     "base_price_cr": 0.75,
     "set_name": "Set 2",
@@ -1455,6 +1518,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Ashutosh Sharma",
+    "team": "DC",
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.3,
@@ -1478,6 +1542,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Shashank Singh",
+    "team": "PBKS",
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.3,
@@ -1501,6 +1566,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Vaibhav Sooryavanshi",
+    "team": "RR",
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 0.3,
@@ -1524,6 +1590,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Jitesh Sharma",
+    "team": "RCB",
     "country": "IND",
     "role": "Wicket-Keeper",
     "base_price_cr": 0.5,
@@ -1547,6 +1614,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Nitish Kumar Reddy",
+    "team": "SRH",
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.5,
@@ -1570,6 +1638,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Naman Dhir",
+    "team": "MI",
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 0.3,
@@ -1593,6 +1662,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Venkatesh Iyer",
+    "team": "RCB",
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 2,
@@ -1617,7 +1687,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Finn Allen",
-    "country": "OS",
+    "team": "KKR",
+    "country": "Overseas",
     "role": "Wicket-Keeper",
     "base_price_cr": 2,
     "set_name": "Set 2",
@@ -1640,6 +1711,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Avesh Khan",
+    "team": null,
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 2,
@@ -1663,7 +1735,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Azmatullah Omarzai",
-    "country": "OS",
+    "team": "PBKS",
+    "country": "Overseas",
     "role": "All-Rounder",
     "base_price_cr": 1,
     "set_name": "Set 2",
@@ -1686,6 +1759,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Deepak Chahar",
+    "team": null,
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 2,
@@ -1709,7 +1783,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Glenn Phillips",
-    "country": "OS",
+    "team": "GT",
+    "country": "Overseas",
     "role": "Batsman",
     "base_price_cr": 1,
     "set_name": "Set 2",
@@ -1732,6 +1807,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Harshal Patel",
+    "team": "GT",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 1,
@@ -1755,6 +1831,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Khaleel Ahmed",
+    "team": "SRH",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 1,
@@ -1778,6 +1855,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Krunal Pandya",
+    "team": "RCB",
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 1,
@@ -1801,6 +1879,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Mayank Yadav",
+    "team": "LSG",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 1,
@@ -1824,7 +1903,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Mitch Santner",
-    "country": "OS",
+    "team": "MI",
+    "country": "Overseas",
     "role": "All-Rounder",
     "base_price_cr": 1,
     "set_name": "Set 2",
@@ -1847,6 +1927,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Prasidh Krishna",
+    "team": "GT",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 1,
@@ -1870,7 +1951,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Romario Shepherd",
-    "country": "OS",
+    "team": "RCB",
+    "country": "Overseas",
     "role": "All-Rounder",
     "base_price_cr": 1,
     "set_name": "Set 1",
@@ -1893,7 +1975,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Rovman Powell",
-    "country": "OS",
+    "team": "KKR",
+    "country": "Overseas",
     "role": "Batsman",
     "base_price_cr": 1,
     "set_name": "Set 2",
@@ -1916,7 +1999,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Sherfane Rutherford",
-    "country": "OS",
+    "team": "MI",
+    "country": "Overseas",
     "role": "Batsman",
     "base_price_cr": 1,
     "set_name": "Set 2",
@@ -1939,6 +2023,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Thangarasu Natarajan",
+    "team": "SRH",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 1,
@@ -1962,6 +2047,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Washington Sundar",
+    "team": "GT",
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 1,
@@ -1985,6 +2071,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Anrich Nortje",
+    "team": null,
     "country": "SA",
     "role": "Bowler",
     "base_price_cr": 2,
@@ -2008,7 +2095,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Akeal Hosein",
-    "country": "OS",
+    "team": "CSK",
+    "country": "Overseas",
     "role": "Bowler",
     "base_price_cr": 2,
     "set_name": "Set 2",
@@ -2031,6 +2119,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Maheesh Theekshana",
+    "team": null,
     "country": "SL",
     "role": "Bowler",
     "base_price_cr": 2,
@@ -2054,6 +2143,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Rahul Chahar",
+    "team": "CSK",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 1,
@@ -2077,7 +2167,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Jacob Bethell",
-    "country": "OS",
+    "team": null,
+    "country": "Overseas",
     "role": "All-Rounder",
     "base_price_cr": 0.75,
     "set_name": "Set 2",
@@ -2100,6 +2191,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Mukesh Kumar",
+    "team": "DC",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.75,
@@ -2123,6 +2215,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Nitish Rana",
+    "team": null,
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 0.75,
@@ -2146,6 +2239,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Rahul Tewatia",
+    "team": "GT",
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.75,
@@ -2169,7 +2263,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Ryan Rickelton",
-    "country": "OS",
+    "team": "MI",
+    "country": "Overseas",
     "role": "Wicket-Keeper",
     "base_price_cr": 0.75,
     "set_name": "Set 1",
@@ -2192,6 +2287,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Nehal Wadhera",
+    "team": null,
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 0.3,
@@ -2215,6 +2311,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Priyansh Arya",
+    "team": "PBKS",
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 0.3,
@@ -2238,6 +2335,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Devdutt Padikkal",
+    "team": "RCB",
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 0.5,
@@ -2261,6 +2359,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Harshit Rana",
+    "team": "KKR",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.5,
@@ -2284,6 +2383,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Sandeep Sharma",
+    "team": "RR",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.5,
@@ -2307,6 +2407,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Shahbaz Ahmed",
+    "team": "LSG",
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.5,
@@ -2330,6 +2431,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Yash Dayal",
+    "team": "RCB",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.5,
@@ -2353,6 +2455,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Ayush Mhatre",
+    "team": "CSK",
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 0.3,
@@ -2377,6 +2480,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Sameer Rizvi",
+    "team": "DC",
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.3,
@@ -2400,6 +2504,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Prithvi Shaw",
+    "team": "DC",
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 0.75,
@@ -2423,6 +2528,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Sarfaraz Khan",
+    "team": "CSK",
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 0.75,
@@ -2446,6 +2552,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Rachin Ravindra",
+    "team": null,
     "country": "NZ",
     "role": "All-Rounder",
     "base_price_cr": 2,
@@ -2469,6 +2576,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Shardul Thakur",
+    "team": "MI",
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 1,
@@ -2492,6 +2600,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Akash Deep",
+    "team": null,
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 1,
@@ -2515,7 +2624,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Nandre Burger",
-    "country": "OS",
+    "team": "RR",
+    "country": "Overseas",
     "role": "Bowler",
     "base_price_cr": 0.75,
     "set_name": "Set 2",
@@ -2538,6 +2648,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Ayush Badoni",
+    "team": "LSG",
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 0.3,
@@ -2561,6 +2672,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Prabhsimran Singh",
+    "team": "PBKS",
     "country": "IND",
     "role": "Wicket-Keeper",
     "base_price_cr": 0.3,
@@ -2584,6 +2696,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Manish Pandey",
+    "team": "KKR",
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 0.5,
@@ -2607,6 +2720,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Sai Kishore",
+    "team": "GT",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.5,
@@ -2630,6 +2744,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Tushar Deshpande",
+    "team": null,
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 1,
@@ -2653,6 +2768,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Umran Malik",
+    "team": null,
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.75,
@@ -2676,6 +2792,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Abishek Porel",
+    "team": null,
     "country": "IND",
     "role": "Wicket-Keeper",
     "base_price_cr": 0.3,
@@ -2699,6 +2816,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Harpreet Brar",
+    "team": "PBKS",
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.3,
@@ -2722,6 +2840,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Mohsin Khan",
+    "team": "LSG",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -2745,6 +2864,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Ramandeep Singh",
+    "team": "KKR",
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.3,
@@ -2768,6 +2888,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Yash Thakur",
+    "team": "PBKS",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -2791,7 +2912,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Jacob Duffy",
-    "country": "OS",
+    "team": "RCB",
+    "country": "Overseas",
     "role": "Bowler",
     "base_price_cr": 2,
     "set_name": "Set 2",
@@ -2814,6 +2936,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Angkrish Raghuvanshi",
+    "team": "KKR",
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 0.3,
@@ -2837,6 +2960,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Mayank Markande",
+    "team": null,
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -2860,6 +2984,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Suyash Sharma",
+    "team": "RCB",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -2883,6 +3008,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Swapnil Singh",
+    "team": null,
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.3,
@@ -2906,6 +3032,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Urvil Patel",
+    "team": "CSK",
     "country": "IND",
     "role": "Wicket-Keeper",
     "base_price_cr": 0.3,
@@ -2929,7 +3056,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Matt Henry",
-    "country": "OS",
+    "team": null,
+    "country": "Overseas",
     "role": "Bowler",
     "base_price_cr": 2,
     "set_name": "Set 2",
@@ -2952,7 +3080,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "AM Ghazanfar",
-    "country": "OS",
+    "team": null,
+    "country": "Overseas",
     "role": "Bowler",
     "base_price_cr": 0.75,
     "set_name": "Set 2",
@@ -2975,7 +3104,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Brydon Carse",
-    "country": "OS",
+    "team": "SRH",
+    "country": "Overseas",
     "role": "All-Rounder",
     "base_price_cr": 0.75,
     "set_name": "Set 2",
@@ -2998,7 +3128,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Corbin Bosch",
-    "country": "OS",
+    "team": "MI",
+    "country": "Overseas",
     "role": "All-Rounder",
     "base_price_cr": 0.75,
     "set_name": "Set 2",
@@ -3021,6 +3152,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Dushmantha Chameera",
+    "team": null,
     "country": "SL",
     "role": "Bowler",
     "base_price_cr": 0.75,
@@ -3044,7 +3176,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Jamie Overton",
-    "country": "OS",
+    "team": "CSK",
+    "country": "Overseas",
     "role": "All-Rounder",
     "base_price_cr": 0.75,
     "set_name": "Set 2",
@@ -3067,6 +3200,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Jaydev Unadkat",
+    "team": null,
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 1,
@@ -3090,7 +3224,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Kamindu Mendis",
-    "country": "OS",
+    "team": null,
+    "country": "Overseas",
     "role": "All-Rounder",
     "base_price_cr": 0.75,
     "set_name": "Set 2",
@@ -3113,7 +3248,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Matthew Breetzke",
-    "country": "OS",
+    "team": null,
+    "country": "Overseas",
     "role": "Batsman",
     "base_price_cr": 0.75,
     "set_name": "Set 2",
@@ -3136,7 +3272,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Mitch Owen",
-    "country": "OS",
+    "team": null,
+    "country": "Overseas",
     "role": "Batsman",
     "base_price_cr": 0.75,
     "set_name": "Set 2",
@@ -3159,7 +3296,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Nathan Ellis",
-    "country": "OS",
+    "team": "SRH",
+    "country": "Overseas",
     "role": "Bowler",
     "base_price_cr": 0.75,
     "set_name": "Set 2",
@@ -3182,7 +3320,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Nuwan Thushara",
-    "country": "OS",
+    "team": "RCB",
+    "country": "Overseas",
     "role": "Bowler",
     "base_price_cr": 0.75,
     "set_name": "Set 2",
@@ -3205,7 +3344,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Xavier Bartlett",
-    "country": "OS",
+    "team": "PBKS",
+    "country": "Overseas",
     "role": "Bowler",
     "base_price_cr": 0.75,
     "set_name": "Set 2",
@@ -3228,6 +3368,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Ishant Sharma",
+    "team": null,
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.5,
@@ -3251,6 +3392,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Jayant Yadav",
+    "team": "GT",
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.5,
@@ -3274,6 +3416,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Karun Nair",
+    "team": null,
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 0.75,
@@ -3297,6 +3440,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Abdul Samad",
+    "team": "LSG",
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.3,
@@ -3320,6 +3464,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Abhinandan Singh",
+    "team": "RCB",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -3343,6 +3488,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Ajay Mandal",
+    "team": null,
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.3,
@@ -3366,6 +3512,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Akash Singh",
+    "team": "LSG",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -3389,6 +3536,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Aniket Verma",
+    "team": "SRH",
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 0.3,
@@ -3412,6 +3560,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Anshul Kamboj",
+    "team": "CSK",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -3435,6 +3584,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Anuj Rawat",
+    "team": "GT",
     "country": "IND",
     "role": "Wicket-Keeper",
     "base_price_cr": 0.3,
@@ -3458,6 +3608,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Anukul Roy",
+    "team": "KKR",
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.3,
@@ -3481,6 +3632,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Arjun Tendulkar",
+    "team": "LSG",
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.3,
@@ -3504,6 +3656,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Arshin Kulkarni",
+    "team": "LSG",
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.3,
@@ -3527,6 +3680,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Ashwani Kumar",
+    "team": "MI",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -3550,7 +3704,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Donovan Ferreira",
-    "country": "OS",
+    "team": "RR",
+    "country": "Overseas",
     "role": "All-Rounder",
     "base_price_cr": 0.3,
     "set_name": "Set 3",
@@ -3573,7 +3728,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Eshan Malinga",
-    "country": "OS",
+    "team": "SRH",
+    "country": "Overseas",
     "role": "Bowler",
     "base_price_cr": 0.3,
     "set_name": "Set 1",
@@ -3596,6 +3752,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Gurjapneet Singh",
+    "team": "CSK",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -3619,6 +3776,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Harnoor Singh",
+    "team": null,
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 0.3,
@@ -3642,6 +3800,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Harsh Dubey",
+    "team": "SRH",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -3665,6 +3824,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Himmat Singh",
+    "team": null,
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 0.3,
@@ -3688,6 +3848,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Kumar Kushagra",
+    "team": "GT",
     "country": "IND",
     "role": "Wicket-Keeper",
     "base_price_cr": 0.3,
@@ -3711,6 +3872,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Kwena Maphaka",
+    "team": null,
     "country": "SA",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -3734,6 +3896,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Manimaran Siddharth",
+    "team": "RR",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -3757,6 +3920,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Madhav Tiwari",
+    "team": "DC",
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 0.3,
@@ -3780,6 +3944,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Manav Suthar",
+    "team": "GT",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -3803,6 +3968,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Arshad Khan",
+    "team": "GT",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -3826,6 +3992,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Mukesh Choudhary",
+    "team": "CSK",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -3849,6 +4016,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Musheer Khan",
+    "team": "PBKS",
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.3,
@@ -3872,6 +4040,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Nishant Sindhu",
+    "team": "GT",
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.3,
@@ -3895,6 +4064,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Prince Yadav",
+    "team": "LSG",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -3919,6 +4089,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Pyla Avinash",
+    "team": null,
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 0.3,
@@ -3942,6 +4113,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Raghu Sharma",
+    "team": "MI",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -3965,6 +4137,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Raj Bawa",
+    "team": "MI",
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.3,
@@ -3988,6 +4161,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Ramakrishna Ghosh",
+    "team": "CSK",
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.3,
@@ -4011,6 +4185,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Rasikh Dar",
+    "team": "RCB",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -4034,6 +4209,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Robin Minz",
+    "team": null,
     "country": "IND",
     "role": "Wicket-Keeper",
     "base_price_cr": 0.3,
@@ -4057,6 +4233,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Shreyas Gopal",
+    "team": "CSK",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -4080,6 +4257,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Shubham Dubey",
+    "team": "RR",
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 0.3,
@@ -4103,6 +4281,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Suryansh Shedge",
+    "team": "GT",
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.3,
@@ -4126,6 +4305,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Tripurana Vijay",
+    "team": "DC",
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 0.3,
@@ -4149,6 +4329,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Vaibhav Arora",
+    "team": "KKR",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -4172,6 +4353,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Vipraj Nigam",
+    "team": "DC",
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.3,
@@ -4195,6 +4377,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Vishnu Vinod",
+    "team": "PBKS",
     "country": "IND",
     "role": "Wicket-Keeper",
     "base_price_cr": 0.3,
@@ -4218,6 +4401,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Vijaykumar Vyshak",
+    "team": "PBKS",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -4241,6 +4425,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Yudhvir Singh Charak",
+    "team": null,
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.3,
@@ -4264,6 +4449,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Zeeshan Ansari",
+    "team": "DC",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -4287,7 +4473,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Ben Duckett",
-    "country": "OS",
+    "team": null,
+    "country": "Overseas",
     "role": "Wicket-Keeper",
     "base_price_cr": 2,
     "set_name": "Set 3",
@@ -4310,6 +4497,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Gerald Coetzee",
+    "team": null,
     "country": "SA",
     "role": "Bowler",
     "base_price_cr": 2,
@@ -4333,6 +4521,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Shivam Mavi",
+    "team": null,
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.75,
@@ -4356,6 +4545,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Spencer Johnson",
+    "team": null,
     "country": "AUS",
     "role": "Bowler",
     "base_price_cr": 1.5,
@@ -4379,6 +4569,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Anmolpreet Singh",
+    "team": null,
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 0.3,
@@ -4402,6 +4593,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Atharva Taide",
+    "team": null,
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 0.3,
@@ -4425,6 +4617,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Yash Dhull",
+    "team": null,
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 0.3,
@@ -4448,6 +4641,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Mahipal Lomror",
+    "team": null,
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.5,
@@ -4471,6 +4665,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Prashant Veer",
+    "team": null,
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.3,
@@ -4494,6 +4689,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Sanvir Singh",
+    "team": null,
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.3,
@@ -4517,6 +4713,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Shivang Kumar",
+    "team": "SRH",
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.3,
@@ -4540,6 +4737,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Vijay Shankar",
+    "team": null,
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.3,
@@ -4563,6 +4761,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Kartik Sharma",
+    "team": "CSK",
     "country": "IND",
     "role": "Wicket-Keeper",
     "base_price_cr": 0.3,
@@ -4586,6 +4785,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Mukul Choudhary",
+    "team": "LSG",
     "country": "IND",
     "role": "Wicket-Keeper",
     "base_price_cr": 0.3,
@@ -4609,6 +4809,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Tejasvi Singh",
+    "team": null,
     "country": "IND",
     "role": "Wicket-Keeper",
     "base_price_cr": 0.3,
@@ -4632,6 +4833,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Akash Madhwal",
+    "team": null,
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -4655,6 +4857,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Ashok Sharma",
+    "team": "GT",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -4678,6 +4881,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Kartik Tyagi",
+    "team": "KKR",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -4701,6 +4905,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Naman Tiwari",
+    "team": null,
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -4724,6 +4929,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Simarjeet Singh",
+    "team": null,
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -4747,6 +4953,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Sushant Mishra",
+    "team": "RR",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -4770,6 +4977,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Kumar Kartikeya Singh",
+    "team": null,
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -4793,6 +5001,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Prashant Solanki",
+    "team": "KKR",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -4816,6 +5025,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Vignesh Puthur",
+    "team": null,
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -4839,6 +5049,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Pathum Nissanka",
+    "team": null,
     "country": "SL",
     "role": "Batsman",
     "base_price_cr": 0.75,
@@ -4862,6 +5073,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Rahul Tripathi",
+    "team": null,
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 0.75,
@@ -4885,7 +5097,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Ben Dwarshuis",
-    "country": "OS",
+    "team": "PBKS",
+    "country": "Overseas",
     "role": "All-Rounder",
     "base_price_cr": 1,
     "set_name": "Set 3",
@@ -4908,6 +5121,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Daryl Mitchell",
+    "team": null,
     "country": "NZ",
     "role": "All-Rounder",
     "base_price_cr": 2,
@@ -4931,7 +5145,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Dasun Shanaka",
-    "country": "OS",
+    "team": "RR",
+    "country": "Overseas",
     "role": "All-Rounder",
     "base_price_cr": 0.75,
     "set_name": "Set 3",
@@ -4954,7 +5169,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Jason Holder",
-    "country": "OS",
+    "team": "GT",
+    "country": "Overseas",
     "role": "All-Rounder",
     "base_price_cr": 2,
     "set_name": "Set 2",
@@ -4977,7 +5193,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Matt Short",
-    "country": "OS",
+    "team": null,
+    "country": "Overseas",
     "role": "All-Rounder",
     "base_price_cr": 1.5,
     "set_name": "Set 3",
@@ -5000,6 +5217,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Zak Foulkes",
+    "team": null,
     "country": "NZ",
     "role": "All-Rounder",
     "base_price_cr": 0.75,
@@ -5023,7 +5241,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Jordan Cox",
-    "country": "OS",
+    "team": "RCB",
+    "country": "Overseas",
     "role": "Wicket-Keeper",
     "base_price_cr": 0.75,
     "set_name": "Set 3",
@@ -5046,7 +5265,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Josh Inglis",
-    "country": "OS",
+    "team": "LSG",
+    "country": "Overseas",
     "role": "Wicket-Keeper",
     "base_price_cr": 2,
     "set_name": "Set 1",
@@ -5070,7 +5290,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Tim Seifert",
-    "country": "OS",
+    "team": "KKR",
+    "country": "Overseas",
     "role": "Wicket-Keeper",
     "base_price_cr": 1.5,
     "set_name": "Set 3",
@@ -5093,7 +5314,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Tom Banton",
-    "country": "OS",
+    "team": "GT",
+    "country": "Overseas",
     "role": "Wicket-Keeper",
     "base_price_cr": 2,
     "set_name": "Set 3",
@@ -5116,6 +5338,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Adam Milne",
+    "team": null,
     "country": "NZ",
     "role": "Bowler",
     "base_price_cr": 2,
@@ -5139,6 +5362,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Kuldeep Sen",
+    "team": null,
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.75,
@@ -5162,7 +5386,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Kyle Jamieson",
-    "country": "OS",
+    "team": "DC",
+    "country": "Overseas",
     "role": "Bowler",
     "base_price_cr": 2,
     "set_name": "Set 2",
@@ -5185,7 +5410,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Lungi Ngidi",
-    "country": "OS",
+    "team": "DC",
+    "country": "Overseas",
     "role": "Bowler",
     "base_price_cr": 2,
     "set_name": "Set 2",
@@ -5208,7 +5434,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Mustafizur Rahman",
-    "country": "OS",
+    "team": null,
+    "country": "Overseas",
     "role": "Bowler",
     "base_price_cr": 2,
     "set_name": "Set 2",
@@ -5231,6 +5458,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Umesh Yadav",
+    "team": null,
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 1,
@@ -5254,6 +5482,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Danish Malewar",
+    "team": null,
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 0.3,
@@ -5277,6 +5506,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Aman Khan",
+    "team": null,
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.3,
@@ -5300,6 +5530,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Mangesh Yadav",
+    "team": null,
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.3,
@@ -5323,6 +5554,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Mayank Rawat",
+    "team": null,
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.3,
@@ -5346,6 +5578,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Satvik Deswal",
+    "team": null,
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.3,
@@ -5369,6 +5602,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Vicky Ostwal",
+    "team": "RCB",
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.3,
@@ -5392,6 +5626,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Kunal Rathore",
+    "team": null,
     "country": "IND",
     "role": "Wicket-Keeper",
     "base_price_cr": 0.3,
@@ -5415,6 +5650,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Ravi Singh",
+    "team": null,
     "country": "IND",
     "role": "Wicket-Keeper",
     "base_price_cr": 0.3,
@@ -5438,6 +5674,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Salil Arora",
+    "team": "SRH",
     "country": "IND",
     "role": "Wicket-Keeper",
     "base_price_cr": 0.3,
@@ -5461,6 +5698,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Saurav Chuahan",
+    "team": null,
     "country": "IND",
     "role": "Wicket-Keeper",
     "base_price_cr": 0.3,
@@ -5484,6 +5722,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Yashvardhan Dalal",
+    "team": null,
     "country": "IND",
     "role": "Wicket-Keeper",
     "base_price_cr": 0.3,
@@ -5507,6 +5746,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Mohammed Izhar",
+    "team": null,
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -5530,6 +5770,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Onkar Tarmale",
+    "team": null,
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -5553,6 +5794,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Yarra Prithviraj",
+    "team": null,
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -5576,6 +5818,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Sakib Hussain",
+    "team": "SRH",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -5599,6 +5842,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Vijay Kumar",
+    "team": null,
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -5622,6 +5866,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Kuldip Yadav",
+    "team": null,
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -5645,6 +5890,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Dian Forrester",
+    "team": null,
     "country": "RSA",
     "role": "All-Rounder",
     "base_price_cr": 0.75,
@@ -5668,6 +5914,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Rehan Ahmed",
+    "team": null,
     "country": "ENG",
     "role": "Bowler",
     "base_price_cr": 1.5,
@@ -5691,6 +5938,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Sahil Parakh",
+    "team": null,
     "country": "IND",
     "role": "Batter",
     "base_price_cr": 0.3,
@@ -5714,6 +5962,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Kulwant Khejroliya",
+    "team": null,
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -5737,6 +5986,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Saurabh Dubey",
+    "team": "KKR",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -5760,6 +6010,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Blessing Muzarabani",
+    "team": null,
     "country": "ZIM",
     "role": "Bowler",
     "base_price_cr": 0.75,
@@ -5783,6 +6034,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Navdeep Saini",
+    "team": null,
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.75,
@@ -5806,6 +6058,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Luvnith Sisodia",
+    "team": null,
     "country": "IND",
     "role": "Wicket-Keeper",
     "base_price_cr": 0.3,
@@ -5829,6 +6082,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "George Linde",
+    "team": null,
     "country": "RSA",
     "role": "All-Rounder",
     "base_price_cr": 1,
@@ -5852,6 +6106,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Keshav Maharaj",
+    "team": null,
     "country": "RSA",
     "role": "Bowler",
     "base_price_cr": 1.5,
@@ -5875,6 +6130,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Cooper Connolly",
+    "team": "PBKS",
     "country": "AUS",
     "role": "All-Rounder",
     "base_price_cr": 0.75,
@@ -5898,6 +6154,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Praveen Dubey",
+    "team": null,
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.3,
@@ -5921,6 +6178,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Brijesh Sharma",
+    "team": "RR",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -5944,6 +6202,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Vihaan Malhotra",
+    "team": null,
     "country": "IND",
     "role": "Batter",
     "base_price_cr": 0.3,
@@ -5967,6 +6226,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Kanishk Chouhan",
+    "team": "RCB",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -5990,6 +6250,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Richard Gleeson",
+    "team": null,
     "country": "ENG",
     "role": "Bowler",
     "base_price_cr": 1,
@@ -6013,6 +6274,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Praful Hinge",
+    "team": "SRH",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -6036,6 +6298,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "David Payne",
+    "team": null,
     "country": "ENG",
     "role": "Bowler",
     "base_price_cr": 0.75,
@@ -6059,6 +6322,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Jack Edwards",
+    "team": "CSK",
     "country": "AUS",
     "role": "All-Rounder",
     "base_price_cr": 0.75,
@@ -6082,6 +6346,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Joshua Little",
+    "team": null,
     "country": "IRE",
     "role": "Bowler",
     "base_price_cr": 1,
@@ -6105,6 +6370,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Macneil Noronha",
+    "team": null,
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.3,
@@ -6128,6 +6394,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Connor Esterhuizen",
+    "team": null,
     "country": "SA",
     "role": "Wicket-Keeper",
     "base_price_cr": 0.75,
@@ -6151,7 +6418,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Luke Wood",
-    "country": "OS",
+    "team": null,
+    "country": "Overseas",
     "role": "Bowler",
     "base_price_cr": 0.75,
     "set_name": "Set 3",
@@ -6174,6 +6442,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Daksh Kamra",
+    "team": null,
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 0.3,
@@ -6197,6 +6466,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Atharva Ankolekar",
+    "team": null,
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.3,
@@ -6220,6 +6490,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Krish Bhagat",
+    "team": null,
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -6243,6 +6514,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Ruchit Ahir",
+    "team": null,
     "country": "IND",
     "role": "Wicket-Keeper",
     "base_price_cr": 0.3,
@@ -6266,6 +6538,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Vishal Nishad",
+    "team": null,
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -6289,6 +6562,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Emanjot Chahal",
+    "team": null,
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -6312,6 +6586,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Amit Kumar",
+    "team": null,
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.3,
@@ -6335,6 +6610,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Dilshan Madushanka",
+    "team": null,
     "country": "SL",
     "role": "Bowler",
     "base_price_cr": 0.75,
@@ -6358,6 +6634,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "R.S.Ambrish",
+    "team": null,
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -6381,6 +6658,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Auqib Nabi",
+    "team": "DC",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -6404,6 +6682,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Gurnoor Singh Brar",
+    "team": "PBKS",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -6427,6 +6706,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Sarthak Ranjan",
+    "team": "KKR",
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 0.3,
@@ -6450,6 +6730,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Akshat Raghuwanshi",
+    "team": "LSG",
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 0.3,
@@ -6473,6 +6754,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Digvesh Rathi",
+    "team": "LSG",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -6496,6 +6778,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Harnoor Pannu",
+    "team": "PBKS",
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 0.3,
@@ -6519,6 +6802,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Aman Rao Perala",
+    "team": "RR",
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 0.3,
@@ -6542,7 +6826,8 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Lhuan-dre Pretorius",
-    "country": "OS",
+    "team": "RR",
+    "country": "Overseas",
     "role": "Batsman",
     "base_price_cr": 0.3,
     "set_name": "Set 3",
@@ -6565,6 +6850,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Yash Raj Punja",
+    "team": "RR",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -6588,6 +6874,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Krains Fuletra",
+    "team": "SRH",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -6611,6 +6898,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Smaran Ravichandran",
+    "team": "SRH",
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 0.3,
@@ -6634,6 +6922,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Fazalhaq Farooqi",
+    "team": null,
     "country": "AFG",
     "role": "Bowler",
     "base_price_cr": 1.5,
@@ -6657,6 +6946,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Mujeeb Ur Rahman",
+    "team": null,
     "country": "AFG",
     "role": "Bowler",
     "base_price_cr": 1.5,
@@ -6680,6 +6970,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Rahmanullah Gurbaz",
+    "team": null,
     "country": "AFG",
     "role": "Wicket-Keeper",
     "base_price_cr": 1.5,
@@ -6703,6 +6994,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Jake Fraser-McGurk",
+    "team": null,
     "country": "AUS",
     "role": "Batsman",
     "base_price_cr": 2,
@@ -6726,6 +7018,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Jhye Richardson",
+    "team": null,
     "country": "AUS",
     "role": "Bowler",
     "base_price_cr": 1.5,
@@ -6749,6 +7042,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Mahli Beardman",
+    "team": null,
     "country": "AUS",
     "role": "Bowler",
     "base_price_cr": 0.75,
@@ -6772,6 +7066,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Ben Stokes",
+    "team": null,
     "country": "ENG",
     "role": "All-Rounder",
     "base_price_cr": 2,
@@ -6795,6 +7090,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Sonny Baker",
+    "team": null,
     "country": "ENG",
     "role": "Bowler",
     "base_price_cr": 2,
@@ -6818,6 +7114,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Tom Curran",
+    "team": null,
     "country": "ENG",
     "role": "All-Rounder",
     "base_price_cr": 1.5,
@@ -6841,6 +7138,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Ben Sears",
+    "team": null,
     "country": "NZ",
     "role": "Bowler",
     "base_price_cr": 1,
@@ -6864,6 +7162,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Bevon Jacobs",
+    "team": null,
     "country": "NZ",
     "role": "All-Rounder",
     "base_price_cr": 0.75,
@@ -6887,6 +7186,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Devon Conway",
+    "team": null,
     "country": "NZ",
     "role": "Wicket-Keeper",
     "base_price_cr": 2,
@@ -6910,6 +7210,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Will O'Rourke",
+    "team": null,
     "country": "NZ",
     "role": "Bowler",
     "base_price_cr": 1.5,
@@ -6933,6 +7234,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Shai Hope",
+    "team": null,
     "country": "WI",
     "role": "Wicket-Keeper",
     "base_price_cr": 1.5,
@@ -6956,6 +7258,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Saransh Jain",
+    "team": null,
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.75,
@@ -6979,6 +7282,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Michael Bracewell",
+    "team": null,
     "country": "NZ",
     "role": "All-Rounder",
     "base_price_cr": 1.5,
@@ -7002,6 +7306,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Wiaan Mulder",
+    "team": null,
     "country": "RSA",
     "role": "All-Rounder",
     "base_price_cr": 1,
@@ -7025,6 +7330,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Adam Zampa",
+    "team": null,
     "country": "AUS",
     "role": "Bowler",
     "base_price_cr": 2,
@@ -7048,6 +7354,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Sediqullah Atal",
+    "team": null,
     "country": "AFG",
     "role": "Batsman",
     "base_price_cr": 0.75,
@@ -7071,6 +7378,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Gulbadin Naib",
+    "team": null,
     "country": "AFG",
     "role": "All-Rounder",
     "base_price_cr": 1,
@@ -7094,6 +7402,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Sikandar Raza",
+    "team": null,
     "country": "ZIM",
     "role": "All-Rounder",
     "base_price_cr": 1.25,
@@ -7117,6 +7426,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Shamar Joseph",
+    "team": null,
     "country": "WI",
     "role": "Bowler",
     "base_price_cr": 0.75,
@@ -7140,6 +7450,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Alzarri Joseph",
+    "team": null,
     "country": "WI",
     "role": "Bowler",
     "base_price_cr": 2,
@@ -7163,6 +7474,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Bailapudi Yeswanth",
+    "team": null,
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -7183,6 +7495,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Ashwin Hebbar",
+    "team": null,
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 0.3,
@@ -7203,6 +7516,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "SDNV Prasad",
+    "team": null,
     "country": "IND",
     "role": "Wicket-Keeper",
     "base_price_cr": 0.3,
@@ -7223,6 +7537,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Shaik Rasheed",
+    "team": null,
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 0.3,
@@ -7243,6 +7558,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Ayush Vartak",
+    "team": null,
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.3,
@@ -7263,6 +7579,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Aaryavir Sehwag",
+    "team": null,
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 0.3,
@@ -7283,6 +7600,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Vikalp Tiwari",
+    "team": null,
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.3,
@@ -7303,6 +7621,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Ajay Dev Goud",
+    "team": null,
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.3,
@@ -7323,6 +7642,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Anvay Dravid",
+    "team": null,
     "country": "IND",
     "role": "Wicket-Keeper",
     "base_price_cr": 0.3,
@@ -7343,6 +7663,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Shivalik Sharma",
+    "team": null,
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.3,
@@ -7363,6 +7684,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Raj Limbani",
+    "team": null,
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
