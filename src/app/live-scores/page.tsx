@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
+import Link from "next/link";
 import { Radio, RefreshCw } from "lucide-react";
 import { MOCK_MATCHES } from "@/data/mockPolls";
 import { TeamBadge } from "@/components/common/TeamBadge";
@@ -84,7 +85,11 @@ export default function LiveScoresPage() {
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
         {filtered.map((m) => (
-          <div key={m.id} className="editorial-card rounded-xl p-5 flex flex-col justify-between gap-4">
+          <Link
+            key={m.id}
+            href={`/live-scores/${encodeURIComponent(m.id)}`}
+            className="editorial-card rounded-xl p-5 flex flex-col justify-between gap-4 hover:border-[#F04438] cursor-pointer"
+          >
             <div className="flex items-center justify-between gap-2">
               <span className="text-[11px] font-bold uppercase tracking-wide text-[#64748B]">
                 {m.series}
@@ -118,10 +123,11 @@ export default function LiveScoresPage() {
               </div>
             </div>
 
-            <div className="pt-3 border-t border-[#F1F5F9] text-xs font-semibold text-[#F04438]">
-              {m.status_text}
+            <div className="pt-3 border-t border-[#F1F5F9] flex items-center justify-between gap-2 text-xs font-semibold text-[#F04438]">
+              <span className="truncate">{m.status_text}</span>
+              <span className="text-[11px] shrink-0">Scorecard →</span>
             </div>
-          </div>
+          </Link>
         ))}
         {filtered.length === 0 && (
           <div className="col-span-full bg-white border border-[#E2E8F0] rounded-xl p-10 text-center text-sm text-[#64748B]">

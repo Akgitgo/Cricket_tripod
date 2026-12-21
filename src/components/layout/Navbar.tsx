@@ -131,27 +131,27 @@ export function Navbar() {
         </div>
       </div>
 
-      {/* Franchise Quick Strip (Desktop — Crisp Geometric Badges, Zero Emojis) */}
+      {/* Franchise Quick Strip (Full Width, Larger Logos) */}
       <div className="hidden md:block bg-[#F8FAFC] border-t border-[#E2E8F0]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 h-10 flex items-center justify-between gap-4">
-          <div className="flex items-center gap-3 overflow-x-auto scrollbar-none">
-            <span className="text-[10px] font-bold uppercase tracking-wider text-[#64748B] shrink-0">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 h-12 flex items-center justify-between gap-6">
+          <div className="flex items-center justify-between flex-1 gap-2 overflow-x-auto scrollbar-none">
+            <span className="text-[10px] font-bold uppercase tracking-wider text-[#64748B] shrink-0 pr-2 border-r border-[#E2E8F0]">
               Franchises
             </span>
             {IPL_TEAMS.map((team) => (
               <Link
                 key={team.id}
                 href={`/teams/${team.code.toLowerCase()}`}
-                className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-[#334155] hover:text-[#F04438] transition-colors shrink-0"
+                className="inline-flex items-center gap-2 px-2.5 py-1.5 rounded-lg text-xs font-bold text-[#334155] hover:text-[#F04438] hover:bg-[#F5F6F8] transition-colors shrink-0"
                 title={team.name}
               >
-                <TeamBadge code={team.code} size="xs" />
+                <TeamBadge code={team.code} size="sm" />
                 <span>{team.code}</span>
               </Link>
             ))}
           </div>
 
-          <div className="flex items-center gap-4 text-[11px] font-semibold text-[#64748B] shrink-0">
+          <div className="flex items-center gap-4 text-xs font-semibold text-[#64748B] shrink-0 pl-4 border-l border-[#E2E8F0]">
             <Link href="/ipl/playing-xi" className="hover:text-[#F04438] transition-colors">
               Playing XI
             </Link>

@@ -57,8 +57,8 @@ export function MatchCentersWidget() {
           {matches.map((match) => (
             <Link
               key={match.id}
-              href="/live-scores"
-              className="w-[260px] sm:w-[280px] shrink-0 rounded-lg border border-[#E2E8F0] bg-[#FFFFFF] hover:border-[#CBD5E1] hover:shadow-sm transition-all p-3 flex flex-col justify-between gap-2.5"
+              href={`/live-scores/${encodeURIComponent(match.id)}`}
+              className="w-[260px] sm:w-[280px] shrink-0 rounded-lg border border-[#E2E8F0] bg-[#FFFFFF] hover:border-[#F04438] hover:shadow-sm transition-all p-3 flex flex-col justify-between gap-2.5"
             >
               <div className="flex items-center justify-between gap-2">
                 <span className="text-[10px] font-semibold text-[#64748B] uppercase tracking-wide truncate">
