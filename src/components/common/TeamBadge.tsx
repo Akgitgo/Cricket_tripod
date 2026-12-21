@@ -119,7 +119,7 @@ export function TeamBadge({ code, size = "sm", className = "" }: TeamBadgeProps)
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src={`/logos/${raw}.svg`}
+          src={`/logos/${raw}.png`}
           alt={`${raw} logo`}
           loading="lazy"
           onError={() => setImgError(true)}
@@ -147,7 +147,7 @@ export function TeamBadge({ code, size = "sm", className = "" }: TeamBadgeProps)
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src={`https://flagcdn.com/${isoCode}.svg`}
+          src={`/flags/${isoCode}.svg`}
           alt={`${raw} flag`}
           loading="lazy"
           onError={() => setImgError(true)}

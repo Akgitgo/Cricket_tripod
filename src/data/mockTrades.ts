@@ -190,7 +190,7 @@ Shami, who enjoyed sensational success with GT before ankle rehabilitation, rema
     confidence_score: 98,
     headline: "Confirmed: Title-Winning Skipper Shreyas Iyer Leaves KKR for Auction Pool",
     headline_hi: "पुष्ट: खिताब विजेता कप्तान श्रेयस अय्यर केकेआर से अलग होकर नीलामी में उतरेंगे",
-    summary: "Reigning champions Kolkata Knight Riders and skipper Shreyas Iyer have parted ways due to valuation differences, sending him straight to the marquee auction pool.",
+    summary: "2024 champions Kolkata Knight Riders and skipper Shreyas Iyer parted ways due to valuation differences ahead of the mega auction cycle.",
     summary_hi: "केकेआर और कप्तान श्रेयस अय्यर के बीच सहमति न बनने के कारण वे नीलामी पूल में जा रहे हैं।",
     full_story: `Kolkata Knight Riders' historic IPL triumph will not prevent a seismic split. Shreyas Iyer, who lifted the coveted trophy in Chennai, could not agree on retention salary tier #1 numbers with the management. Delhi Capitals and Punjab Kings are preparing monumental bidding strategies.`,
     reported_at: "2026-11-28T16:00:00Z",
