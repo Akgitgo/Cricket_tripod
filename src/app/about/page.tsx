@@ -14,10 +14,10 @@ export default function AboutPage() {
           THE GAME NEVER STOPS.
         </div>
         <h1 className="text-4xl sm:text-5xl font-extrabold font-heading text-white tracking-tight">
-          About Cricket Hustle
+          About Cric Hub
         </h1>
         <p className="text-sm sm:text-base text-[#A3A8B3] leading-relaxed">
-          Born out of a relentless passion for modern cricket, Cricket Hustle is an independent digital media platform engineered for fans who demand unfiltered analysis, verified transfer intelligence, and cutting-edge auction telemetry.
+          Born out of a relentless passion for modern cricket, Cric Hub is an independent digital media platform engineered for fans who demand unfiltered analysis, verified transfer intelligence, and cutting-edge auction telemetry.
         </p>
       </div>
 
@@ -103,7 +103,7 @@ export default function AboutPage() {
           Privacy Policy
         </h3>
         <p className="text-xs text-[#A3A8B3] leading-relaxed">
-          Cricket Hustle respects user privacy. We do not sell personal data. Client-side preferences such as language and demo poll voting are stored locally in your browser storage. Cookies are utilized strictly for performance and analytics telemetry.
+          Cric Hub respects user privacy. We do not sell personal data. Client-side preferences such as language and demo poll voting are stored locally in your browser storage. Cookies are utilized strictly for performance and analytics telemetry.
         </p>
       </div>
 
@@ -112,7 +112,7 @@ export default function AboutPage() {
           Terms of Service & Editorial Ethics
         </h3>
         <p className="text-xs text-[#A3A8B3] leading-relaxed">
-          Cricket Hustle is an independent digital media publication. Indian Premier League, BCCI, and franchise names and logos are trademarks of their respective owners and used strictly under fair-dealing editorial commentary standards.
+          Cric Hub is an independent digital media publication. Indian Premier League, BCCI, and franchise names and logos are trademarks of their respective owners and used strictly under fair-dealing editorial commentary standards.
         </p>
       </div>
     </div>

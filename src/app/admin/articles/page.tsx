@@ -43,7 +43,7 @@ export default function AdminArticlesPage() {
       id: `art-${Date.now()}`,
       title: newTitle,
       slug: slug || `article-${Date.now()}`,
-      summary: newSummary || "Exclusive editorial report from the Cricket Hustle newsroom.",
+      summary: newSummary || "Exclusive editorial report from the Cric Hub newsroom.",
       content: newContent || "Full article text prepared for Supabase storage.",
       category: newCategory as any,
       tags: ["Cricket", "Exclusive"],

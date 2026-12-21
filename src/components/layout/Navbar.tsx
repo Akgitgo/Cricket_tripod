@@ -40,7 +40,7 @@ export function Navbar() {
     <header className="sticky top-0 z-50 bg-white border-b border-[#E2E8F0]">
       {/* Primary Editorial Navigation Bar */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
-        <Link href="/" className="shrink-0" aria-label="Cricket Hustle Home">
+        <Link href="/" className="shrink-0" aria-label="Cric Hub Home">
           <CricketLogo variant={theme === "dark" ? "dark" : "light"} size="md" showTagline />
         </Link>
 

@@ -8,7 +8,7 @@ import { ThemeProvider } from "@/context/ThemeContext";
 import { headers } from "next/headers";
 
 export const metadata: Metadata = {
-  title: "CRICKET HUSTLE — THE GAME NEVER STOPS.",
+  title: "CRIC HUB — THE GAME NEVER STOPS.",
   description:
     "India's premier cricket digital media publication. Live scores, IPL news, Team India analysis, trade reports, mega auction intelligence, and editorial videos.",
   keywords: [
@@ -19,19 +19,19 @@ export const metadata: Metadata = {
     "Cricket opinions",
     "Cricket videos",
     "Live cricket scores",
-    "Cricket Hustle",
+    "Cric Hub",
   ],
-  authors: [{ name: "Cricket Hustle Editorial Team" }],
+  authors: [{ name: "Cric Hub Editorial Team" }],
   openGraph: {
-    title: "CRICKET HUSTLE — THE GAME NEVER STOPS.",
+    title: "CRIC HUB — THE GAME NEVER STOPS.",
     description:
       "Live scores, exclusive trade reports, breaking cricket stories, tactical breakdowns, and auction intelligence.",
-    siteName: "Cricket Hustle",
+    siteName: "Cric Hub",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "CRICKET HUSTLE",
+    title: "CRIC HUB",
     description: "The modern Indian cricket media publication.",
   },
 };

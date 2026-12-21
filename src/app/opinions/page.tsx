@@ -21,7 +21,7 @@ export default function OpinionsPage() {
           Opinions, Columnists & Tactical Debates
         </h1>
         <p className="text-sm text-[#64748B] max-w-2xl leading-relaxed">
-          Long-form columns, data-backed arguments, and sharp cricket commentary from the Cricket Hustle newsroom.
+          Long-form columns, data-backed arguments, and sharp cricket commentary from the Cric Hub newsroom.
         </p>
       </div>
 

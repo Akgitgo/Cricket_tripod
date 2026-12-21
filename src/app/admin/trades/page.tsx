@@ -43,7 +43,7 @@ export default function AdminTradesPage() {
       summary: summary || "Trade talks reported during preliminary franchise window.",
       full_story: "Full trade dossier prepared for publishing.",
       reported_at: new Date().toISOString(),
-      source: "Cricket Hustle Transfer Desk",
+      source: "Cric Hub Transfer Desk",
       key_points: ["Franchise talks active", "Salary adjustments in review"],
       timeline: [
         {

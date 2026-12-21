@@ -58,7 +58,7 @@ export async function createAuctionAction(input: {
       title,
       slug,
       season,
-      venue: input.venue?.trim() || "Cricket Hustle Live Arena",
+      venue: input.venue?.trim() || "Cric Hub Live Arena",
       date_str: input.date_str?.trim() || season,
       status: "upcoming",
       purse_per_team_cr: purse,

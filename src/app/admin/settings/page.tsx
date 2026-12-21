@@ -4,7 +4,7 @@ import React, { useState } from "react";
 import { Settings, Save, Database, Globe } from "lucide-react";
 
 export default function AdminSettingsPage() {
-  const [siteTitle, setSiteTitle] = useState("CRICKET HUSTLE");
+  const [siteTitle, setSiteTitle] = useState("CRIC HUB");
   const [tagline, setTagline] = useState("THE GAME NEVER STOPS.");
   const [tickerSpeed, setTickerSpeed] = useState("45s");
   const [saved, setSaved] = useState(false);
@@ -67,7 +67,7 @@ export default function AdminSettingsPage() {
               <input
                 type="text"
                 readOnly
-                value="https://placeholder-cricket-hustle.supabase.co (Configured in .env)"
+                value="https://placeholder-cric-hub.supabase.co (Configured in .env)"
                 className="w-full bg-[#111318] border border-[#303640] rounded p-2.5 text-[#A3A8B3] font-mono"
               />
             </div>

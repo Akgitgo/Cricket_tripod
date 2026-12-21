@@ -23,7 +23,7 @@ export const MOCK_AUTHORS = {
     role: "Feature Writer & Investigative Reporter",
     avatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=300&auto=format&fit=crop",
     bio: "Focuses on grassroots Indian talent, franchise insider trade rooms, and dressing room culture.",
-    twitter: "@priyanair_hustle",
+    twitter: "@priyanair_crichub",
   },
 };
 
@@ -51,7 +51,7 @@ Three names dominate every franchise war room whiteboard:
 3. **Washington Sundar:** Surging value following heroic Test series spells, providing powerplay economy and top-six composure.
 
 ### What the Analysts Are Saying
-According to Hustle's proprietary Auction Index, team bids in Jeddah will escalate rapidly during Sets 1 and 2. "We anticipate at least four bids crossing the historic ₹20-Crore threshold within the opening ninety minutes," says senior analyst Rohit Saxena.`,
+According to Cric Hub's proprietary Auction Index, team bids in Jeddah will escalate rapidly during Sets 1 and 2. "We anticipate at least four bids crossing the historic ₹20-Crore threshold within the opening ninety minutes," says senior analyst Rohit Saxena.`,
     content_hi: `आईपीएल का आर्थिक ढांचा एक नए दौर में प्रवेश कर चुका है। प्रत्येक फ्रेंचाइजी के पास ₹120 करोड़ का पर्स होने से बहुआयामी ऑलराउंडर्स की मांग में भारी उछाल आया है।
 
 इम्पैक्ट प्लेयर नियम के बावजूद कप्तान ऐसे खिलाड़ियों को प्राथमिकता दे रहे हैं जो दोनों विभागों में मैच जिताने का दम रखते हैं।`,
@@ -193,7 +193,7 @@ In 2026, that role is obsolete. Modern statistics indicate a 50 off 38 deliverie
     slug: "yashasvi-jaiswal-exclusive-interview-fearless-batting",
     summary: "From sleeping in Mumbai maidan tents to dominating world attacks, India's young batting marvel discusses mental grit and his relentless work ethic.",
     summary_hi: "मुंबई के मैदानों से अंतरराष्ट्रीय क्रिकेट के शीर्ष तक, यशस्वी जायसवाल ने अपने सफर और तकनीक पर खुलकर बात की।",
-    content: `Yashasvi Jaiswal speaks with the quiet poise of someone who has stared down hardship far tougher than 150 kph bouncers. In this Cricket Hustle exclusive, Jaiswal reflects on hard Australian pitches and preparation.`,
+    content: `Yashasvi Jaiswal speaks with the quiet poise of someone who has stared down hardship far tougher than 150 kph bouncers. In this Cric Hub exclusive, Jaiswal reflects on hard Australian pitches and preparation.`,
     category: "interviews",
     tags: ["Yashasvi Jaiswal", "Interviews", "Young Talent", "Team India"],
     cover_image: "/images/hero-ipl-stadium.jpg",

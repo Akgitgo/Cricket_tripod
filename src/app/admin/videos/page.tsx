@@ -28,7 +28,7 @@ export default function AdminVideosPage() {
       duration,
       views: "1.2K",
       published_at: new Date().toISOString(),
-      description: "Cricket Hustle exclusive video.",
+      description: "Cric Hub exclusive video.",
       is_sample: true,
     };
     setVideos([newVideo, ...videos]);

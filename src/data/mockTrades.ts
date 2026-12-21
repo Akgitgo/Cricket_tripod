@@ -74,7 +74,7 @@ Franchise officials from both sides have held informal preliminary talks during 
 
 Shami, who enjoyed sensational success with GT before ankle rehabilitation, remains one of the world's premier new-ball exponents. CSK's tactical team led by Stephen Fleming believes Shami's seam position and mastery of hard lengths will turn Chepauk into a fortress during early powerplays.`,
     reported_at: "2026-11-27T14:15:00Z",
-    source: "Cricket Hustle Transfer Desk",
+    source: "Cric Hub Transfer Desk",
     key_points: [
       "CSK identified premier Indian powerplay pacer as priority #1",
       "GT assessing purse flexibility for mega auction bidding war",
@@ -265,7 +265,7 @@ Shami, who enjoyed sensational success with GT before ankle rehabilitation, rema
     summary_hi: "मध्यक्रम को मजबूत करने के लिए फ्रेंचाइजियां वेंकटेश अय्यर के संभावित मूव पर नजर रख रही हैं।",
     full_story: `Venkatesh Iyer's versatility in big finals has kept him in high demand. While KKR views him as a championship pillar, external franchise inquiries have surfaced regarding his retention tier valuation.`,
     reported_at: "2026-11-28T09:00:00Z",
-    source: "Cricket Hustle Analyst Desk",
+    source: "Cric Hub Analyst Desk",
     key_points: [
       "High utility as Indian top-order left-hander who bowls seam",
       "KKR evaluating five-player retention permutations",

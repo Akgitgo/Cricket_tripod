@@ -54,7 +54,7 @@ export const MOCK_VIDEOS: CricketVideo[] = [
     duration: "42:10",
     views: "510K",
     published_at: "2026-11-26T18:00:00Z",
-    description: "Episode 48 of the Cricket Hustle Podcast: We dive into franchise trade corridors, swap mechanisms, and squad retentions.",
+    description: "Episode 48 of the Cric Hub Podcast: We dive into franchise trade corridors, swap mechanisms, and squad retentions.",
     is_sample: true,
   },
   {

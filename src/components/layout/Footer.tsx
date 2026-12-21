@@ -34,7 +34,7 @@ export function Footer() {
 
           {subscribed ? (
             <div className="inline-flex items-center gap-2 px-4 py-3 rounded-lg bg-[#159B68]/15 border border-[#159B68]/40 text-emerald-300 text-sm font-semibold">
-              <CheckCircle2 className="w-4 h-4" /> You&apos;re subscribed to Cricket Hustle.
+              <CheckCircle2 className="w-4 h-4" /> You&apos;re subscribed to Cric Hub.
             </div>
           ) : (
             <form onSubmit={handleSubscribe} className="w-full lg:w-auto flex flex-col sm:flex-row gap-2.5">
@@ -112,7 +112,7 @@ export function Footer() {
       {/* Bottom Bar */}
       <div className="border-t border-slate-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 py-5 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
-          <span>© {new Date().getFullYear()} Cricket Hustle. All rights reserved.</span>
+          <span>© {new Date().getFullYear()} Cric Hub. All rights reserved.</span>
           <span className="font-semibold text-slate-400">THE GAME NEVER STOPS.</span>
         </div>
       </div>

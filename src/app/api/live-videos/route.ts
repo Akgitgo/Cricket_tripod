@@ -98,7 +98,7 @@ export async function GET() {
   }
 
   const channels = DEFAULT_CHANNEL_ID
-    ? [{ id: DEFAULT_CHANNEL_ID, name: "Cricket Hustle" }, ...FALLBACK_CHANNELS]
+    ? [{ id: DEFAULT_CHANNEL_ID, name: "Cric Hub" }, ...FALLBACK_CHANNELS]
     : FALLBACK_CHANNELS;
 
   const collected: LiveVideoItem[] = [];
@@ -108,7 +108,7 @@ export async function GET() {
       const res = await fetch(
         `https://www.youtube.com/feeds/videos.xml?channel_id=${encodeURIComponent(ch.id)}`,
         {
-          headers: { "User-Agent": "CricketHustleVideoFeed/1.0" },
+          headers: { "User-Agent": "CricHubVideoFeed/1.0" },
           signal: AbortSignal.timeout(6000),
           cache: "no-store",
         }

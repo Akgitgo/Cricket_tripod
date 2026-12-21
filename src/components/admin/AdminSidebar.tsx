@@ -42,7 +42,7 @@ export function AdminSidebar() {
           </div>
           <div>
             <span className="font-heading font-black text-sm text-white tracking-wider block">
-              CRICKET HUSTLE
+              CRIC HUB
             </span>
             <span className="block text-[9px] uppercase font-bold text-[#E53935] tracking-widest -mt-0.5">
               Editorial CMS

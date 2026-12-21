@@ -33,11 +33,11 @@ export const MOCK_AUCTION_EVENTS: AuctionEvent[] = [
   },
   {
     id: "auction-fan-mock-2027",
-    title: "Cricket Hustle Fan Simulation Auction 2027",
-    slug: "cricket-hustle-fan-simulation-auction-2027",
+    title: "Cric Hub Fan Simulation Auction 2027",
+    slug: "cric-hub-fan-simulation-auction-2027",
     season: "2027",
     edition: "Community Edition",
-    venue: "Cricket Hustle Virtual War Room",
+    venue: "Cric Hub Virtual War Room",
     date: "Live Now",
     status: "live",
     total_purse_cr: 1200,
@@ -46,7 +46,7 @@ export const MOCK_AUCTION_EVENTS: AuctionEvent[] = [
     players_registered: 321,
     players_sold: 0,
     top_buys: [],
-    overview: "Step into the shoes of franchise owners ahead of IPL 2027! Build your dream 25-man squad with real-time purse management in the Cricket Hustle interactive auction room.",
+    overview: "Step into the shoes of franchise owners ahead of IPL 2027! Build your dream 25-man squad with real-time purse management in the Cric Hub interactive auction room.",
     rules: [
       "Select any of the 10 IPL franchises to manage.",
       "Purse decrements automatically upon placing winning hammer bids.",

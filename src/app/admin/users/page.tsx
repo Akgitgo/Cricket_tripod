@@ -8,21 +8,21 @@ export default function AdminUsersPage() {
   const users = [
     {
       name: "Arjun Venkat",
-      email: "arjun@crickethustle.com",
+      email: "arjun@crichub.com",
       role: "Super Admin & Chief Editor",
       status: "Active",
       avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=300&auto=format&fit=crop",
     },
     {
       name: "Rohit Saxena",
-      email: "rohit@crickethustle.com",
+      email: "rohit@crichub.com",
       role: "Senior Tactics Writer",
       status: "Active",
       avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=300&auto=format&fit=crop",
     },
     {
       name: "Priya Nair",
-      email: "priya@crickethustle.com",
+      email: "priya@crichub.com",
       role: "Investigative Reporter",
       status: "Active",
       avatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=300&auto=format&fit=crop",

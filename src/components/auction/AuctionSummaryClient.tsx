@@ -34,7 +34,7 @@ function downloadSquadPoster(auctionTitle: string, rating: TeamSquadRating) {
   // Branding
   ctx.fillStyle = "#E53935";
   ctx.font = "900 34px sans-serif";
-  ctx.fillText("CRICKET HUSTLE • AI SCOUT REPORT", 70, 95);
+  ctx.fillText("CRIC HUB • AI SCOUT REPORT", 70, 95);
 
   ctx.fillStyle = "#A3A8B3";
   ctx.font = "600 26px sans-serif";
@@ -94,7 +94,7 @@ function downloadSquadPoster(auctionTitle: string, rating: TeamSquadRating) {
   // Footer
   ctx.fillStyle = "#6B7280";
   ctx.font = "600 22px sans-serif";
-  ctx.fillText("Generated on Cricket Hustle • The Game Never Stops.", 70, 1300);
+  ctx.fillText("Generated on Cric Hub • The Game Never Stops.", 70, 1300);
 
   const link = document.createElement("a");
   link.download = `${rating.team.team_code.toLowerCase()}-auction-poster.png`;

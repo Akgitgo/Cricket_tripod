@@ -49,7 +49,7 @@ export default function ContactPage() {
           Newsroom Desk
         </span>
         <h1 className="text-3xl sm:text-4xl font-extrabold font-heading text-white">
-          Contact Cricket Hustle
+          Contact Cric Hub
         </h1>
         <p className="text-xs sm:text-sm text-[#A3A8B3] leading-relaxed">
           Have an IPL trade scoop, a tactical article pitch, or an editorial inquiry? Reach out directly to our desk editors.
@@ -67,15 +67,15 @@ export default function ContactPage() {
             <div className="text-xs space-y-2 text-[#A3A8B3]">
               <p>
                 <strong className="text-white block">General Newsroom:</strong>
-                editor@crickethustle.com
+                editor@crichub.com
               </p>
               <p>
                 <strong className="text-white block">Trade Desk Scoop:</strong>
-                transfers@crickethustle.com
+                transfers@crichub.com
               </p>
               <p>
                 <strong className="text-white block">Media & Partnerships:</strong>
-                commercial@crickethustle.com
+                commercial@crichub.com
               </p>
             </div>
           </div>

@@ -27,7 +27,7 @@ export const hi: Record<TranslationKey, string> = {
   section_auction_room: "ऑक्शन रूम",
   section_fan_polls: "प्रशंसक पोल",
   section_opinions: "विचार और विश्लेषण",
-  section_follow: "क्रिकेट हसल से जुड़ें",
+  section_follow: "क्रिक हब से जुड़ें",
   
   // Actions
   view_all: "सभी देखें",
@@ -65,7 +65,7 @@ export const hi: Record<TranslationKey, string> = {
   demo_disclaimer: "सैंपल डेटा • केवल डेमो व तकनीकी परीक्षण उद्देश्य के लिए।",
 
   // Auction Room
-  auction_title: "क्रिकेट हसल ऑक्शन रूम",
+  auction_title: "क्रिक हब ऑक्शन रूम",
   auction_subtitle: "मेगा ऑक्शन विश्लेषण और इंटरएक्टिव वर्चुअल फ्रेंचाइजी बोली सिम्युलेटर।",
   purse_remaining: "शेष राशि (पर्स)",
   place_bid: "बोली लगाएं",
@@ -74,7 +74,7 @@ export const hi: Record<TranslationKey, string> = {
   bidding_live: "लाइव बोली चालू",
   
   // Footer
-  footer_about: "क्रिकेट हसल एक स्वतंत्र डिजिटल क्रिकेट मीडिया प्लेटफॉर्म है जो भारतीय क्रिकेट, आईपीएल रणनीति और ट्रेड इनसाइट्स को समर्पित है।",
+  footer_about: "क्रिक हब एक स्वतंत्र डिजिटल क्रिकेट मीडिया प्लेटफॉर्म है जो भारतीय क्रिकेट, आईपीएल रणनीति और ट्रेड इनसाइट्स को समर्पित है।",
   all_rights_reserved: "सर्वाधिकार सुरक्षित।",
-  disclaimer: "अस्वीकरण: क्रिकेट हसल एक स्वतंत्र प्रकाशन है। आईपीएल व टीम नाम समाचार समीक्षा हेतु प्रयुक्त हैं।"
+  disclaimer: "अस्वीकरण: क्रिक हब एक स्वतंत्र प्रकाशन है। आईपीएल व टीम नाम समाचार समीक्षा हेतु प्रयुक्त हैं।"
 };

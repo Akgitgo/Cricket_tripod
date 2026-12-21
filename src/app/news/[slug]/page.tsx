@@ -26,12 +26,12 @@ export async function generateMetadata({
 
   if (!article) {
     return {
-      title: "Article Not Found — CRICKET HUSTLE",
+      title: "Article Not Found — CRIC HUB",
     };
   }
 
   return {
-    title: `${article.title} | CRICKET HUSTLE`,
+    title: `${article.title} | CRIC HUB`,
     description: article.summary,
     openGraph: {
       title: article.title,
@@ -195,7 +195,7 @@ export default async function NewsArticlePage({
       {/* Related Stories */}
       <section className="pt-10 border-t border-[#303640]">
         <h3 className="text-xl font-extrabold font-heading text-white mb-6">
-          More From Cricket Hustle Newsroom
+          More From Cric Hub Newsroom
         </h3>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
           {relatedArticles.map((rel) => (

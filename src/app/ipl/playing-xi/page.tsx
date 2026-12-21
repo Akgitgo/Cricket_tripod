@@ -100,7 +100,7 @@ function downloadXiPoster(
   ctx.fillText("Create yours at cricket-tripod.vercel.app/ipl/playing-xi", 70, 1270);
   ctx.fillStyle = "#94A3B8";
   ctx.font = "600 20px sans-serif";
-  ctx.fillText("Cricket Hustle • The Game Never Stops.", 70, 1308);
+  ctx.fillText("Cric Hub • The Game Never Stops.", 70, 1308);
 
   const link = document.createElement("a");
   link.download = `${teamCode.toLowerCase()}-probable-xi.png`;
@@ -348,7 +348,7 @@ function PlayingXiInner() {
       .join("\n");
     const impactLine = impact ? `\nImpact: ${impact.name}${impact.is_overseas ? " ✈️" : ""}` : "";
     const squadBlock = lineList ? `\n\n${teamCode} Probable XI:\n${lineList}${impactLine}\n` : "\n";
-    return `I created my probable 11 using CriHub 11 Builder!${squadBlock}\nCreate your 11 from below URL:\n${shareUrl}`;
+    return `I created my probable 11 using Cric Hub 11 Builder!${squadBlock}\nCreate your 11 from below URL:\n${shareUrl}`;
   }, [xi, impact, teamCode, shareUrl]);
 
   const handleCopyShare = async () => {
@@ -364,7 +364,7 @@ function PlayingXiInner() {
       try {
         await navigator.share({
           title: `My ${teamCode} Probable XI`,
-          text: "I created my probable 11 using CriHub 11 Builder! Create your 11 from below URL:",
+          text: "I created my probable 11 using Cric Hub 11 Builder! Create your 11 from below URL:",
           url: shareUrl,
         });
         return;

@@ -61,7 +61,7 @@ function AdminLoginForm() {
         {/* Logo */}
         <div className="mb-8 text-center">
           <span className="text-2xl font-extrabold tracking-tight text-white font-heading">
-            CRICKET<span className="text-[#E53935]"> HUSTLE</span>
+            CRIC<span className="text-[#E53935]"> HUB</span>
           </span>
           <p className="text-[#A3A8B3] text-xs mt-1 uppercase tracking-widest">Admin CMS</p>
         </div>
@@ -139,7 +139,7 @@ function AdminLoginForm() {
         </div>
 
         <p className="text-center text-xs text-[#A3A8B3] mt-6">
-          Cricket Hustle Editorial CMS &mdash; Authorised Personnel Only
+          Cric Hub Editorial CMS &mdash; Authorised Personnel Only
         </p>
       </div>
     </div>

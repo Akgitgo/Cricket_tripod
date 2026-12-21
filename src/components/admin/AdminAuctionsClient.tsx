@@ -34,7 +34,7 @@ export function AdminAuctionsClient({ initialAuctions, schemaError }: Props) {
 
   const [title, setTitle] = useState("IPL 2027 Mini Auction");
   const [season, setSeason] = useState("2027");
-  const [venue, setVenue] = useState("Cricket Hustle Live Arena");
+  const [venue, setVenue] = useState("Cric Hub Live Arena");
   const [purse, setPurse] = useState("120");
   const [maxSquad, setMaxSquad] = useState("25");
   const [maxOverseas, setMaxOverseas] = useState("8");

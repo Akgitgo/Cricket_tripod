@@ -95,7 +95,7 @@ export async function GET() {
     RSS_FEEDS.map(async (feed) => {
       try {
         const res = await fetch(feed.url, {
-          headers: { "User-Agent": "CricketHustleNewsBot/1.0" },
+          headers: { "User-Agent": "CricHubNewsBot/1.0" },
           signal: AbortSignal.timeout(6000),
           cache: "no-store",
         });

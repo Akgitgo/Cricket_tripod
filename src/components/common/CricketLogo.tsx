@@ -7,7 +7,7 @@ interface CricketLogoProps {
 }
 
 /**
- * Original Cricket Hustle brand mark — crisp geometric crest with zero emojis.
+ * Original Cric Hub brand mark — crisp geometric crest with zero emojis.
  */
 export function CricketLogo({
   variant = "light",
@@ -48,8 +48,8 @@ export function CricketLogo({
 
       <div className="flex flex-col leading-none">
         <div className={`font-heading font-extrabold tracking-tight ${titleClass}`}>
-          <span className={primaryText}>CRICKET</span>
-          <span className="text-[#F04438] ml-1">HUSTLE</span>
+          <span className={primaryText}>CRIC</span>
+          <span className="text-[#F04438] ml-1">HUB</span>
         </div>
         {showTagline && (
           <span className={`text-[9px] font-bold tracking-[0.18em] uppercase mt-1 ${subText}`}>

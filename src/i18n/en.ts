@@ -25,7 +25,7 @@ export const en = {
   section_auction_room: "Auction Room",
   section_fan_polls: "Fan Polls",
   section_opinions: "Opinions & Analysis",
-  section_follow: "Follow Cricket Hustle",
+  section_follow: "Follow Cric Hub",
   
   // Actions
   view_all: "View All",
@@ -63,7 +63,7 @@ export const en = {
   demo_disclaimer: "SAMPLE DATA • Illustrative scenario for demonstration purposes only.",
 
   // Auction Room
-  auction_title: "Cricket Hustle Auction Room",
+  auction_title: "Cric Hub Auction Room",
   auction_subtitle: "Real auction event intelligence and interactive virtual franchise bidding.",
   purse_remaining: "Purse Remaining",
   place_bid: "Place Bid",
@@ -72,9 +72,9 @@ export const en = {
   bidding_live: "Bidding Live",
   
   // Footer
-  footer_about: "Cricket Hustle is an independent digital cricket media publication covering Indian cricket, IPL franchise operations, trade developments, and tactical analysis.",
+  footer_about: "Cric Hub is an independent digital cricket media publication covering Indian cricket, IPL franchise operations, trade developments, and tactical analysis.",
   all_rights_reserved: "All rights reserved.",
-  disclaimer: "Disclaimer: Cricket Hustle is an independent publication. IPL and franchise names are used for editorial and news reporting purposes."
+  disclaimer: "Disclaimer: Cric Hub is an independent publication. IPL and franchise names are used for editorial and news reporting purposes."
 };
 
 export type TranslationKey = keyof typeof en;

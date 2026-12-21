@@ -1,8 +1,8 @@
 export const SITE_CONFIG = {
-  name: "CRICKET HUSTLE",
+  name: "CRIC HUB",
   tagline: "THE GAME NEVER STOPS.",
   description: "India's premier digital cricket media publication. Exclusive IPL trade reports, transfer rumours, mega auction intelligence, and unfiltered cricket analysis.",
-  url: "https://crickethustle.com",
+  url: "https://crichub.com",
   youtubeChannel: {
     name: "Cricket Tripod",
     url: "https://www.youtube.com/@CricketTripod7",
@@ -10,8 +10,8 @@ export const SITE_CONFIG = {
   },
   socials: [
     { name: "YouTube", href: "https://www.youtube.com/@CricketTripod7", icon: "youtube" },
-    { name: "Twitter / X", href: "https://twitter.com/crickethustle", icon: "twitter" },
-    { name: "Instagram", href: "https://instagram.com/crickethustle", icon: "instagram" },
+    { name: "Twitter / X", href: "https://twitter.com/crichub", icon: "twitter" },
+    { name: "Instagram", href: "https://instagram.com/crichub", icon: "instagram" },
   ],
   nav: [
     { key: "home", href: "/" },
