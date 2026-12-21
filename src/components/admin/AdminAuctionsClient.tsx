@@ -32,8 +32,8 @@ export function AdminAuctionsClient({ initialAuctions, schemaError }: Props) {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
-  const [title, setTitle] = useState("IPL 2026 Mega Auction");
-  const [season, setSeason] = useState("2026");
+  const [title, setTitle] = useState("IPL 2027 Mini Auction");
+  const [season, setSeason] = useState("2027");
   const [venue, setVenue] = useState("Cricket Hustle Live Arena");
   const [purse, setPurse] = useState("120");
   const [maxSquad, setMaxSquad] = useState("25");
@@ -256,7 +256,7 @@ export function AdminAuctionsClient({ initialAuctions, schemaError }: Props) {
                   value={title}
                   onChange={(e) => setTitle(e.target.value)}
                   className="w-full bg-[#111318] border border-[#303640] rounded px-3 py-2 text-sm text-white focus:outline-none focus:border-[#E53935]"
-                  placeholder="IPL 2026 Mega Auction"
+                  placeholder="IPL 2027 Mini Auction"
                 />
               </div>
 
@@ -268,7 +268,7 @@ export function AdminAuctionsClient({ initialAuctions, schemaError }: Props) {
                     value={season}
                     onChange={(e) => setSeason(e.target.value)}
                     className="w-full bg-[#111318] border border-[#303640] rounded px-3 py-2 text-sm text-white focus:outline-none focus:border-[#E53935]"
-                    placeholder="2026"
+                    placeholder="2027"
                   />
                 </div>
                 <div>

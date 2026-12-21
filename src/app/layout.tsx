@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     "IPL trades",
     "Cricket news",
     "Team India",
-    "IPL 2026 auction",
+    "IPL 2027 auction",
     "Cricket opinions",
     "Cricket videos",
     "Live cricket scores",

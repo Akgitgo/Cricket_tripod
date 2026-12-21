@@ -76,7 +76,7 @@ function todayUtc(): string {
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 function normalizeMatches(rawMatches: any[]): NormalizedMatch[] {
-  return rawMatches.slice(0, 8).map((m, idx) => {
+  const mapped = rawMatches.slice(0, 25).map((m, idx) => {
     const t1Name = m.teamInfo?.[0]?.name || m.teams?.[0] || "Team A";
     const t2Name = m.teamInfo?.[1]?.name || m.teams?.[1] || "Team B";
     const t1Code = m.teamInfo?.[0]?.shortname || getShortCode(t1Name);
@@ -91,13 +91,16 @@ function normalizeMatches(rawMatches: any[]): NormalizedMatch[] {
 
     return {
       id: String(m.id || `live-${idx}`),
-      series: m.series_id ? String(m.matchType || "MATCH").toUpperCase() : m.name || "Cricket",
+      series: m.matchType ? `${String(m.matchType).toUpperCase()}${m.venue ? ` • ${String(m.venue).split(",")[0]}` : ""}` : m.name || "Cricket",
       team_a: { code: t1Code, name: t1Name, flag: getFlag(t1Name), score: fmtScore(score1Obj) },
       team_b: { code: t2Code, name: t2Name, flag: getFlag(t2Name), score: fmtScore(score2Obj) },
       status_text: m.status || (isLive ? "Live" : "Upcoming"),
       is_live: isLive,
     };
   });
+
+  // Always show LIVE matches first, then upcoming/completed
+  return mapped.sort((a, b) => Number(b.is_live) - Number(a.is_live));
 }
 
 export async function GET() {

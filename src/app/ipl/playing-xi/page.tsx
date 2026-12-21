@@ -282,7 +282,7 @@ function PlayingXiInner() {
       <section className="rounded-2xl bg-white border border-[#E2E8F0] overflow-x-auto">
         <div className="px-5 py-4 border-b border-[#E2E8F0] flex items-center gap-2">
           <Trophy className="w-5 h-5 text-[#FF8A24]" />
-          <h2 className="text-lg font-extrabold text-[#111827]">IPL 2026 Points Table</h2>
+          <h2 className="text-lg font-extrabold text-[#111827]">IPL 2027 Points Table</h2>
         </div>
         <table className="w-full text-left text-xs">
           <thead className="bg-[#F8FAFC] text-[#64748B] uppercase text-[10px] border-b border-[#E2E8F0]">

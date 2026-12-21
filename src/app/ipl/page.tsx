@@ -25,9 +25,9 @@ export default function IPLHubPage() {
         <div className="space-y-2">
           <div className="flex items-center gap-2">
             <span className="bg-[#F04438] text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded">
-              IPL Headquarters
+              IPL 2027 • 20th Edition
             </span>
-            <span className="text-xs font-semibold text-[#64748B]">10 Franchises • Purse & Squads</span>
+            <span className="text-xs font-semibold text-[#64748B]">10 Franchises • Post Goa Mini-Auction</span>
           </div>
           <h1 className="text-3xl sm:text-4xl font-extrabold font-heading text-[#111827]">
             Indian Premier League Hub
@@ -48,10 +48,10 @@ export default function IPLHubPage() {
             <Trophy className="w-6 h-6 text-[#FF8A24]" />
             <div>
               <span className="text-[10px] uppercase font-bold text-[#64748B] block">
-                Defending Champions
+                Defending Champions (2025 &amp; 2026)
               </span>
               <span className="font-heading font-extrabold text-xs text-[#111827]">
-                Kolkata Knight Riders
+                Royal Challengers Bengaluru
               </span>
             </div>
           </div>
