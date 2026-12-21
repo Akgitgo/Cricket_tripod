@@ -79,7 +79,7 @@ export function MatchCentersWidget() {
               <div className="space-y-1.5">
                 <div className="flex items-center justify-between gap-2">
                   <div className="flex items-center gap-2 min-w-0">
-                    <TeamBadge code={match.team_a.code} size="xs" />
+                    <TeamBadge code={match.team_a.code} name={match.team_a.name} imgUrl={match.team_a.img} size="xs" />
                     <span className="text-xs font-bold text-[#111827] truncate">
                       {match.team_a.code}
                     </span>
@@ -91,7 +91,7 @@ export function MatchCentersWidget() {
 
                 <div className="flex items-center justify-between gap-2">
                   <div className="flex items-center gap-2 min-w-0">
-                    <TeamBadge code={match.team_b.code} size="xs" />
+                    <TeamBadge code={match.team_b.code} name={match.team_b.name} imgUrl={match.team_b.img} size="xs" />
                     <span className="text-xs font-bold text-[#111827] truncate">
                       {match.team_b.code}
                     </span>

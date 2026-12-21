@@ -103,3 +103,111 @@ h1, h2, h3, h4, h5, h6 {
 .animate-ticker:hover {
   animation-play-state: paused;
 }
+
+/* ============================================================== */
+/* DEFAULT DARK MODE THEME OVERRIDES (toggle via html.dark)       */
+/* ============================================================== */
+html.dark body {
+  background-color: #0F1218;
+  color: #F8FAFC;
+}
+
+html.dark ::-webkit-scrollbar-track {
+  background: #0F1218;
+}
+html.dark ::-webkit-scrollbar-thumb {
+  background: #2D3545;
+}
+
+html.dark .editorial-card {
+  background-color: #181C24;
+  border-color: #2A3140;
+}
+html.dark .editorial-card:hover {
+  border-color: #3D465A;
+  box-shadow: 0 12px 28px -12px rgba(0, 0, 0, 0.55);
+}
+
+/* Surfaces */
+html.dark .bg-\[\#F5F6F8\] {
+  background-color: #0F1218;
+}
+html.dark .bg-white {
+  background-color: #181C24;
+}
+html.dark .bg-\[\#FFFFFF\] {
+  background-color: #181C24;
+}
+html.dark .bg-\[\#F8FAFC\] {
+  background-color: #141821;
+}
+html.dark .bg-\[\#F1F5F9\] {
+  background-color: #1F2532;
+}
+html.dark .bg-white\/95 {
+  background-color: rgba(24, 28, 36, 0.95);
+}
+
+/* Typography */
+html.dark .text-\[\#111827\] {
+  color: #F8FAFC;
+}
+html.dark .text-\[\#334155\] {
+  color: #CBD5E1;
+}
+html.dark .text-\[\#475569\] {
+  color: #94A3B8;
+}
+html.dark .text-\[\#64748B\] {
+  color: #94A3B8;
+}
+
+/* Borders */
+html.dark .border-\[\#E2E8F0\] {
+  border-color: #2A3140;
+}
+html.dark .border-\[\#F1F5F9\] {
+  border-color: #232A38;
+}
+html.dark .divide-\[\#E2E8F0\] > :not([hidden]) ~ :not([hidden]) {
+  border-color: #2A3140;
+}
+html.dark .divide-\[\#F1F5F9\] > :not([hidden]) ~ :not([hidden]) {
+  border-color: #232A38;
+}
+
+/* Hover states */
+html.dark .hover\:bg-\[\#F5F6F8\]:hover,
+html.dark .hover\:bg-\[\#F8FAFC\]:hover {
+  background-color: #202634;
+}
+html.dark .hover\:text-\[\#111827\]:hover {
+  color: #FFFFFF;
+}
+html.dark .hover\:border-\[\#111827\]:hover {
+  border-color: #F04438;
+}
+
+/* Soft semantic badges in dark mode */
+html.dark .bg-\[\#ECFDF5\] {
+  background-color: rgba(21, 155, 104, 0.16);
+}
+html.dark .bg-\[\#FFF7ED\] {
+  background-color: rgba(255, 138, 36, 0.14);
+}
+html.dark .bg-\[\#FEE4E2\]\/60 {
+  background-color: rgba(240, 68, 56, 0.18);
+}
+
+/* Inputs & selects */
+html.dark input,
+html.dark select,
+html.dark textarea {
+  color-scheme: dark;
+}
+
+/* Keep light logo pill crisp against dark header */
+html.dark header .bg-white\/95 {
+  background-color: rgba(255, 255, 255, 0.96);
+}
+

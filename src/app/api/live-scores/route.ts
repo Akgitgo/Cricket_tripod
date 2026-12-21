@@ -17,8 +17,8 @@ let memPayload: NormalizedMatch[] | null = null;
 export interface NormalizedMatch {
   id: string;
   series: string;
-  team_a: { code: string; name: string; flag: string; score: string };
-  team_b: { code: string; name: string; flag: string; score: string };
+  team_a: { code: string; name: string; flag: string; score: string; img?: string | null };
+  team_b: { code: string; name: string; flag: string; score: string; img?: string | null };
   status_text: string;
   is_live: boolean;
 }
@@ -81,6 +81,8 @@ function normalizeMatches(rawMatches: any[]): NormalizedMatch[] {
     const t2Name = m.teamInfo?.[1]?.name || m.teams?.[1] || "Team B";
     const t1Code = m.teamInfo?.[0]?.shortname || getShortCode(t1Name);
     const t2Code = m.teamInfo?.[1]?.shortname || getShortCode(t2Name);
+    const t1Img = typeof m.teamInfo?.[0]?.img === "string" ? m.teamInfo[0].img : null;
+    const t2Img = typeof m.teamInfo?.[1]?.img === "string" ? m.teamInfo[1].img : null;
 
     const score1Obj = m.score?.[0];
     const score2Obj = m.score?.[1];
@@ -92,8 +94,8 @@ function normalizeMatches(rawMatches: any[]): NormalizedMatch[] {
     return {
       id: String(m.id || `live-${idx}`),
       series: m.matchType ? `${String(m.matchType).toUpperCase()}${m.venue ? ` • ${String(m.venue).split(",")[0]}` : ""}` : m.name || "Cricket",
-      team_a: { code: t1Code, name: t1Name, flag: getFlag(t1Name), score: fmtScore(score1Obj) },
-      team_b: { code: t2Code, name: t2Name, flag: getFlag(t2Name), score: fmtScore(score2Obj) },
+      team_a: { code: t1Code, name: t1Name, flag: getFlag(t1Name), score: fmtScore(score1Obj), img: t1Img },
+      team_b: { code: t2Code, name: t2Name, flag: getFlag(t2Name), score: fmtScore(score2Obj), img: t2Img },
       status_text: m.status || (isLive ? "Live" : "Upcoming"),
       is_live: isLive,
     };

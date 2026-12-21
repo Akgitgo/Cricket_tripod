@@ -3,32 +3,23 @@
 import React, { useState } from "react";
 
 const IPL_LOGO_CODES = new Set([
-  "CSK",
-  "MI",
-  "RCB",
-  "KKR",
-  "SRH",
-  "RR",
-  "DC",
-  "GT",
-  "LSG",
-  "PBKS",
+  "CSK", "MI", "RCB", "KKR", "SRH", "RR", "DC", "GT", "LSG", "PBKS",
 ]);
 
 const COUNTRY_FLAG_CODES: Record<string, string> = {
   // ICC Full Members
-  IND: "in", INDIA: "in", "IND-W": "in", "IND-A": "in",
-  AUS: "au", AUSTRALIA: "au", "AUS-W": "au", "AUS-A": "au",
-  ENG: "gb-eng", ENGLAND: "gb-eng", "ENG-W": "gb-eng",
-  SA: "za", RSA: "za", "SOUTH AFRICA": "za", "SA-W": "za",
-  NZ: "nz", "NEW ZEALAND": "nz", "NZ-W": "nz",
-  PAK: "pk", PAKISTAN: "pk", "PAK-W": "pk",
-  SL: "lk", "SRI LANKA": "lk", "SL-W": "lk",
-  BAN: "bd", BANGLADESH: "bd", "BAN-W": "bd",
+  IND: "in", INDIA: "in",
+  AUS: "au", AUSTRALIA: "au",
+  ENG: "gb-eng", ENGLAND: "gb-eng",
+  SA: "za", RSA: "za", "SOUTH AFRICA": "za",
+  NZ: "nz", "NEW ZEALAND": "nz",
+  PAK: "pk", PAKISTAN: "pk",
+  SL: "lk", "SRI LANKA": "lk",
+  BAN: "bd", BANGLADESH: "bd",
   AFG: "af", AFGHANISTAN: "af",
   IRE: "ie", IRELAND: "ie",
   ZIM: "zw", ZIMBABWE: "zw",
-  // Top ICC Associates & Emerging Nations
+  // Associates & Emerging
   NED: "nl", NETHERLANDS: "nl",
   SCO: "gb-sct", SCOTLAND: "gb-sct",
   USA: "us", "UNITED STATES": "us",
@@ -57,7 +48,6 @@ const COUNTRY_FLAG_CODES: Record<string, string> = {
   TAN: "tz", TZA: "tz", TANZANIA: "tz",
   NGA: "ng", NIGERIA: "ng",
   RWA: "rw", RWANDA: "rw",
-  CAY: "ky", "CAYMAN ISLANDS": "ky",
   ARG: "ar", ARGENTINA: "ar",
   BRA: "br", BRAZIL: "br",
   ESP: "es", SPAIN: "es",
@@ -71,33 +61,88 @@ const COUNTRY_FLAG_CODES: Record<string, string> = {
   GUY: "gy", GUYANA: "gy",
 };
 
-const TEAM_STYLES: Record<string, { bg: string; fg: string; ring: string }> = {
-  CSK: { bg: "#F5C518", fg: "#111827", ring: "#D4A30A" },
-  MI: { bg: "#004BA0", fg: "#FFFFFF", ring: "#003573" },
-  RCB: { bg: "#DA1818", fg: "#FFFFFF", ring: "#9E1010" },
-  KKR: { bg: "#3A225D", fg: "#F7D54E", ring: "#271640" },
-  SRH: { bg: "#F26522", fg: "#FFFFFF", ring: "#C44C12" },
-  RR: { bg: "#E91E76", fg: "#FFFFFF", ring: "#B8145C" },
-  DC: { bg: "#17479E", fg: "#FFFFFF", ring: "#103270" },
-  GT: { bg: "#1B2133", fg: "#E2C275", ring: "#0F1420" },
-  LSG: { bg: "#00A9E0", fg: "#FFFFFF", ring: "#007EA8" },
-  PBKS: { bg: "#D71920", fg: "#FFFFFF", ring: "#A11116" },
-  IND: { bg: "#0B5ED7", fg: "#FFFFFF", ring: "#084298" },
+// Distinctive palette for Indian domestic state teams (BCCI Ranji / SMAT / VHT)
+const STATE_TEAM_STYLES: Record<string, { bg: string; fg: string; ring: string }> = {
+  MUM: { bg: "#1E3A8A", fg: "#FACC15", ring: "#172554" },
+  KAR: { bg: "#991B1B", fg: "#FEF08A", ring: "#7F1D1D" },
+  TN: { bg: "#D97706", fg: "#111827", ring: "#92400E" },
+  DEL: { bg: "#1D4ED8", fg: "#FFFFFF", ring: "#1E3A8A" },
+  GUJ: { bg: "#0F766E", fg: "#FFFFFF", ring: "#115E59" },
+  SAU: { bg: "#EA580C", fg: "#FFFFFF", ring: "#9A3412" },
+  BAR: { bg: "#7C2D12", fg: "#FDE68A", ring: "#451A03" },
+  MAH: { bg: "#C2410C", fg: "#FFFFFF", ring: "#7C2D12" },
+  VID: { bg: "#B91C1C", fg: "#FFFFFF", ring: "#7F1D1D" },
+  BEN: { bg: "#047857", fg: "#FFFFFF", ring: "#065F46" },
+  UP: { bg: "#0369A1", fg: "#FFFFFF", ring: "#0C4A6E" },
+  MP: { bg: "#4338CA", fg: "#FFFFFF", ring: "#312E81" },
+  RAJ: { bg: "#BE185D", fg: "#FFFFFF", ring: "#831843" },
+  PUN: { bg: "#DC2626", fg: "#FFFFFF", ring: "#991B1B" },
+  HAR: { bg: "#15803D", fg: "#FFFFFF", ring: "#14532D" },
+  HP: { bg: "#0E7490", fg: "#FFFFFF", ring: "#155E75" },
+  JK: { bg: "#3730A3", fg: "#FFFFFF", ring: "#1E1B4B" },
+  HYD: { bg: "#0F172A", fg: "#F97316", ring: "#334155" },
+  AP: { bg: "#0284C7", fg: "#FFFFFF", ring: "#075985" },
+  KER: { bg: "#166534", fg: "#FDE047", ring: "#14532D" },
+  GOA: { bg: "#0D9488", fg: "#FFFFFF", ring: "#115E59" },
+  ODI: { bg: "#6D28D9", fg: "#FFFFFF", ring: "#4C1D95" },
+  JHA: { bg: "#047857", fg: "#FDE68A", ring: "#064E3B" },
+  ASS: { bg: "#9F1239", fg: "#FFFFFF", ring: "#881337" },
+  SER: { bg: "#1E293B", fg: "#E2E8F0", ring: "#0F172A" },
+  RLY: { bg: "#334155", fg: "#FACC15", ring: "#0F172A" },
+  CHH: { bg: "#B45309", fg: "#FFFFFF", ring: "#78350F" },
+  BIH: { bg: "#A16207", fg: "#FFFFFF", ring: "#713F12" },
+  TRI: { bg: "#7E22CE", fg: "#FFFFFF", ring: "#581C87" },
+  MIZ: { bg: "#0891B2", fg: "#FFFFFF", ring: "#155E75" },
+  NAG: { bg: "#4D7C0F", fg: "#FFFFFF", ring: "#365314" },
+  MEG: { bg: "#0F766E", fg: "#FDE68A", ring: "#134E4A" },
+  MAN: { bg: "#BE123C", fg: "#FFFFFF", ring: "#881337" },
+  ARU: { bg: "#1D4ED8", fg: "#FDE047", ring: "#1E3A8A" },
+  SIK: { bg: "#4F46E5", fg: "#FFFFFF", ring: "#3730A3" },
+  UTK: { bg: "#15803D", fg: "#FFFFFF", ring: "#166534" },
+  CHA: { bg: "#2563EB", fg: "#FFFFFF", ring: "#1D4ED8" },
+  PON: { bg: "#0369A1", fg: "#FDE68A", ring: "#075985" },
   WI: { bg: "#7B182C", fg: "#FDE68A", ring: "#540F1D" },
 };
 
+function resolveCountryIso(code: string, name?: string): string | null {
+  const candidates = [code, name || ""]
+    .map((s) =>
+      s
+        .toUpperCase()
+        .replace(/WOMEN|MEN|UNDER-19|U19|LIONS|SHAHEENS|EMERGING|XI|\bA\b|-W|-A|-M|-U19/g, "")
+        .replace(/\s+/g, " ")
+        .trim()
+    )
+    .filter(Boolean);
+
+  for (const c of candidates) {
+    if (COUNTRY_FLAG_CODES[c]) return COUNTRY_FLAG_CODES[c];
+    for (const [k, iso] of Object.entries(COUNTRY_FLAG_CODES)) {
+      if (k.length >= 4 && c.includes(k)) return iso;
+    }
+  }
+  return null;
+}
+
 interface TeamBadgeProps {
   code: string;
+  name?: string;
+  imgUrl?: string | null;
   size?: "xs" | "sm" | "md" | "lg";
   className?: string;
 }
 
 /**
- * Renders real vector IPL franchise logos (/logos/{CODE}.svg) and crisp
- * country SVG flags (flagcdn.com) with a clean monogram fallback.
+ * Priority:
+ * 1. Real logo URL from live CricketData API (covers BCCI state teams & associates!)
+ * 2. Local official IPL PNG logo (/logos/{CODE}.png)
+ * 3. Local country SVG flag (/flags/{iso}.svg) — supports Women, A, U19 & Lions variants
+ * 4. Distinctive monogram crest for Indian domestic state teams & confederations
  */
-export function TeamBadge({ code, size = "sm", className = "" }: TeamBadgeProps) {
-  const [imgError, setImgError] = useState(false);
+export function TeamBadge({ code, name, imgUrl, size = "sm", className = "" }: TeamBadgeProps) {
+  const [apiImgErr, setApiImgErr] = useState(false);
+  const [localImgErr, setLocalImgErr] = useState(false);
+
   const raw = (code || "TBD").toUpperCase().trim();
   const shortKey = raw.slice(0, 4);
 
@@ -110,28 +155,47 @@ export function TeamBadge({ code, size = "sm", className = "" }: TeamBadgeProps)
           ? "w-12 h-12"
           : "w-9 h-9";
 
-  // 1. Real vector IPL franchise logo
-  if (!imgError && IPL_LOGO_CODES.has(raw)) {
+  // 1. Live API logo URL (skip placeholder/default icons if empty)
+  if (imgUrl && !apiImgErr && !imgUrl.includes("default-team") && !imgUrl.includes("no-image")) {
     return (
       <span
         className={`inline-flex items-center justify-center shrink-0 select-none overflow-hidden rounded-md bg-white/95 p-0.5 border border-[#E2E8F0] ${dimClass} ${className}`}
-        title={raw}
+        title={name || raw}
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src={`/logos/${raw}.png`}
-          alt={`${raw} logo`}
+          src={imgUrl}
+          alt={`${name || raw} logo`}
           loading="lazy"
-          onError={() => setImgError(true)}
+          onError={() => setApiImgErr(true)}
           className="w-full h-full object-contain"
         />
       </span>
     );
   }
 
-  // 2. Real country SVG flag via flagcdn.com
-  const isoCode = COUNTRY_FLAG_CODES[raw];
-  if (!imgError && isoCode) {
+  // 2. Local official IPL franchise PNG logo
+  if (!localImgErr && IPL_LOGO_CODES.has(raw)) {
+    return (
+      <span
+        className={`inline-flex items-center justify-center shrink-0 select-none overflow-hidden rounded-md bg-white/95 p-0.5 border border-[#E2E8F0] ${dimClass} ${className}`}
+        title={name || raw}
+      >
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src={`/logos/${raw}.png`}
+          alt={`${raw} logo`}
+          loading="lazy"
+          onError={() => setLocalImgErr(true)}
+          className="w-full h-full object-contain"
+        />
+      </span>
+    );
+  }
+
+  // 3. Local country SVG flag (with smart Women / A / U19 / Lions normalization)
+  const isoCode = resolveCountryIso(raw, name);
+  if (!localImgErr && isoCode) {
     return (
       <span
         className={`inline-flex items-center justify-center shrink-0 select-none overflow-hidden rounded-sm border border-[#E2E8F0] bg-[#F8FAFC] ${
@@ -143,22 +207,26 @@ export function TeamBadge({ code, size = "sm", className = "" }: TeamBadgeProps)
                 ? "w-12 h-8"
                 : "w-9 h-6"
         } ${className}`}
-        title={raw}
+        title={name || raw}
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={`/flags/${isoCode}.svg`}
-          alt={`${raw} flag`}
+          alt={`${name || raw} flag`}
           loading="lazy"
-          onError={() => setImgError(true)}
+          onError={() => setLocalImgErr(true)}
           className="w-full h-full object-cover"
         />
       </span>
     );
   }
 
-  // 3. Clean monogram fallback (e.g., WI or club teams)
-  const style = TEAM_STYLES[shortKey] || { bg: "#1E293B", fg: "#FFFFFF", ring: "#334155" };
+  // 4. Clean color-coded monogram crest (Indian domestic state teams + WI)
+  const stateKey = raw.replace(/[^A-Z]/g, "").slice(0, 3);
+  const style =
+    STATE_TEAM_STYLES[raw] ||
+    STATE_TEAM_STYLES[stateKey] || { bg: "#1E293B", fg: "#FFFFFF", ring: "#334155" };
+
   const textDim =
     size === "xs"
       ? "text-[8px] rounded"
@@ -176,9 +244,10 @@ export function TeamBadge({ code, size = "sm", className = "" }: TeamBadgeProps)
         color: style.fg,
         boxShadow: `inset 0 0 0 1px ${style.ring}`,
       }}
-      aria-label={shortKey}
+      title={name || raw}
+      aria-label={name || shortKey}
     >
-      {shortKey}
+      {shortKey.slice(0, 3)}
     </span>
   );
 }

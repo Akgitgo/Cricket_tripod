@@ -104,14 +104,14 @@ export default function LiveScoresPage() {
             <div className="space-y-3">
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-2.5">
-                  <TeamBadge code={m.team_a.code} size="sm" />
+                  <TeamBadge code={m.team_a.code} name={m.team_a.name} imgUrl={m.team_a.img} size="sm" />
                   <span className="text-sm font-bold text-[#111827]">{m.team_a.name || m.team_a.code}</span>
                 </div>
                 <span className="text-sm font-extrabold text-[#111827] tabular-nums">{m.team_a.score}</span>
               </div>
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-2.5">
-                  <TeamBadge code={m.team_b.code} size="sm" />
+                  <TeamBadge code={m.team_b.code} name={m.team_b.name} imgUrl={m.team_b.img} size="sm" />
                   <span className="text-sm font-bold text-[#111827]">{m.team_b.name || m.team_b.code}</span>
                 </div>
                 <span className="text-sm font-extrabold text-[#111827] tabular-nums">{m.team_b.score}</span>

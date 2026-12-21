@@ -4,6 +4,7 @@ import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { BreakingNewsTicker } from "@/components/layout/BreakingNewsTicker";
 import { LanguageProvider } from "@/context/LanguageContext";
+import { ThemeProvider } from "@/context/ThemeContext";
 import { headers } from "next/headers";
 
 export const metadata: Metadata = {
@@ -45,14 +46,16 @@ export default async function RootLayout({
   const isAdmin = pathname.startsWith("/admin");
 
   return (
-    <html lang="en">
+    <html lang="en" className="dark" suppressHydrationWarning>
       <body className="font-sans min-h-screen flex flex-col bg-[#F5F6F8] text-[#111827]">
-        <LanguageProvider>
-          {!isAdmin && <Navbar />}
-          {!isAdmin && <BreakingNewsTicker />}
-          <main className="flex-1">{children}</main>
-          {!isAdmin && <Footer />}
-        </LanguageProvider>
+        <ThemeProvider>
+          <LanguageProvider>
+            {!isAdmin && <Navbar />}
+            {!isAdmin && <BreakingNewsTicker />}
+            <main className="flex-1">{children}</main>
+            {!isAdmin && <Footer />}
+          </LanguageProvider>
+        </ThemeProvider>
       </body>
     </html>
   );

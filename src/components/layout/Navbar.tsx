@@ -3,9 +3,10 @@
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Search, Menu, X, ShieldCheck } from "lucide-react";
+import { Search, Menu, X, ShieldCheck, Sun, Moon } from "lucide-react";
 import { IPL_TEAMS } from "@/data/teams";
 import { useLanguage } from "@/context/LanguageContext";
+import { useTheme } from "@/context/ThemeContext";
 import { CricketLogo } from "@/components/common/CricketLogo";
 import { TeamBadge } from "@/components/common/TeamBadge";
 
@@ -23,6 +24,7 @@ const NAV_LINKS = [
 export function Navbar() {
   const pathname = usePathname();
   const { language, setLanguage, t } = useLanguage();
+  const { theme, toggleTheme } = useTheme();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const [searchQuery, setSearchQuery] = useState("");
@@ -39,7 +41,7 @@ export function Navbar() {
       {/* Primary Editorial Navigation Bar */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
         <Link href="/" className="shrink-0" aria-label="Cricket Hustle Home">
-          <CricketLogo variant="light" size="md" showTagline />
+          <CricketLogo variant={theme === "dark" ? "dark" : "light"} size="md" showTagline />
         </Link>
 
         {/* Desktop Nav */}
@@ -92,6 +94,16 @@ export function Navbar() {
               हिन्दी
             </button>
           </div>
+
+          <button
+            type="button"
+            onClick={toggleTheme}
+            className="p-2 rounded-md text-[#64748B] hover:text-[#111827] hover:bg-[#F5F6F8] transition-colors"
+            aria-label={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
+            title={theme === "dark" ? "Switch to Light Mode" : "Switch to Dark Mode"}
+          >
+            {theme === "dark" ? <Sun className="w-4 h-4 text-[#FF8A24]" /> : <Moon className="w-4 h-4" />}
+          </button>
 
           <button
             onClick={() => setSearchOpen((o) => !o)}
