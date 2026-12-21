@@ -1,6 +1,6 @@
 "use client";
 
-import React, { Suspense, useMemo, useState } from "react";
+import React, { Suspense, useEffect, useMemo, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import {
   Check,
@@ -107,6 +107,7 @@ function PlayingXiInner() {
   const [teamCode, setTeamCode] = useState(
     IPL_TEAMS.some((t) => t.code === initialTeam) ? initialTeam : "RCB"
   );
+  const [allPlayers, setAllPlayers] = useState<SeedAuctionPlayer[]>(IPL_PLAYERS_SEED);
   const [xi, setXi] = useState<SeedAuctionPlayer[]>([]);
   const [impact, setImpact] = useState<SeedAuctionPlayer | null>(null);
   const [search, setSearch] = useState("");
@@ -115,19 +116,35 @@ function PlayingXiInner() {
   const [copied, setCopied] = useState(false);
   const [igNotice, setIgNotice] = useState(false);
 
+  // Auto-load latest synced squads from /api/ipl-squads
+  useEffect(() => {
+    let active = true;
+    fetch("/api/ipl-squads")
+      .then((r) => r.json())
+      .then((data) => {
+        if (active && Array.isArray(data.players) && data.players.length > 0) {
+          setAllPlayers(data.players as SeedAuctionPlayer[]);
+        }
+      })
+      .catch(() => {});
+    return () => {
+      active = false;
+    };
+  }, []);
+
   const activeTeam = IPL_TEAMS.find((t) => t.code === teamCode) || IPL_TEAMS[0];
   const overseasCount = xi.filter((p) => p.is_overseas).length;
 
   const teamSquad = useMemo(
     () =>
-      IPL_PLAYERS_SEED.filter(
-        (p) => p.team && p.team.toUpperCase() === teamCode.toUpperCase()
-      ).sort((a, b) => b.rating - a.rating),
-    [teamCode]
+      allPlayers
+        .filter((p) => p.team && p.team.toUpperCase() === teamCode.toUpperCase())
+        .sort((a, b) => b.rating - a.rating),
+    [allPlayers, teamCode]
   );
 
   const filteredPool = useMemo(() => {
-    const basePool = showAllPool ? IPL_PLAYERS_SEED : teamSquad;
+    const basePool = showAllPool ? allPlayers : teamSquad;
     const q = search.trim().toLowerCase();
     return basePool
       .filter((p) => {
@@ -136,7 +153,7 @@ function PlayingXiInner() {
         return p.name.toLowerCase().includes(q) || p.country.toLowerCase().includes(q);
       })
       .slice(0, showAllPool ? 40 : 30);
-  }, [showAllPool, teamSquad, search, roleFilter]);
+  }, [showAllPool, allPlayers, teamSquad, search, roleFilter]);
 
   const handleSelectTeam = (code: string) => {
     if (code === teamCode) return;

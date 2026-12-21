@@ -54,7 +54,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 2,
     "set_name": "Marquee Set 1",
     "is_overseas": false,
-    "rating": 88,
+    "rating": 89,
     "traits": [
       "Powerplay Opener",
       "Middle-Overs Accelerator"
@@ -78,7 +78,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 2,
     "set_name": "Set 1",
     "is_overseas": false,
-    "rating": 81,
+    "rating": 86,
     "traits": [
       "Powerplay Bowler",
       "Death Specialist"
@@ -102,7 +102,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 2,
     "set_name": "Set 1",
     "is_overseas": false,
-    "rating": 82,
+    "rating": 85,
     "traits": [
       "Spin All-Rounder",
       "Middle-Overs Enforcer"
@@ -150,7 +150,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 2,
     "set_name": "Set 1",
     "is_overseas": false,
-    "rating": 84,
+    "rating": 87,
     "traits": [
       "Pace All-Rounder",
       "Finisher"
@@ -169,12 +169,12 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   {
     "name": "Heinrich Klaasen",
     "team": "SRH",
-    "country": "Overseas",
+    "country": "SA",
     "role": "Wicket-Keeper",
     "base_price_cr": 2,
     "set_name": "Marquee Set 1",
     "is_overseas": true,
-    "rating": 87,
+    "rating": 88,
     "traits": [
       "Specialist Keeper",
       "Finisher"
@@ -198,7 +198,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 2,
     "set_name": "Set 1",
     "is_overseas": false,
-    "rating": 80,
+    "rating": 82,
     "traits": [
       "Specialist Keeper",
       "Middle-Overs Accelerator"
@@ -217,12 +217,12 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   {
     "name": "Jofra Archer",
     "team": "RR",
-    "country": "Overseas",
+    "country": "ENG",
     "role": "Bowler",
     "base_price_cr": 2,
     "set_name": "Set 1",
     "is_overseas": true,
-    "rating": 80,
+    "rating": 84,
     "traits": [
       "Powerplay Bowler",
       "Express Pace",
@@ -242,7 +242,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   {
     "name": "Jos Buttler",
     "team": "GT",
-    "country": "Overseas",
+    "country": "ENG",
     "role": "Wicket-Keeper",
     "base_price_cr": 2,
     "set_name": "Marquee Set 1",
@@ -290,12 +290,12 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   {
     "name": "Kagiso Rabada",
     "team": "GT",
-    "country": "Overseas",
+    "country": "SA",
     "role": "Bowler",
     "base_price_cr": 2,
     "set_name": "Marquee Set 1",
     "is_overseas": true,
-    "rating": 87,
+    "rating": 86,
     "traits": [
       "Powerplay Bowler",
       "Express Pace",
@@ -320,7 +320,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 2,
     "set_name": "Marquee Set 1",
     "is_overseas": false,
-    "rating": 88,
+    "rating": 87,
     "traits": [
       "Specialist Keeper",
       "Powerplay Opener"
@@ -344,7 +344,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 2,
     "set_name": "Set 1",
     "is_overseas": false,
-    "rating": 82,
+    "rating": 86,
     "traits": [
       "Wrist Spinner",
       "Middle-Overs Enforcer"
@@ -386,7 +386,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Mitch Marsh",
-    "team": "LSG",
+    "team": null,
     "country": "Overseas",
     "role": "All-Rounder",
     "base_price_cr": 2,
@@ -441,7 +441,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 2,
     "set_name": "Marquee Set 1",
     "is_overseas": false,
-    "rating": 83,
+    "rating": 85,
     "traits": [
       "Powerplay Bowler",
       "Express Pace"
@@ -465,7 +465,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 2,
     "set_name": "Set 1",
     "is_overseas": false,
-    "rating": 80,
+    "rating": 83,
     "traits": [
       "Powerplay Bowler",
       "Express Pace"
@@ -484,12 +484,12 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   {
     "name": "Nicholas Pooran",
     "team": "LSG",
-    "country": "Overseas",
+    "country": "WI",
     "role": "Wicket-Keeper",
     "base_price_cr": 2,
     "set_name": "Marquee Set 1",
     "is_overseas": true,
-    "rating": 80,
+    "rating": 88,
     "traits": [
       "Specialist Keeper",
       "Middle-Overs Accelerator"
@@ -532,12 +532,12 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   {
     "name": "Pat Cummins",
     "team": "SRH",
-    "country": "Overseas",
+    "country": "AUS",
     "role": "Bowler",
     "base_price_cr": 2,
     "set_name": "Set 1",
     "is_overseas": true,
-    "rating": 80,
+    "rating": 88,
     "traits": [
       "Powerplay Bowler",
       "Middle-Overs Enforcer"
@@ -580,12 +580,12 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   {
     "name": "Rashid Khan",
     "team": "GT",
-    "country": "Overseas",
+    "country": "AFG",
     "role": "Bowler",
     "base_price_cr": 2,
     "set_name": "Marquee Set 1",
     "is_overseas": true,
-    "rating": 92,
+    "rating": 90,
     "traits": [
       "Wrist Spinner",
       "Middle-Overs Enforcer"
@@ -609,7 +609,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 2,
     "set_name": "Marquee Set 1",
     "is_overseas": false,
-    "rating": 83,
+    "rating": 85,
     "traits": [
       "Spin All-Rounder",
       "Middle-Overs Enforcer"
@@ -633,7 +633,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 2,
     "set_name": "Set 1",
     "is_overseas": false,
-    "rating": 80,
+    "rating": 84,
     "traits": [
       "Middle-Order Utility",
       "Finisher"
@@ -657,7 +657,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 2,
     "set_name": "Set 1",
     "is_overseas": false,
-    "rating": 81,
+    "rating": 88,
     "traits": [
       "Specialist Keeper",
       "Finisher"
@@ -681,7 +681,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 2,
     "set_name": "Set 1",
     "is_overseas": false,
-    "rating": 84,
+    "rating": 88,
     "traits": [
       "Powerplay Opener",
       "Pace Hitter"
@@ -778,7 +778,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 2,
     "set_name": "Set 1",
     "is_overseas": false,
-    "rating": 83,
+    "rating": 87,
     "traits": [
       "Pace Hitter",
       "middle-Order Utility"
@@ -802,7 +802,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 2,
     "set_name": "Marquee Set 1",
     "is_overseas": false,
-    "rating": 85,
+    "rating": 88,
     "traits": [
       "Powerplay Opener",
       "Middle-Order Utility"
@@ -821,12 +821,12 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   {
     "name": "Sunil Narine",
     "team": "KKR",
-    "country": "Overseas",
+    "country": "WI",
     "role": "All-Rounder",
     "base_price_cr": 2,
     "set_name": "Marquee Set 1",
     "is_overseas": true,
-    "rating": 94,
+    "rating": 86,
     "traits": [
       "Spin All-Rounder",
       "Middle-Overs Enforcer"
@@ -892,13 +892,13 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Trent Boult",
-    "team": null,
+    "team": "PBKS",
     "country": "NZ",
     "role": "Bowler",
     "base_price_cr": 2,
     "set_name": "Set 1",
     "is_overseas": true,
-    "rating": 84,
+    "rating": 85,
     "traits": [
       "Powerplay Bowler",
       "Middle-Overs Enforcer"
@@ -922,7 +922,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 2,
     "set_name": "Set 1",
     "is_overseas": false,
-    "rating": 83,
+    "rating": 86,
     "traits": [
       "Middle-Overs Enforcer",
       "Finger Spinner"
@@ -970,7 +970,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 2,
     "set_name": "Marquee Set 1",
     "is_overseas": false,
-    "rating": 85,
+    "rating": 88,
     "traits": [
       "Powerplay Opener",
       "Pace Hitter"
@@ -994,7 +994,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 2,
     "set_name": "Marquee Set 1",
     "is_overseas": false,
-    "rating": 86,
+    "rating": 84,
     "traits": [
       "Middle-Overs Enforcer",
       "Wrist Spinner"
@@ -1013,12 +1013,12 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   {
     "name": "Aiden Markram",
     "team": "LSG",
-    "country": "Overseas",
+    "country": "SA",
     "role": "Batsman",
     "base_price_cr": 2,
     "set_name": "Set 1",
     "is_overseas": true,
-    "rating": 76,
+    "rating": 81,
     "traits": [
       "Powerplay Opener",
       "Anchor",
@@ -1062,12 +1062,12 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   {
     "name": "Marcus Stoinis",
     "team": "PBKS",
-    "country": "Overseas",
+    "country": "AUS",
     "role": "All-Rounder",
     "base_price_cr": 2,
     "set_name": "Set 1",
     "is_overseas": true,
-    "rating": 77,
+    "rating": 82,
     "traits": [
       "Pace All-Rounder",
       "Finisher"
@@ -1086,12 +1086,12 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   {
     "name": "Sam Curran",
     "team": "LSG",
-    "country": "Overseas",
+    "country": "ENG",
     "role": "All-Rounder",
     "base_price_cr": 2,
     "set_name": "Set 1",
     "is_overseas": true,
-    "rating": 74,
+    "rating": 82,
     "traits": [
       "Pace All-Rounder",
       "Finisher"
@@ -1109,13 +1109,13 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Shimron Hetmyer",
-    "team": null,
+    "team": "SRH",
     "country": "WI",
     "role": "Batsman",
     "base_price_cr": 2,
     "set_name": "Set 1",
     "is_overseas": true,
-    "rating": 77,
+    "rating": 79,
     "traits": [
       "Middle-Overs Accelerator",
       "Finisher"
@@ -1134,12 +1134,12 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   {
     "name": "Will Jacks",
     "team": "MI",
-    "country": "Overseas",
+    "country": "ENG",
     "role": "All-Rounder",
     "base_price_cr": 2,
     "set_name": "Set 1",
     "is_overseas": true,
-    "rating": 74,
+    "rating": 80,
     "traits": [
       "Spin All-Rounder",
       "Middle-Order Utility"
@@ -1158,12 +1158,12 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   {
     "name": "Cameron Green",
     "team": "KKR",
-    "country": "Overseas",
-    "role": "Batsman",
+    "country": "AUS",
+    "role": "All-Rounder",
     "base_price_cr": 2,
     "set_name": "Set 2",
     "is_overseas": true,
-    "rating": 70,
+    "rating": 84,
     "traits": [
       "Pace All-Rounder",
       "Powerplay Opener",
@@ -1183,12 +1183,12 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   {
     "name": "David Miller",
     "team": "DC",
-    "country": "Overseas",
+    "country": "SA",
     "role": "Batsman",
     "base_price_cr": 2,
     "set_name": "Set 1",
     "is_overseas": true,
-    "rating": 82,
+    "rating": 81,
     "traits": [
       "Pace Hitter",
       "Finisher"
@@ -1203,30 +1203,6 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "ipl_bb": null,
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/David_Miller_2025_interview_%28cropped%29.png/500px-David_Miller_2025_interview_%28cropped%29.png",
     "sort_order": 49
-  },
-  {
-    "name": "Liam Livingstone",
-    "team": "CSK",
-    "country": "Overseas",
-    "role": "All-Rounder",
-    "base_price_cr": 2,
-    "set_name": "Set 2",
-    "is_overseas": true,
-    "rating": 70,
-    "traits": [
-      "Spin All-Rounder",
-      "Middle-Order Utility"
-    ],
-    "ipl_matches": 51,
-    "ipl_runs": 1066,
-    "ipl_wickets": 13,
-    "ipl_avg": null,
-    "ipl_sr": 155.17,
-    "ipl_econ": 9.02,
-    "ipl_hs": null,
-    "ipl_bb": null,
-    "image": null,
-    "sort_order": 50
   },
   {
     "name": "Wanindu Hasaranga",
@@ -1255,12 +1231,12 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   {
     "name": "Quinton De Kock",
     "team": "MI",
-    "country": "Overseas",
+    "country": "SA",
     "role": "Wicket-Keeper",
     "base_price_cr": 1,
     "set_name": "Set 1",
     "is_overseas": true,
-    "rating": 80,
+    "rating": 83,
     "traits": [
       "Specialist Keeper",
       "Powerplay Opener"
@@ -1284,7 +1260,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 1,
     "set_name": "Set 1",
     "is_overseas": false,
-    "rating": 85,
+    "rating": 86,
     "traits": [
       "Spin All-Rounder",
       "Powerplay Opener"
@@ -1308,7 +1284,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 1,
     "set_name": "Set 1",
     "is_overseas": false,
-    "rating": 76,
+    "rating": 81,
     "traits": [
       "Specialist Keeper",
       "Pace Hitter"
@@ -1356,7 +1332,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 1,
     "set_name": "Set 1",
     "is_overseas": false,
-    "rating": 77,
+    "rating": 82,
     "traits": [
       "Spin All-Rounder",
       "Middle-Order Utility"
@@ -1380,7 +1356,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 1,
     "set_name": "Marquee Set 1",
     "is_overseas": false,
-    "rating": 79,
+    "rating": 83,
     "traits": [
       "Powerplay Opener",
       "Anchor"
@@ -1404,7 +1380,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 1,
     "set_name": "Set 1",
     "is_overseas": false,
-    "rating": 80,
+    "rating": 83,
     "traits": [
       "Pace Hitter",
       "Middle-Overs Accelerator"
@@ -1423,12 +1399,12 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   {
     "name": "Tristan Stubbs",
     "team": "DC",
-    "country": "Overseas",
-    "role": "Batsman",
+    "country": "SA",
+    "role": "Wicket-Keeper",
     "base_price_cr": 1,
     "set_name": "Set 1",
     "is_overseas": true,
-    "rating": 76,
+    "rating": 83,
     "traits": [
       "Specialist Keeper",
       "Finisher"
@@ -1446,13 +1422,13 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Matheesha Pathirana",
-    "team": null,
+    "team": "MI",
     "country": "SL",
     "role": "Bowler",
     "base_price_cr": 2,
     "set_name": "Set 1",
     "is_overseas": true,
-    "rating": 78,
+    "rating": 85,
     "traits": [
       "Powerplay Bowler",
       "Death Specialist"
@@ -1476,7 +1452,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 2,
     "set_name": "Set 1",
     "is_overseas": false,
-    "rating": 75,
+    "rating": 82,
     "traits": [
       "Wrist Spinner",
       "Middle-Overs Enforcer"
@@ -1520,11 +1496,11 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "name": "Ashutosh Sharma",
     "team": "DC",
     "country": "IND",
-    "role": "All-Rounder",
+    "role": "Batsman",
     "base_price_cr": 0.3,
     "set_name": "Set 1",
     "is_overseas": false,
-    "rating": 72,
+    "rating": 78,
     "traits": [
       "Finisher",
       "Middle-Order Utility"
@@ -1544,11 +1520,11 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "name": "Shashank Singh",
     "team": "PBKS",
     "country": "IND",
-    "role": "All-Rounder",
+    "role": "Batsman",
     "base_price_cr": 0.3,
     "set_name": "Set 1",
     "is_overseas": false,
-    "rating": 76,
+    "rating": 80,
     "traits": [
       "Pace All-Rounder",
       "Finisher"
@@ -1572,7 +1548,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.3,
     "set_name": "Set 1",
     "is_overseas": false,
-    "rating": 85,
+    "rating": 76,
     "traits": [
       "Powerplay Opener",
       "Pace Hitter"
@@ -1620,7 +1596,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.5,
     "set_name": "Set 1",
     "is_overseas": false,
-    "rating": 72,
+    "rating": 82,
     "traits": [
       "Pace All-Rounder",
       "Finisher"
@@ -1688,12 +1664,12 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   {
     "name": "Finn Allen",
     "team": "KKR",
-    "country": "Overseas",
-    "role": "Wicket-Keeper",
+    "country": "NZ",
+    "role": "Batsman",
     "base_price_cr": 2,
     "set_name": "Set 2",
     "is_overseas": true,
-    "rating": 66,
+    "rating": 78,
     "traits": [
       "Specialist Keeper",
       "Powerplay Opener"
@@ -1711,7 +1687,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Avesh Khan",
-    "team": null,
+    "team": "CSK",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 2,
@@ -1736,12 +1712,12 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   {
     "name": "Azmatullah Omarzai",
     "team": "PBKS",
-    "country": "Overseas",
+    "country": "AFG",
     "role": "All-Rounder",
     "base_price_cr": 1,
     "set_name": "Set 2",
     "is_overseas": true,
-    "rating": 70,
+    "rating": 79,
     "traits": [
       "Pace All-Rounder",
       "Middle-Overs Enforcer"
@@ -1759,13 +1735,13 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Deepak Chahar",
-    "team": null,
+    "team": "LSG",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 2,
     "set_name": "Set 1",
     "is_overseas": false,
-    "rating": 76,
+    "rating": 79,
     "traits": [
       "Powerplay Bowler",
       "Middle-Overs Enforcer"
@@ -1784,12 +1760,12 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   {
     "name": "Glenn Phillips",
     "team": "GT",
-    "country": "Overseas",
+    "country": "NZ",
     "role": "Batsman",
     "base_price_cr": 1,
     "set_name": "Set 2",
     "is_overseas": true,
-    "rating": 66,
+    "rating": 81,
     "traits": [
       "Spin All-Rounder",
       "Middle-Overs Accelerator"
@@ -1813,7 +1789,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 1,
     "set_name": "Set 1",
     "is_overseas": false,
-    "rating": 80,
+    "rating": 79,
     "traits": [
       "Death Specialist",
       "Middle-Overs Enforcer"
@@ -1831,7 +1807,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Khaleel Ahmed",
-    "team": "SRH",
+    "team": null,
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 1,
@@ -1885,7 +1861,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 1,
     "set_name": "Set 2",
     "is_overseas": false,
-    "rating": 66,
+    "rating": 82,
     "traits": [
       "Express Pace",
       "Powerplay Bowler"
@@ -1903,7 +1879,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Mitch Santner",
-    "team": "MI",
+    "team": null,
     "country": "Overseas",
     "role": "All-Rounder",
     "base_price_cr": 1,
@@ -1933,7 +1909,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 1,
     "set_name": "Set 1",
     "is_overseas": false,
-    "rating": 78,
+    "rating": 79,
     "traits": [
       "Express Pace",
       "Middle-Overs Enforcer"
@@ -1976,12 +1952,12 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   {
     "name": "Rovman Powell",
     "team": "KKR",
-    "country": "Overseas",
+    "country": "WI",
     "role": "Batsman",
     "base_price_cr": 1,
     "set_name": "Set 2",
     "is_overseas": true,
-    "rating": 68,
+    "rating": 78,
     "traits": [
       "Pace Hitter",
       "Middle-Overs Accelerator"
@@ -2000,12 +1976,12 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   {
     "name": "Sherfane Rutherford",
     "team": "MI",
-    "country": "Overseas",
+    "country": "WI",
     "role": "Batsman",
     "base_price_cr": 1,
     "set_name": "Set 2",
     "is_overseas": true,
-    "rating": 68,
+    "rating": 76,
     "traits": [
       "Pace Hitter",
       "Middle-Overs Accelerator"
@@ -2023,7 +1999,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Thangarasu Natarajan",
-    "team": "SRH",
+    "team": null,
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 1,
@@ -2053,7 +2029,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 1,
     "set_name": "Set 2",
     "is_overseas": false,
-    "rating": 70,
+    "rating": 81,
     "traits": [
       "Spin All-Rounder",
       "Middle-Overs Enforcer"
@@ -2071,13 +2047,13 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Anrich Nortje",
-    "team": null,
+    "team": "GT",
     "country": "SA",
     "role": "Bowler",
     "base_price_cr": 2,
     "set_name": "Set 1",
     "is_overseas": true,
-    "rating": 72,
+    "rating": 81,
     "traits": [
       "Express Pace",
       "Powerplay Bowler"
@@ -2197,7 +2173,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.75,
     "set_name": "Set 2",
     "is_overseas": false,
-    "rating": 66,
+    "rating": 78,
     "traits": [
       "Middle-Overs Enforcer",
       "Powerplay Bowler"
@@ -2215,7 +2191,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Nitish Rana",
-    "team": null,
+    "team": "CSK",
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 0.75,
@@ -2241,11 +2217,11 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "name": "Rahul Tewatia",
     "team": "GT",
     "country": "IND",
-    "role": "All-Rounder",
+    "role": "Batsman",
     "base_price_cr": 0.75,
     "set_name": "Set 1",
     "is_overseas": false,
-    "rating": 72,
+    "rating": 78,
     "traits": [
       "Spin All-Rounder",
       "Finisher"
@@ -2264,12 +2240,12 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   {
     "name": "Ryan Rickelton",
     "team": "MI",
-    "country": "Overseas",
+    "country": "SA",
     "role": "Wicket-Keeper",
     "base_price_cr": 0.75,
     "set_name": "Set 1",
     "is_overseas": true,
-    "rating": 76,
+    "rating": 78,
     "traits": [
       "Specialist Keeper",
       "Powerplay Opener"
@@ -2287,13 +2263,13 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Nehal Wadhera",
-    "team": null,
+    "team": "KKR",
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 0.3,
     "set_name": "Set 2",
     "is_overseas": false,
-    "rating": 70,
+    "rating": 78,
     "traits": [
       "Finisher",
       "Middle-Overs Accelerator"
@@ -2317,7 +2293,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.3,
     "set_name": "Set 1",
     "is_overseas": false,
-    "rating": 80,
+    "rating": 77,
     "traits": [
       "Powerplay Opener",
       "Pace Hitter"
@@ -2365,7 +2341,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.5,
     "set_name": "Set 1",
     "is_overseas": false,
-    "rating": 72,
+    "rating": 80,
     "traits": [
       "Powerplay Bowler",
       "Middle-Overs Enforcer"
@@ -2389,7 +2365,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.5,
     "set_name": "Set 1",
     "is_overseas": false,
-    "rating": 75,
+    "rating": 78,
     "traits": [
       "Powerplay Bowler",
       "Death Specialist"
@@ -2413,7 +2389,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.5,
     "set_name": "Set 2",
     "is_overseas": false,
-    "rating": 66,
+    "rating": 76,
     "traits": [
       "Spin All-Rounder",
       "Middle-Overs Enforcer"
@@ -2482,11 +2458,11 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "name": "Sameer Rizvi",
     "team": "DC",
     "country": "IND",
-    "role": "All-Rounder",
+    "role": "Batsman",
     "base_price_cr": 0.3,
     "set_name": "Set 2",
     "is_overseas": false,
-    "rating": 66,
+    "rating": 74,
     "traits": [
       "Pace Hitter",
       "Finisher"
@@ -2510,7 +2486,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.75,
     "set_name": "Set 2",
     "is_overseas": false,
-    "rating": 68,
+    "rating": 75,
     "traits": [
       "Powerplay Opener",
       "Pace Hitter"
@@ -2552,13 +2528,13 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Rachin Ravindra",
-    "team": null,
+    "team": "SRH",
     "country": "NZ",
     "role": "All-Rounder",
     "base_price_cr": 2,
     "set_name": "Set 2",
     "is_overseas": true,
-    "rating": 68,
+    "rating": 81,
     "traits": [
       "Spin All-Rounder",
       "Middle-Order Utility"
@@ -2582,7 +2558,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 1,
     "set_name": "Set 2",
     "is_overseas": false,
-    "rating": 70,
+    "rating": 77,
     "traits": [
       "Pace All-Rounder",
       "Middle-Overs Enforcer"
@@ -2600,13 +2576,13 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Akash Deep",
-    "team": null,
+    "team": "PBKS",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 1,
     "set_name": "Set 2",
     "is_overseas": false,
-    "rating": 66,
+    "rating": 77,
     "traits": [
       "Powerplay Bowler",
       "Middle-Overs Enforcer"
@@ -2625,12 +2601,12 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   {
     "name": "Nandre Burger",
     "team": "RR",
-    "country": "Overseas",
+    "country": "SA",
     "role": "Bowler",
     "base_price_cr": 0.75,
     "set_name": "Set 2",
     "is_overseas": true,
-    "rating": 68,
+    "rating": 77,
     "traits": [
       "Express Pace",
       "Middle-Overs Enforcer"
@@ -2654,7 +2630,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.3,
     "set_name": "Set 2",
     "is_overseas": false,
-    "rating": 70,
+    "rating": 77,
     "traits": [
       "Middle-Overs Accelerator",
       "Finisher"
@@ -2678,7 +2654,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.3,
     "set_name": "Set 1",
     "is_overseas": false,
-    "rating": 78,
+    "rating": 80,
     "traits": [
       "Specialist Keeper",
       "Powerplay Opener"
@@ -2702,7 +2678,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.5,
     "set_name": "Set 2",
     "is_overseas": false,
-    "rating": 68,
+    "rating": 74,
     "traits": [
       "Middle-Overs Accelerator",
       "Finisher"
@@ -2720,7 +2696,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Sai Kishore",
-    "team": "GT",
+    "team": null,
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.5,
@@ -2744,7 +2720,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Tushar Deshpande",
-    "team": null,
+    "team": "CSK",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 1,
@@ -2792,13 +2768,13 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Abishek Porel",
-    "team": null,
+    "team": "SRH",
     "country": "IND",
     "role": "Wicket-Keeper",
     "base_price_cr": 0.3,
     "set_name": "Set 2",
     "is_overseas": false,
-    "rating": 68,
+    "rating": 76,
     "traits": [
       "Specialist Keeper",
       "Powerplay Opener"
@@ -2822,7 +2798,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.3,
     "set_name": "Set 2",
     "is_overseas": false,
-    "rating": 66,
+    "rating": 75,
     "traits": [
       "Spin All-Rounder",
       "Middle-Overs Enforcer"
@@ -2846,7 +2822,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.3,
     "set_name": "Set 2",
     "is_overseas": false,
-    "rating": 68,
+    "rating": 79,
     "traits": [
       "Powerplay Bowler",
       "Middle-Overs Enforcer"
@@ -2870,7 +2846,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.3,
     "set_name": "Set 2",
     "is_overseas": false,
-    "rating": 66,
+    "rating": 76,
     "traits": [
       "Pace All-Rounder",
       "Finisher"
@@ -2888,7 +2864,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Yash Thakur",
-    "team": "PBKS",
+    "team": null,
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -2942,7 +2918,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.3,
     "set_name": "Set 2",
     "is_overseas": false,
-    "rating": 70,
+    "rating": 76,
     "traits": [
       "Powerplay Opener",
       "Middle-Order Utility"
@@ -3105,12 +3081,12 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   {
     "name": "Brydon Carse",
     "team": "SRH",
-    "country": "Overseas",
-    "role": "All-Rounder",
+    "country": "ENG",
+    "role": "Bowler",
     "base_price_cr": 0.75,
     "set_name": "Set 2",
     "is_overseas": true,
-    "rating": 60,
+    "rating": 78,
     "traits": [
       "Pace All-Rounder",
       "Middle-Overs Enforcer"
@@ -3129,12 +3105,12 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   {
     "name": "Corbin Bosch",
     "team": "MI",
-    "country": "Overseas",
+    "country": "SA",
     "role": "All-Rounder",
     "base_price_cr": 0.75,
     "set_name": "Set 2",
     "is_overseas": true,
-    "rating": 60,
+    "rating": 74,
     "traits": [
       "Pace All-Rounder",
       "Middle-Overs Enforcer"
@@ -3152,13 +3128,13 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Dushmantha Chameera",
-    "team": null,
+    "team": "LSG",
     "country": "SL",
     "role": "Bowler",
     "base_price_cr": 0.75,
     "set_name": "Set 2",
     "is_overseas": true,
-    "rating": 62,
+    "rating": 76,
     "traits": [
       "Express Pace",
       "Powerplay Bowler"
@@ -3200,13 +3176,13 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Jaydev Unadkat",
-    "team": null,
+    "team": "DC",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 1,
     "set_name": "Set 2",
     "is_overseas": false,
-    "rating": 64,
+    "rating": 73,
     "traits": [
       "Powerplay Bowler",
       "Death Specialist"
@@ -3296,7 +3272,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Nathan Ellis",
-    "team": "SRH",
+    "team": null,
     "country": "Overseas",
     "role": "Bowler",
     "base_price_cr": 0.75,
@@ -3345,12 +3321,12 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   {
     "name": "Xavier Bartlett",
     "team": "PBKS",
-    "country": "Overseas",
+    "country": "AUS",
     "role": "Bowler",
     "base_price_cr": 0.75,
     "set_name": "Set 2",
     "is_overseas": true,
-    "rating": 62,
+    "rating": 75,
     "traits": [
       "Powerplay Bowler",
       "Middle-Overs Enforcer"
@@ -3398,7 +3374,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.5,
     "set_name": "Set 2",
     "is_overseas": false,
-    "rating": 60,
+    "rating": 71,
     "traits": [
       "Spin All-Rounder",
       "Middle-Order Utility"
@@ -3442,11 +3418,11 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "name": "Abdul Samad",
     "team": "LSG",
     "country": "IND",
-    "role": "All-Rounder",
+    "role": "Batsman",
     "base_price_cr": 0.3,
     "set_name": "Set 2",
     "is_overseas": false,
-    "rating": 64,
+    "rating": 76,
     "traits": [
       "Middle-Overs Accelerator",
       "Finisher"
@@ -3518,7 +3494,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.3,
     "set_name": "Set 3",
     "is_overseas": false,
-    "rating": 56,
+    "rating": 70,
     "traits": [
       "Powerplay Bowler",
       "Middle-Overs Enforcer"
@@ -3542,7 +3518,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.3,
     "set_name": "Set 2",
     "is_overseas": false,
-    "rating": 62,
+    "rating": 74,
     "traits": [
       "Middle-Overs Accelerator",
       "Finisher"
@@ -3590,7 +3566,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.3,
     "set_name": "Set 2",
     "is_overseas": false,
-    "rating": 60,
+    "rating": 71,
     "traits": [
       "Specialist Keeper",
       "Middle-Order Utility"
@@ -3614,7 +3590,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.3,
     "set_name": "Set 3",
     "is_overseas": false,
-    "rating": 58,
+    "rating": 72,
     "traits": [
       "Spin All-Rounder",
       "Middle-Order Utility"
@@ -3634,11 +3610,11 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "name": "Arjun Tendulkar",
     "team": "LSG",
     "country": "IND",
-    "role": "All-Rounder",
+    "role": "Bowler",
     "base_price_cr": 0.3,
     "set_name": "Set 3",
     "is_overseas": false,
-    "rating": 56,
+    "rating": 68,
     "traits": [
       "Pace All-Rounder",
       "Middle-Order Utility"
@@ -3662,7 +3638,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.3,
     "set_name": "Set 3",
     "is_overseas": false,
-    "rating": 58,
+    "rating": 70,
     "traits": [
       "Pace All-Rounder",
       "Middle-Order Utility"
@@ -3686,7 +3662,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.3,
     "set_name": "Set 2",
     "is_overseas": false,
-    "rating": 60,
+    "rating": 70,
     "traits": [
       "Powerplay Bowler",
       "Middle-Overs Enforcer"
@@ -3705,12 +3681,12 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   {
     "name": "Donovan Ferreira",
     "team": "RR",
-    "country": "Overseas",
-    "role": "All-Rounder",
+    "country": "SA",
+    "role": "Wicket-Keeper",
     "base_price_cr": 0.3,
     "set_name": "Set 3",
     "is_overseas": true,
-    "rating": 77,
+    "rating": 75,
     "traits": [
       "Spin All-Rounder",
       "Finisher"
@@ -3729,12 +3705,12 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   {
     "name": "Eshan Malinga",
     "team": "SRH",
-    "country": "Overseas",
+    "country": "SL",
     "role": "Bowler",
     "base_price_cr": 0.3,
     "set_name": "Set 1",
     "is_overseas": true,
-    "rating": 72,
+    "rating": 74,
     "traits": [
       "Express Pace",
       "Death Specialist"
@@ -3776,13 +3752,13 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Harnoor Singh",
-    "team": null,
+    "team": "PBKS",
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 0.3,
     "set_name": "Set 3",
     "is_overseas": false,
-    "rating": 55,
+    "rating": 68,
     "traits": [
       "Anchor",
       "Middle-Overs Accelerator"
@@ -3802,11 +3778,11 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "name": "Harsh Dubey",
     "team": "SRH",
     "country": "IND",
-    "role": "Bowler",
+    "role": "All-Rounder",
     "base_price_cr": 0.3,
     "set_name": "Set 3",
     "is_overseas": false,
-    "rating": 58,
+    "rating": 72,
     "traits": [
       "Spin All-Rounder",
       "Middle-Overs Enforcer"
@@ -3854,7 +3830,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.3,
     "set_name": "Set 3",
     "is_overseas": false,
-    "rating": 55,
+    "rating": 69,
     "traits": [
       "Specialist Keeper",
       "Finisher"
@@ -3902,7 +3878,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.3,
     "set_name": "Set 3",
     "is_overseas": false,
-    "rating": 56,
+    "rating": 72,
     "traits": [
       "Finger Spinner",
       "Middle-Overs Enforcer"
@@ -3926,7 +3902,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.3,
     "set_name": "Set 3",
     "is_overseas": false,
-    "rating": 55,
+    "rating": 66,
     "traits": [
       "Anchor",
       "Middle-Overs Accelerator"
@@ -3950,7 +3926,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.3,
     "set_name": "Set 3",
     "is_overseas": false,
-    "rating": 55,
+    "rating": 70,
     "traits": [
       "Finger Spinner",
       "Middle-Overs Enforcer"
@@ -3974,7 +3950,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.3,
     "set_name": "Set 3",
     "is_overseas": false,
-    "rating": 56,
+    "rating": 71,
     "traits": [
       "Powerplay Bowler",
       "Middle-Overs Enforcer"
@@ -4022,7 +3998,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.3,
     "set_name": "Set 3",
     "is_overseas": false,
-    "rating": 55,
+    "rating": 71,
     "traits": [
       "Spin All-Rounder",
       "Middle-Order Utility"
@@ -4042,11 +4018,11 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "name": "Nishant Sindhu",
     "team": "GT",
     "country": "IND",
-    "role": "All-Rounder",
+    "role": "Batsman",
     "base_price_cr": 0.3,
     "set_name": "Set 3",
     "is_overseas": false,
-    "rating": 58,
+    "rating": 70,
     "traits": [
       "Spin All-Rounder",
       "Middle-Order Utility"
@@ -4070,7 +4046,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.3,
     "set_name": "Set 1",
     "is_overseas": false,
-    "rating": 72,
+    "rating": 69,
     "traits": [
       "Powerplay Bowler",
       "Death Specialist",
@@ -4119,7 +4095,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.3,
     "set_name": "Set 3",
     "is_overseas": false,
-    "rating": 55,
+    "rating": 67,
     "traits": [
       "Wrist Spinner",
       "Middle-Overs Enforcer"
@@ -4137,7 +4113,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Raj Bawa",
-    "team": "MI",
+    "team": null,
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.3,
@@ -4257,7 +4233,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Shubham Dubey",
-    "team": "RR",
+    "team": null,
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 0.3,
@@ -4287,7 +4263,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.3,
     "set_name": "Set 3",
     "is_overseas": false,
-    "rating": 66,
+    "rating": 73,
     "traits": [
       "Pace All-Rounder",
       "Finisher"
@@ -4307,11 +4283,11 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "name": "Tripurana Vijay",
     "team": "DC",
     "country": "IND",
-    "role": "Batsman",
+    "role": "All-Rounder",
     "base_price_cr": 0.3,
     "set_name": "Set 3",
     "is_overseas": false,
-    "rating": 55,
+    "rating": 65,
     "traits": [
       "Anchor",
       "Middle-Overs Accelerator"
@@ -4335,7 +4311,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.3,
     "set_name": "Set 2",
     "is_overseas": false,
-    "rating": 70,
+    "rating": 76,
     "traits": [
       "Powerplay Bowler",
       "Middle-Overs Enforcer"
@@ -4359,7 +4335,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.3,
     "set_name": "Set 1",
     "is_overseas": false,
-    "rating": 66,
+    "rating": 74,
     "traits": [
       "Spin All-Rounder",
       "Middle-Order Utility"
@@ -4377,7 +4353,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Vishnu Vinod",
-    "team": "PBKS",
+    "team": null,
     "country": "IND",
     "role": "Wicket-Keeper",
     "base_price_cr": 0.3,
@@ -4407,7 +4383,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.3,
     "set_name": "Set 2",
     "is_overseas": false,
-    "rating": 60,
+    "rating": 74,
     "traits": [
       "Death Specialist",
       "Middle-Overs Enforcer"
@@ -4425,13 +4401,13 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Yudhvir Singh Charak",
-    "team": null,
+    "team": "KKR",
     "country": "IND",
-    "role": "All-Rounder",
+    "role": "Bowler",
     "base_price_cr": 0.3,
     "set_name": "Set 3",
     "is_overseas": false,
-    "rating": 56,
+    "rating": 70,
     "traits": [
       "Pace All-Rounder",
       "Middle-Order Utility"
@@ -4455,7 +4431,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.3,
     "set_name": "Set 3",
     "is_overseas": false,
-    "rating": 55,
+    "rating": 68,
     "traits": [
       "Wrist Spinner",
       "Middle-Overs Enforcer"
@@ -4545,13 +4521,13 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Spencer Johnson",
-    "team": null,
+    "team": "LSG",
     "country": "AUS",
     "role": "Bowler",
     "base_price_cr": 1.5,
     "set_name": "Set 3",
     "is_overseas": true,
-    "rating": 56,
+    "rating": 76,
     "traits": [
       "Powerplay Bowler",
       "Express Pace"
@@ -4665,7 +4641,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Prashant Veer",
-    "team": null,
+    "team": "CSK",
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.3,
@@ -4719,7 +4695,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.3,
     "set_name": "Set 3",
     "is_overseas": false,
-    "rating": 55,
+    "rating": 64,
     "traits": [
       "Spin All-Rounder",
       "Middle-Order Utility"
@@ -4787,11 +4763,11 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "name": "Mukul Choudhary",
     "team": "LSG",
     "country": "IND",
-    "role": "Wicket-Keeper",
+    "role": "Batsman",
     "base_price_cr": 0.3,
     "set_name": "Set 3",
     "is_overseas": false,
-    "rating": 56,
+    "rating": 65,
     "traits": [
       "Specialist Keeper",
       "Finisher"
@@ -4863,7 +4839,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.3,
     "set_name": "Set 3",
     "is_overseas": false,
-    "rating": 55,
+    "rating": 66,
     "traits": [
       "Middle-Overs Enforcer",
       "Express Pace"
@@ -4887,7 +4863,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.3,
     "set_name": "Set 3",
     "is_overseas": false,
-    "rating": 58,
+    "rating": 73,
     "traits": [
       "Middle-Overs Enforcer",
       "Express Pace"
@@ -4953,7 +4929,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Sushant Mishra",
-    "team": "RR",
+    "team": null,
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -5007,7 +4983,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.3,
     "set_name": "Set 3",
     "is_overseas": false,
-    "rating": 58,
+    "rating": 68,
     "traits": [
       "Wrist Spinner",
       "Middle-Overs Enforcer"
@@ -5098,12 +5074,12 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   {
     "name": "Ben Dwarshuis",
     "team": "PBKS",
-    "country": "Overseas",
-    "role": "All-Rounder",
+    "country": "AUS",
+    "role": "Bowler",
     "base_price_cr": 1,
     "set_name": "Set 3",
     "is_overseas": true,
-    "rating": 55,
+    "rating": 75,
     "traits": [
       "Pace All-Rounder",
       "Middle-Overs Enforcer"
@@ -5145,7 +5121,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Dasun Shanaka",
-    "team": "RR",
+    "team": null,
     "country": "Overseas",
     "role": "All-Rounder",
     "base_price_cr": 0.75,
@@ -5170,12 +5146,12 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   {
     "name": "Jason Holder",
     "team": "GT",
-    "country": "Overseas",
+    "country": "WI",
     "role": "All-Rounder",
     "base_price_cr": 2,
     "set_name": "Set 2",
     "is_overseas": true,
-    "rating": 72,
+    "rating": 77,
     "traits": [
       "Pace All-Rounder",
       "Middle-Overs Enforcer"
@@ -5266,12 +5242,12 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   {
     "name": "Josh Inglis",
     "team": "LSG",
-    "country": "Overseas",
+    "country": "AUS",
     "role": "Wicket-Keeper",
     "base_price_cr": 2,
     "set_name": "Set 1",
     "is_overseas": true,
-    "rating": 72,
+    "rating": 81,
     "traits": [
       "Specialist Keeper",
       "Middle-Overs Accelerator",
@@ -5291,12 +5267,12 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   {
     "name": "Tim Seifert",
     "team": "KKR",
-    "country": "Overseas",
+    "country": "NZ",
     "role": "Wicket-Keeper",
     "base_price_cr": 1.5,
     "set_name": "Set 3",
     "is_overseas": true,
-    "rating": 58,
+    "rating": 76,
     "traits": [
       "Specialist Keeper",
       "Powerplay Opener"
@@ -5315,12 +5291,12 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   {
     "name": "Tom Banton",
     "team": "GT",
-    "country": "Overseas",
-    "role": "Wicket-Keeper",
+    "country": "ENG",
+    "role": "Batsman",
     "base_price_cr": 2,
     "set_name": "Set 3",
     "is_overseas": true,
-    "rating": 55,
+    "rating": 76,
     "traits": [
       "Specialist Keeper",
       "Powerplay Opener"
@@ -5387,12 +5363,12 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   {
     "name": "Kyle Jamieson",
     "team": "DC",
-    "country": "Overseas",
+    "country": "NZ",
     "role": "Bowler",
     "base_price_cr": 2,
     "set_name": "Set 2",
     "is_overseas": true,
-    "rating": 60,
+    "rating": 77,
     "traits": [
       "Middle-Overs Enforcer",
       "Powerplay Bowler"
@@ -5411,12 +5387,12 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   {
     "name": "Lungi Ngidi",
     "team": "DC",
-    "country": "Overseas",
+    "country": "SA",
     "role": "Bowler",
     "base_price_cr": 2,
     "set_name": "Set 2",
     "is_overseas": true,
-    "rating": 66,
+    "rating": 77,
     "traits": [
       "Death Specialist",
       "Middle-Overs Enforcer"
@@ -5506,13 +5482,13 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Aman Khan",
-    "team": null,
+    "team": "PBKS",
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.3,
     "set_name": "Set 3",
     "is_overseas": false,
-    "rating": 55,
+    "rating": 68,
     "traits": [
       "Pace All-Rounder",
       "Finisher"
@@ -5650,13 +5626,13 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Ravi Singh",
-    "team": null,
+    "team": "SRH",
     "country": "IND",
-    "role": "Wicket-Keeper",
+    "role": "Batsman",
     "base_price_cr": 0.3,
     "set_name": "Set 3",
     "is_overseas": false,
-    "rating": 55,
+    "rating": 68,
     "traits": [
       "Specialist Keeper",
       "Finisher"
@@ -5676,11 +5652,11 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "name": "Salil Arora",
     "team": "SRH",
     "country": "IND",
-    "role": "Wicket-Keeper",
+    "role": "Batsman",
     "base_price_cr": 0.3,
     "set_name": "Set 3",
     "is_overseas": false,
-    "rating": 55,
+    "rating": 64,
     "traits": [
       "Specialist Keeper",
       "Finisher"
@@ -5770,13 +5746,13 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Onkar Tarmale",
-    "team": null,
+    "team": "KKR",
     "country": "IND",
-    "role": "Bowler",
+    "role": "All-Rounder",
     "base_price_cr": 0.3,
     "set_name": "Set 3",
     "is_overseas": false,
-    "rating": 55,
+    "rating": 64,
     "traits": [
       "Middle-Overs Enforcer",
       "Express Pace"
@@ -5824,7 +5800,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.3,
     "set_name": "Set 3",
     "is_overseas": false,
-    "rating": 55,
+    "rating": 65,
     "traits": [
       "Express Pace",
       "Middle-Overs Enforcer"
@@ -5938,13 +5914,13 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Sahil Parakh",
-    "team": null,
+    "team": "DC",
     "country": "IND",
-    "role": "Batter",
+    "role": "Batsman",
     "base_price_cr": 0.3,
     "set_name": "Set 3",
     "is_overseas": false,
-    "rating": 55,
+    "rating": 64,
     "traits": [
       "Powerplay Opener",
       "Finisher"
@@ -5992,7 +5968,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.3,
     "set_name": "Set 3",
     "is_overseas": false,
-    "rating": 55,
+    "rating": 65,
     "traits": [
       "Finger Spinner",
       "Middle-Overs Enforcer"
@@ -6136,7 +6112,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.75,
     "set_name": "Set 3",
     "is_overseas": true,
-    "rating": 66,
+    "rating": 74,
     "traits": [
       "Spin All-Rounder",
       "Middle-Order Utility"
@@ -6178,7 +6154,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Brijesh Sharma",
-    "team": "RR",
+    "team": null,
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -6250,13 +6226,13 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Richard Gleeson",
-    "team": null,
+    "team": "PBKS",
     "country": "ENG",
     "role": "Bowler",
     "base_price_cr": 1,
     "set_name": "Set 3",
     "is_overseas": true,
-    "rating": 55,
+    "rating": 73,
     "traits": [
       "Express Pace",
       "Middle-Overs Enforcer"
@@ -6280,7 +6256,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.3,
     "set_name": "Set 3",
     "is_overseas": false,
-    "rating": 55,
+    "rating": 64,
     "traits": [
       "Powerplay Bowler",
       "Middle-Overs Enforcer"
@@ -6442,7 +6418,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Daksh Kamra",
-    "team": null,
+    "team": "CSK",
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 0.3,
@@ -6490,13 +6466,13 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Krish Bhagat",
-    "team": null,
+    "team": "MI",
     "country": "IND",
-    "role": "Bowler",
+    "role": "All-Rounder",
     "base_price_cr": 0.3,
     "set_name": "Set 3",
     "is_overseas": false,
-    "rating": 55,
+    "rating": 63,
     "traits": [
       "Middle-Overs Enforcer",
       "Finger Spinner"
@@ -6664,7 +6640,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.3,
     "set_name": "Set 3",
     "is_overseas": false,
-    "rating": 67,
+    "rating": 72,
     "traits": [
       "Powerplay Bowler",
       "Middle-Overs Enforcer"
@@ -6688,7 +6664,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.3,
     "set_name": "Set 3",
     "is_overseas": false,
-    "rating": 55,
+    "rating": 69,
     "traits": [
       "Middle-Overs Enforcer",
       "Express Pace"
@@ -6712,7 +6688,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.3,
     "set_name": "Set 3",
     "is_overseas": false,
-    "rating": 55,
+    "rating": 64,
     "traits": [
       "Middle-Overs Accelerator",
       "Finisher"
@@ -6736,7 +6712,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.3,
     "set_name": "Set 3",
     "is_overseas": false,
-    "rating": 55,
+    "rating": 64,
     "traits": [
       "Middle-Overs Accelerator",
       "Finisher"
@@ -6754,7 +6730,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Digvesh Rathi",
-    "team": "LSG",
+    "team": null,
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -6778,7 +6754,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Harnoor Pannu",
-    "team": "PBKS",
+    "team": null,
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 0.3,
@@ -6802,7 +6778,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Aman Rao Perala",
-    "team": "RR",
+    "team": null,
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 0.3,
@@ -6826,7 +6802,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Lhuan-dre Pretorius",
-    "team": "RR",
+    "team": null,
     "country": "Overseas",
     "role": "Batsman",
     "base_price_cr": 0.3,
@@ -6850,7 +6826,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Yash Raj Punja",
-    "team": "RR",
+    "team": null,
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
@@ -6880,7 +6856,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.3,
     "set_name": "Set 3",
     "is_overseas": false,
-    "rating": 55,
+    "rating": 64,
     "traits": [
       "Powerplay Bowler",
       "Middle-Overs Enforcer"
@@ -6904,7 +6880,7 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "base_price_cr": 0.3,
     "set_name": "Set 3",
     "is_overseas": false,
-    "rating": 55,
+    "rating": 68,
     "traits": [
       "Anchor",
       "Middle-Overs Accelerator"
@@ -7042,13 +7018,13 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Mahli Beardman",
-    "team": null,
+    "team": "DC",
     "country": "AUS",
     "role": "Bowler",
     "base_price_cr": 0.75,
     "set_name": "Set 3",
     "is_overseas": true,
-    "rating": 55,
+    "rating": 75,
     "traits": [
       "Middle-Overs Enforcer",
       "Express Pace"
@@ -7066,13 +7042,13 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Ben Stokes",
-    "team": null,
+    "team": "KKR",
     "country": "ENG",
     "role": "All-Rounder",
     "base_price_cr": 2,
     "set_name": "Set 2",
     "is_overseas": true,
-    "rating": 62,
+    "rating": 85,
     "traits": [
       "Pace All-Rounder",
       "Finisher"
@@ -7090,13 +7066,13 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Sonny Baker",
-    "team": null,
+    "team": "DC",
     "country": "ENG",
     "role": "Bowler",
     "base_price_cr": 2,
     "set_name": "Set 3",
     "is_overseas": true,
-    "rating": 55,
+    "rating": 79,
     "traits": [
       "Middle-Overs Enforcer",
       "Express Pace"
@@ -7234,13 +7210,13 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Shai Hope",
-    "team": null,
+    "team": "SRH",
     "country": "WI",
     "role": "Wicket-Keeper",
     "base_price_cr": 1.5,
     "set_name": "Set 3",
     "is_overseas": true,
-    "rating": 56,
+    "rating": 78,
     "traits": [
       "Specialist Keeper",
       "Anchor"
@@ -7426,13 +7402,13 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Shamar Joseph",
-    "team": null,
+    "team": "KKR",
     "country": "WI",
     "role": "Bowler",
     "base_price_cr": 0.75,
     "set_name": "Set 2",
     "is_overseas": true,
-    "rating": 62,
+    "rating": 78,
     "traits": [
       "Express Pace",
       "Powerplay Bowler"
@@ -7474,13 +7450,13 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Bailapudi Yeswanth",
-    "team": null,
+    "team": "SRH",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
     "set_name": "Set 3",
     "is_overseas": false,
-    "rating": 57,
+    "rating": 74,
     "traits": [],
     "ipl_matches": 0,
     "ipl_runs": 0,
@@ -7495,13 +7471,13 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Ashwin Hebbar",
-    "team": null,
+    "team": "DC",
     "country": "IND",
     "role": "Batsman",
     "base_price_cr": 0.3,
     "set_name": "Set 3",
     "is_overseas": false,
-    "rating": 58,
+    "rating": 68,
     "traits": [],
     "ipl_matches": 0,
     "ipl_runs": 0,
@@ -7516,13 +7492,13 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "SDNV Prasad",
-    "team": null,
+    "team": "MI",
     "country": "IND",
     "role": "Wicket-Keeper",
     "base_price_cr": 0.3,
     "set_name": "Set 3",
     "is_overseas": false,
-    "rating": 57,
+    "rating": 63,
     "traits": [],
     "ipl_matches": 0,
     "ipl_runs": 0,
@@ -7600,13 +7576,13 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Vikalp Tiwari",
-    "team": null,
+    "team": "RR",
     "country": "IND",
     "role": "All-Rounder",
     "base_price_cr": 0.3,
     "set_name": "Set 3",
     "is_overseas": false,
-    "rating": 57,
+    "rating": 66,
     "traits": [],
     "ipl_matches": 0,
     "ipl_runs": 0,
@@ -7684,13 +7660,13 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
   },
   {
     "name": "Raj Limbani",
-    "team": null,
+    "team": "LSG",
     "country": "IND",
     "role": "Bowler",
     "base_price_cr": 0.3,
     "set_name": "Set 3",
     "is_overseas": false,
-    "rating": 58,
+    "rating": 66,
     "traits": [],
     "ipl_matches": 0,
     "ipl_runs": 0,
@@ -7795,5 +7771,698 @@ export const IPL_PLAYERS_SEED: SeedAuctionPlayer[] = [
     "ipl_bb": null,
     "image": null,
     "sort_order": 325
+  },
+  {
+    "name": "Nathan Smith",
+    "team": "CSK",
+    "country": "NZ",
+    "role": "All-Rounder",
+    "base_price_cr": 2,
+    "set_name": "IPL 2027 CSK Squad",
+    "is_overseas": true,
+    "rating": 75,
+    "traits": [],
+    "ipl_matches": 0,
+    "ipl_runs": 0,
+    "ipl_wickets": 0,
+    "ipl_avg": null,
+    "ipl_sr": null,
+    "ipl_econ": null,
+    "ipl_hs": null,
+    "ipl_bb": null,
+    "image": null,
+    "sort_order": 325
+  },
+  {
+    "name": "Samant Jakhar",
+    "team": "CSK",
+    "country": "IND",
+    "role": "All-Rounder",
+    "base_price_cr": 5.2,
+    "set_name": "IPL 2027 CSK Squad",
+    "is_overseas": false,
+    "rating": 70,
+    "traits": [],
+    "ipl_matches": 0,
+    "ipl_runs": 0,
+    "ipl_wickets": 0,
+    "ipl_avg": null,
+    "ipl_sr": null,
+    "ipl_econ": null,
+    "ipl_hs": null,
+    "ipl_bb": null,
+    "image": null,
+    "sort_order": 326
+  },
+  {
+    "name": "Mitchell Santner",
+    "team": "MI",
+    "country": "NZ",
+    "role": "All-Rounder",
+    "base_price_cr": 1,
+    "set_name": "IPL 2027 MI Squad",
+    "is_overseas": true,
+    "rating": 80,
+    "traits": [],
+    "ipl_matches": 0,
+    "ipl_runs": 0,
+    "ipl_wickets": 0,
+    "ipl_avg": null,
+    "ipl_sr": null,
+    "ipl_econ": null,
+    "ipl_hs": null,
+    "ipl_bb": null,
+    "image": null,
+    "sort_order": 327
+  },
+  {
+    "name": "Rajangad Bawa",
+    "team": "MI",
+    "country": "IND",
+    "role": "All-Rounder",
+    "base_price_cr": 1,
+    "set_name": "IPL 2027 MI Squad",
+    "is_overseas": false,
+    "rating": 68,
+    "traits": [],
+    "ipl_matches": 0,
+    "ipl_runs": 0,
+    "ipl_wickets": 0,
+    "ipl_avg": null,
+    "ipl_sr": null,
+    "ipl_econ": null,
+    "ipl_hs": null,
+    "ipl_bb": null,
+    "image": null,
+    "sort_order": 328
+  },
+  {
+    "name": "Jhathavedh Subramanyan",
+    "team": "MI",
+    "country": "IND",
+    "role": "Bowler",
+    "base_price_cr": 1,
+    "set_name": "IPL 2027 MI Squad",
+    "is_overseas": false,
+    "rating": 66,
+    "traits": [],
+    "ipl_matches": 0,
+    "ipl_runs": 0,
+    "ipl_wickets": 0,
+    "ipl_avg": null,
+    "ipl_sr": null,
+    "ipl_econ": null,
+    "ipl_hs": null,
+    "ipl_bb": null,
+    "image": null,
+    "sort_order": 329
+  },
+  {
+    "name": "Rahul Kumar",
+    "team": "MI",
+    "country": "IND",
+    "role": "Batsman",
+    "base_price_cr": 1,
+    "set_name": "IPL 2027 MI Squad",
+    "is_overseas": false,
+    "rating": 64,
+    "traits": [],
+    "ipl_matches": 0,
+    "ipl_runs": 0,
+    "ipl_wickets": 0,
+    "ipl_avg": null,
+    "ipl_sr": null,
+    "ipl_econ": null,
+    "ipl_hs": null,
+    "ipl_bb": null,
+    "image": null,
+    "sort_order": 330
+  },
+  {
+    "name": "Divyansh Joshi",
+    "team": "MI",
+    "country": "IND",
+    "role": "All-Rounder",
+    "base_price_cr": 1,
+    "set_name": "IPL 2027 MI Squad",
+    "is_overseas": false,
+    "rating": 64,
+    "traits": [],
+    "ipl_matches": 0,
+    "ipl_runs": 0,
+    "ipl_wickets": 0,
+    "ipl_avg": null,
+    "ipl_sr": null,
+    "ipl_econ": null,
+    "ipl_hs": null,
+    "ipl_bb": null,
+    "image": null,
+    "sort_order": 331
+  },
+  {
+    "name": "Kartik Yadav",
+    "team": "MI",
+    "country": "IND",
+    "role": "Bowler",
+    "base_price_cr": 1,
+    "set_name": "IPL 2027 MI Squad",
+    "is_overseas": false,
+    "rating": 63,
+    "traits": [],
+    "ipl_matches": 0,
+    "ipl_runs": 0,
+    "ipl_wickets": 0,
+    "ipl_avg": null,
+    "ipl_sr": null,
+    "ipl_econ": null,
+    "ipl_hs": null,
+    "ipl_bb": null,
+    "image": null,
+    "sort_order": 332
+  },
+  {
+    "name": "Navpreet Singh",
+    "team": "MI",
+    "country": "IND",
+    "role": "Bowler",
+    "base_price_cr": 1,
+    "set_name": "IPL 2027 MI Squad",
+    "is_overseas": false,
+    "rating": 63,
+    "traits": [],
+    "ipl_matches": 0,
+    "ipl_runs": 0,
+    "ipl_wickets": 0,
+    "ipl_avg": null,
+    "ipl_sr": null,
+    "ipl_econ": null,
+    "ipl_hs": null,
+    "ipl_bb": null,
+    "image": null,
+    "sort_order": 333
+  },
+  {
+    "name": "Ajinkya Rahane",
+    "team": "KKR",
+    "country": "IND",
+    "role": "Batsman",
+    "base_price_cr": 1,
+    "set_name": "IPL 2027 KKR Squad",
+    "is_overseas": false,
+    "rating": 79,
+    "traits": [],
+    "ipl_matches": 0,
+    "ipl_runs": 0,
+    "ipl_wickets": 0,
+    "ipl_avg": null,
+    "ipl_sr": null,
+    "ipl_econ": null,
+    "ipl_hs": null,
+    "ipl_bb": null,
+    "image": null,
+    "sort_order": 334
+  },
+  {
+    "name": "Dan Lawrence",
+    "team": "KKR",
+    "country": "ENG",
+    "role": "Batsman",
+    "base_price_cr": 1,
+    "set_name": "IPL 2027 KKR Squad",
+    "is_overseas": true,
+    "rating": 74,
+    "traits": [],
+    "ipl_matches": 0,
+    "ipl_runs": 0,
+    "ipl_wickets": 0,
+    "ipl_avg": null,
+    "ipl_sr": null,
+    "ipl_econ": null,
+    "ipl_hs": null,
+    "ipl_bb": null,
+    "image": null,
+    "sort_order": 335
+  },
+  {
+    "name": "Sairaj Patil",
+    "team": "KKR",
+    "country": "IND",
+    "role": "All-Rounder",
+    "base_price_cr": 1,
+    "set_name": "IPL 2027 KKR Squad",
+    "is_overseas": false,
+    "rating": 64,
+    "traits": [],
+    "ipl_matches": 0,
+    "ipl_runs": 0,
+    "ipl_wickets": 0,
+    "ipl_avg": null,
+    "ipl_sr": null,
+    "ipl_econ": null,
+    "ipl_hs": null,
+    "ipl_bb": null,
+    "image": null,
+    "sort_order": 336
+  },
+  {
+    "name": "Mohammad Kounain Quraishi",
+    "team": "GT",
+    "country": "IND",
+    "role": "All-Rounder",
+    "base_price_cr": 1,
+    "set_name": "IPL 2027 GT Squad",
+    "is_overseas": false,
+    "rating": 64,
+    "traits": [],
+    "ipl_matches": 0,
+    "ipl_runs": 0,
+    "ipl_wickets": 0,
+    "ipl_avg": null,
+    "ipl_sr": null,
+    "ipl_econ": null,
+    "ipl_hs": null,
+    "ipl_bb": null,
+    "image": null,
+    "sort_order": 337
+  },
+  {
+    "name": "Yash Rathod",
+    "team": "GT",
+    "country": "IND",
+    "role": "All-Rounder",
+    "base_price_cr": 1,
+    "set_name": "IPL 2027 GT Squad",
+    "is_overseas": false,
+    "rating": 65,
+    "traits": [],
+    "ipl_matches": 0,
+    "ipl_runs": 0,
+    "ipl_wickets": 0,
+    "ipl_avg": null,
+    "ipl_sr": null,
+    "ipl_econ": null,
+    "ipl_hs": null,
+    "ipl_bb": null,
+    "image": null,
+    "sort_order": 338
+  },
+  {
+    "name": "R. Sai Kishore",
+    "team": "GT",
+    "country": "IND",
+    "role": "Bowler",
+    "base_price_cr": 1,
+    "set_name": "IPL 2027 GT Squad",
+    "is_overseas": false,
+    "rating": 77,
+    "traits": [],
+    "ipl_matches": 0,
+    "ipl_runs": 0,
+    "ipl_wickets": 0,
+    "ipl_avg": null,
+    "ipl_sr": null,
+    "ipl_econ": null,
+    "ipl_hs": null,
+    "ipl_bb": null,
+    "image": null,
+    "sort_order": 339
+  },
+  {
+    "name": "Abhilash Shetty",
+    "team": "SRH",
+    "country": "IND",
+    "role": "Bowler",
+    "base_price_cr": 1,
+    "set_name": "IPL 2027 SRH Squad",
+    "is_overseas": false,
+    "rating": 66,
+    "traits": [],
+    "ipl_matches": 0,
+    "ipl_runs": 0,
+    "ipl_wickets": 0,
+    "ipl_avg": null,
+    "ipl_sr": null,
+    "ipl_econ": null,
+    "ipl_hs": null,
+    "ipl_bb": null,
+    "image": null,
+    "sort_order": 340
+  },
+  {
+    "name": "Nahid Rana",
+    "team": "RR",
+    "country": "BAN",
+    "role": "Bowler",
+    "base_price_cr": 1,
+    "set_name": "IPL 2027 RR Squad",
+    "is_overseas": true,
+    "rating": 79,
+    "traits": [],
+    "ipl_matches": 0,
+    "ipl_runs": 0,
+    "ipl_wickets": 0,
+    "ipl_avg": null,
+    "ipl_sr": null,
+    "ipl_econ": null,
+    "ipl_hs": null,
+    "ipl_bb": null,
+    "image": null,
+    "sort_order": 341
+  },
+  {
+    "name": "James Coles",
+    "team": "RR",
+    "country": "ENG",
+    "role": "All-Rounder",
+    "base_price_cr": 1,
+    "set_name": "IPL 2027 RR Squad",
+    "is_overseas": true,
+    "rating": 74,
+    "traits": [],
+    "ipl_matches": 0,
+    "ipl_runs": 0,
+    "ipl_wickets": 0,
+    "ipl_avg": null,
+    "ipl_sr": null,
+    "ipl_econ": null,
+    "ipl_hs": null,
+    "ipl_bb": null,
+    "image": null,
+    "sort_order": 342
+  },
+  {
+    "name": "Pukhraj Mann",
+    "team": "RR",
+    "country": "IND",
+    "role": "Batsman",
+    "base_price_cr": 1,
+    "set_name": "IPL 2027 RR Squad",
+    "is_overseas": false,
+    "rating": 65,
+    "traits": [],
+    "ipl_matches": 0,
+    "ipl_runs": 0,
+    "ipl_wickets": 0,
+    "ipl_avg": null,
+    "ipl_sr": null,
+    "ipl_econ": null,
+    "ipl_hs": null,
+    "ipl_bb": null,
+    "image": null,
+    "sort_order": 343
+  },
+  {
+    "name": "Kodimela Himateja",
+    "team": "RR",
+    "country": "IND",
+    "role": "Batsman",
+    "base_price_cr": 1,
+    "set_name": "IPL 2027 RR Squad",
+    "is_overseas": false,
+    "rating": 65,
+    "traits": [],
+    "ipl_matches": 0,
+    "ipl_runs": 0,
+    "ipl_wickets": 0,
+    "ipl_avg": null,
+    "ipl_sr": null,
+    "ipl_econ": null,
+    "ipl_hs": null,
+    "ipl_bb": null,
+    "image": null,
+    "sort_order": 344
+  },
+  {
+    "name": "JJ Basson",
+    "team": "RR",
+    "country": "SA",
+    "role": "All-Rounder",
+    "base_price_cr": 1,
+    "set_name": "IPL 2027 RR Squad",
+    "is_overseas": true,
+    "rating": 66,
+    "traits": [],
+    "ipl_matches": 0,
+    "ipl_runs": 0,
+    "ipl_wickets": 0,
+    "ipl_avg": null,
+    "ipl_sr": null,
+    "ipl_econ": null,
+    "ipl_hs": null,
+    "ipl_bb": null,
+    "image": null,
+    "sort_order": 345
+  },
+  {
+    "name": "Paul Walter",
+    "team": "DC",
+    "country": "ENG",
+    "role": "All-Rounder",
+    "base_price_cr": 1,
+    "set_name": "IPL 2027 DC Squad",
+    "is_overseas": true,
+    "rating": 76,
+    "traits": [],
+    "ipl_matches": 0,
+    "ipl_runs": 0,
+    "ipl_wickets": 0,
+    "ipl_avg": null,
+    "ipl_sr": null,
+    "ipl_econ": null,
+    "ipl_hs": null,
+    "ipl_bb": null,
+    "image": null,
+    "sort_order": 346
+  },
+  {
+    "name": "Sukhdeep Singh Bajwa",
+    "team": "DC",
+    "country": "IND",
+    "role": "All-Rounder",
+    "base_price_cr": 1,
+    "set_name": "IPL 2027 DC Squad",
+    "is_overseas": false,
+    "rating": 66,
+    "traits": [],
+    "ipl_matches": 0,
+    "ipl_runs": 0,
+    "ipl_wickets": 0,
+    "ipl_avg": null,
+    "ipl_sr": null,
+    "ipl_econ": null,
+    "ipl_hs": null,
+    "ipl_bb": null,
+    "image": null,
+    "sort_order": 347
+  },
+  {
+    "name": "Aryaman Singh Dhaliwal",
+    "team": "DC",
+    "country": "IND",
+    "role": "All-Rounder",
+    "base_price_cr": 1,
+    "set_name": "IPL 2027 DC Squad",
+    "is_overseas": false,
+    "rating": 64,
+    "traits": [],
+    "ipl_matches": 0,
+    "ipl_runs": 0,
+    "ipl_wickets": 0,
+    "ipl_avg": null,
+    "ipl_sr": null,
+    "ipl_econ": null,
+    "ipl_hs": null,
+    "ipl_bb": null,
+    "image": null,
+    "sort_order": 348
+  },
+  {
+    "name": "Vivek Shelar",
+    "team": "DC",
+    "country": "IND",
+    "role": "Bowler",
+    "base_price_cr": 1,
+    "set_name": "IPL 2027 DC Squad",
+    "is_overseas": false,
+    "rating": 64,
+    "traits": [],
+    "ipl_matches": 0,
+    "ipl_runs": 0,
+    "ipl_wickets": 0,
+    "ipl_avg": null,
+    "ipl_sr": null,
+    "ipl_econ": null,
+    "ipl_hs": null,
+    "ipl_bb": null,
+    "image": null,
+    "sort_order": 349
+  },
+  {
+    "name": "Siddharth Joon",
+    "team": "LSG",
+    "country": "IND",
+    "role": "Wicket-Keeper",
+    "base_price_cr": 1,
+    "set_name": "IPL 2027 LSG Squad",
+    "is_overseas": false,
+    "rating": 75,
+    "traits": [],
+    "ipl_matches": 0,
+    "ipl_runs": 0,
+    "ipl_wickets": 0,
+    "ipl_avg": null,
+    "ipl_sr": null,
+    "ipl_econ": null,
+    "ipl_hs": null,
+    "ipl_bb": null,
+    "image": null,
+    "sort_order": 350
+  },
+  {
+    "name": "Uday Saharan",
+    "team": "LSG",
+    "country": "IND",
+    "role": "Batsman",
+    "base_price_cr": 1,
+    "set_name": "IPL 2027 LSG Squad",
+    "is_overseas": false,
+    "rating": 74,
+    "traits": [],
+    "ipl_matches": 0,
+    "ipl_runs": 0,
+    "ipl_wickets": 0,
+    "ipl_avg": null,
+    "ipl_sr": null,
+    "ipl_econ": null,
+    "ipl_hs": null,
+    "ipl_bb": null,
+    "image": null,
+    "sort_order": 351
+  },
+  {
+    "name": "Rohan Rana",
+    "team": "LSG",
+    "country": "IND",
+    "role": "All-Rounder",
+    "base_price_cr": 1,
+    "set_name": "IPL 2027 LSG Squad",
+    "is_overseas": false,
+    "rating": 64,
+    "traits": [],
+    "ipl_matches": 0,
+    "ipl_runs": 0,
+    "ipl_wickets": 0,
+    "ipl_avg": null,
+    "ipl_sr": null,
+    "ipl_econ": null,
+    "ipl_hs": null,
+    "ipl_bb": null,
+    "image": null,
+    "sort_order": 352
+  },
+  {
+    "name": "Emanjot Singh Chahal",
+    "team": "LSG",
+    "country": "IND",
+    "role": "All-Rounder",
+    "base_price_cr": 1,
+    "set_name": "IPL 2027 LSG Squad",
+    "is_overseas": false,
+    "rating": 64,
+    "traits": [],
+    "ipl_matches": 0,
+    "ipl_runs": 0,
+    "ipl_wickets": 0,
+    "ipl_avg": null,
+    "ipl_sr": null,
+    "ipl_econ": null,
+    "ipl_hs": null,
+    "ipl_bb": null,
+    "image": null,
+    "sort_order": 353
+  },
+  {
+    "name": "Digvesh Singh Rathi",
+    "team": "LSG",
+    "country": "IND",
+    "role": "Bowler",
+    "base_price_cr": 1,
+    "set_name": "IPL 2027 LSG Squad",
+    "is_overseas": false,
+    "rating": 75,
+    "traits": [],
+    "ipl_matches": 0,
+    "ipl_runs": 0,
+    "ipl_wickets": 0,
+    "ipl_avg": null,
+    "ipl_sr": null,
+    "ipl_econ": null,
+    "ipl_hs": null,
+    "ipl_bb": null,
+    "image": null,
+    "sort_order": 354
+  },
+  {
+    "name": "Tejasvi Dahiya",
+    "team": "PBKS",
+    "country": "IND",
+    "role": "Wicket-Keeper",
+    "base_price_cr": 1,
+    "set_name": "IPL 2027 PBKS Squad",
+    "is_overseas": false,
+    "rating": 66,
+    "traits": [],
+    "ipl_matches": 0,
+    "ipl_runs": 0,
+    "ipl_wickets": 0,
+    "ipl_avg": null,
+    "ipl_sr": null,
+    "ipl_econ": null,
+    "ipl_hs": null,
+    "ipl_bb": null,
+    "image": null,
+    "sort_order": 355
+  },
+  {
+    "name": "Kartik Chadha",
+    "team": "PBKS",
+    "country": "IND",
+    "role": "Bowler",
+    "base_price_cr": 1,
+    "set_name": "IPL 2027 PBKS Squad",
+    "is_overseas": false,
+    "rating": 65,
+    "traits": [],
+    "ipl_matches": 0,
+    "ipl_runs": 0,
+    "ipl_wickets": 0,
+    "ipl_avg": null,
+    "ipl_sr": null,
+    "ipl_econ": null,
+    "ipl_hs": null,
+    "ipl_bb": null,
+    "image": null,
+    "sort_order": 356
+  },
+  {
+    "name": "Nikhil Chaudhary",
+    "team": "PBKS",
+    "country": "IND",
+    "role": "All-Rounder",
+    "base_price_cr": 1,
+    "set_name": "IPL 2027 PBKS Squad",
+    "is_overseas": false,
+    "rating": 66,
+    "traits": [],
+    "ipl_matches": 0,
+    "ipl_runs": 0,
+    "ipl_wickets": 0,
+    "ipl_avg": null,
+    "ipl_sr": null,
+    "ipl_econ": null,
+    "ipl_hs": null,
+    "ipl_bb": null,
+    "image": null,
+    "sort_order": 357
   }
 ];
