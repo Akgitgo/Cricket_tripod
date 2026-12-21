@@ -19,11 +19,11 @@ export default function AdminLayout({
   }
 
   return (
-    <div className="min-h-screen bg-[#111318] flex flex-col md:flex-row text-white">
+    <div className="h-screen bg-[#111318] flex flex-row text-white overflow-hidden">
       <AdminSidebar />
-      <div className="flex-1 flex flex-col min-w-0">
+      <div className="flex-1 flex flex-col min-w-0 h-screen overflow-hidden">
         {/* Admin Topbar */}
-        <header className="h-16 border-b border-[#303640] bg-[#191D25]/70 backdrop-blur px-6 flex items-center justify-between gap-4 sticky top-0 z-30">
+        <header className="h-16 border-b border-[#303640] bg-[#191D25]/90 backdrop-blur px-6 flex items-center justify-between gap-4 shrink-0 z-30">
           <div className="flex items-center gap-3">
             <span className="text-xs font-bold text-[#A3A8B3] uppercase tracking-wider">
               Editorial CMS Console
